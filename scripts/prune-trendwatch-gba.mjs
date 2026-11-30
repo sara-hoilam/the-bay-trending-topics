@@ -117,6 +117,26 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (
+      /神舟二十三|神23|神舟23|神二十三|巴基斯坦航天|巴航天员|巴铁航天|中国单次在轨|3名航天员|火流星|天宫土特产|神23从太空|神23返回|航天员返回地球/i.test(
+        t,
+      )
+    )
+      return "cluster:shenzhou-23-return-nov30";
+    if (/金正恩将访华|金正恩/.test(t)) return "cluster:kim-visit-china-nov30";
+    if (/蔣萬安|蒋万安|台灣九合一|九合一選舉/.test(t)) return "cluster:taiwan-9in1-nov30";
+    if (/娜然|霍啟剛|霍启刚|霍啟山|霍启山|霍家三/.test(t)) return "cluster:fok-family-nov30";
+    if (/股災|藍籌股|蓝筹股/.test(t)) return "cluster:hk-equities-nov30";
+    if (/阿仙奴對曼城|arsenal vs man city|兵工廠對曼城/.test(t))
+      return "cluster:ars-mci-nov30";
+    if (/暖冬|前冬冷后冬暖|南方多省将达30度|坏回暖/.test(t)) return "cluster:warm-winter-nov30";
+    if (/非物质文化遗产|保护好传承好/.test(t)) return "cluster:unesco-ich-nov30";
+    if (/个税专项附加扣除/.test(t)) return "cluster:iit-deduction-nov30";
+    if (/金价反弹|金饰克价/.test(t)) return "cluster:gold-nov30";
+    if (/开机广告/.test(t)) return "cluster:tv-boot-ads-nov30";
+    if (/青衣火警|青衣大火|青衣火燭/.test(t)) return "cluster:tsing-yi-fire-nov30";
+    if (/广州国际车展|2026广州国际车展|雷军晒小米汽车广州/.test(t))
+      return "cluster:gz-autoshow-nov30";
     if (/董明珠|魏建军|跳槽不是.?偷人|车企亏本走量|当魏建军面训斥|现场发火魏建军/i.test(t))
       return "cluster:dong-wei-gree-nov28";
     if (/歼-?35a|歼35a|珠海航展|中国航展陆军|六爷.?来了/i.test(t))
