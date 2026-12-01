@@ -118,6 +118,57 @@ function pruneData(data) {
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
     if (
+      /金正恩|朝方代表团|习近平举行仪式欢迎|习近平在京同金正恩|促成朝美领导人/.test(
+        t,
+      )
+    )
+      return "cluster:kim-state-visit-dec1";
+    if (/中餐.?申遗|吃饭这么平常 为什么要申遗|中国人的三餐四季/.test(t))
+      return "cluster:chinese-cuisine-ich-dec1";
+    if (/南天门|珠海航展|中国航展|空军参加中国航展/.test(t))
+      return "cluster:zhuhai-airshow-dec1";
+    if (/朱德同志诞辰|纪念朱德/.test(t)) return "cluster:zhu-de-140-dec1";
+    if (/深圳人为啥都在晒这张卡|apec深圳通/.test(t))
+      return "cluster:sz-apec-tong-dec1";
+    if (/叶寒冰/.test(t)) return "cluster:ye-hanbing-dec1";
+    if (/字节半年收入/.test(t)) return "cluster:bytedance-revenue-dec1";
+    if (/转转就5090|5090显卡回收/.test(t)) return "cluster:zhuanzhuan-5090-dec1";
+    if (/英伟达芯片租赁|伯里称英伟达|白宫入股英伟达/.test(t))
+      return "cluster:nvidia-chip-lease-dec1";
+    if (/红果被约谈/.test(t)) return "cluster:hongguo-talk-dec1";
+    if (/2027电脑数码国补/.test(t)) return "cluster:digital-subsidy-dec1";
+    if (/卢伟冰称小米18|小米18/.test(t)) return "cluster:xiaomi-18-dec1";
+    if (/中国稀土/.test(t)) return "cluster:rare-earth-dec1";
+    if (/石破茂狠批高市/.test(t)) return "cluster:ishiba-takaichi-dec1";
+    if (/蔡天鳳/.test(t)) return "cluster:choi-tin-fung-dec1";
+    if (/食環署/.test(t)) return "cluster:fehd-dec1";
+    if (/太和邨/.test(t)) return "cluster:tai-wo-estate-dec1";
+    if (/華富邨/.test(t)) return "cluster:wah-fu-estate-dec1";
+    if (/^孫東$/.test(t)) return "cluster:sun-dong-dec1";
+    if (/^港元$|恒生指數|^藍籌股$|^蓝筹股$/.test(t)) return "cluster:hk-markets-dec1";
+    if (/國際刑警大會/.test(t)) return "cluster:interpol-dec1";
+    if (/密码学突发大地震/.test(t)) return "cluster:pq-crypto-dec1";
+    if (/前三季度增速4\.6%/.test(t)) return "cluster:gdp-q3-dec1";
+    if (/走路赚钱的App/.test(t)) return "cluster:walk-app-scam-dec1";
+    if (/东部战区各部队举行士兵退役/.test(t))
+      return "cluster:eastern-theater-veterans-dec1";
+    if (/DeepSeek被曝招聘具身/.test(t)) return "cluster:deepseek-embodied-dec1";
+    if (/腾讯被曝砍亏损业务买芯片/.test(t)) return "cluster:tencent-chips-dec1";
+    if (/比亚迪方程豹/.test(t)) return "cluster:byd-fangchengbao-dec1";
+    if (/国内金饰价格下跌/.test(t)) return "cluster:gold-dec1";
+    if (/槟榔/.test(t)) return "cluster:betel-nut-ban-dec1";
+    if (/12月的31℃/.test(t)) return "cluster:warm-winter-nov30";
+    if (/牛池灣交通意外/.test(t)) return "cluster:ngau-chi-wan-crash-dec1";
+    if (/网约車牌照/.test(t)) return "cluster:ridehail-licence-dec1";
+    if (/租者置其屋/.test(t)) return "cluster:tps-dec1";
+    if (/轉數快/.test(t)) return "cluster:fps-dec1";
+    if (/^小米集团$/.test(t)) return "cluster:xiaomi-hk-dec1";
+    if (/170万亿存款|居民真的有钱不愿花|居民有钱不愿花/.test(t))
+      return "cluster:household-deposits-dec1";
+    if (/赛力斯11月/.test(t)) return "cluster:seres-nov-sales-dec1";
+    if (/^退休金$|^退休$/.test(t)) return "cluster:hk-pension-dec1";
+    if (/A股为何集体下挫/.test(t)) return "cluster:ashares-slide-dec1";
+    if (
       /神舟二十三|神23|神舟23|神二十三|巴基斯坦航天|巴航天员|巴铁航天|中国单次在轨|3名航天员|火流星|天宫土特产|神23从太空|神23返回|航天员返回地球/i.test(
         t,
       )
