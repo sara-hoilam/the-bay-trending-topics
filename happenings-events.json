@@ -2,7 +2,7 @@
   "generatedFrom": "Lifestyle (8) + Entrepreneur (1) source links · source-links-data.json happeningsFetch",
   "updatedAt": "2026-12-01",
   "highlightScoreThreshold": 24,
-  "highlightedCount": 71,
+  "highlightedCount": 72,
   "events": [
     {
       "title": "Conserving Neon Culture at M+",
@@ -419,6 +419,18 @@
       "highlighted": false
     },
     {
+      "title": "Fine Art Asia to launch inaugural SZ fair",
+      "start": "2026-11-09",
+      "end": "2027-01-08",
+      "region": "hk",
+      "location": "Hong Kong",
+      "url": "https://www.amazingshenzhen.com.cn/content/2026-11/09/content_32211181.htm",
+      "sourceDomain": "eyeshenzhen.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 26,
+      "highlighted": true
+    },
+    {
       "title": "Treasures preserved, traditions passed on",
       "start": "2026-11-09",
       "end": "2027-01-08",
@@ -456,23 +468,11 @@
       "highlighted": true
     },
     {
-      "title": "Everlasting Beauty of Dunhuang — Shenzhen Art Museum",
+      "title": "2 new exhibitions at SZ Art Museum",
       "start": "2026-11-14",
-      "end": "2026-12-13",
+      "end": "2027-01-13",
       "region": "shenzhen",
-      "location": "Shenzhen Art Museum (Longhua Division)",
-      "url": "https://www.amazingshenzhen.com.cn/content/2026-11/14/content_32214412.htm",
-      "sourceDomain": "eyeshenzhen.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
-      "highlighted": false
-    },
-    {
-      "title": "Regong Niangben Thangka Art — Shenzhen Art Museum",
-      "start": "2026-11-14",
-      "end": "2027-01-03",
-      "region": "shenzhen",
-      "location": "Shenzhen Art Museum (Longhua Division)",
+      "location": "Shenzhen",
       "url": "https://www.amazingshenzhen.com.cn/content/2026-11/14/content_32214412.htm",
       "sourceDomain": "eyeshenzhen.com",
       "sourceCategory": "Lifestyle",
@@ -516,18 +516,6 @@
       "highlighted": false
     },
     {
-      "title": "10th China Illustration Biennial",
-      "start": "2026-11-23",
-      "end": "2026-12-13",
-      "region": "shenzhen",
-      "location": "Bantian Culture and Sports Center, Longgang, Shenzhen",
-      "url": "https://www.amazingshenzhen.com.cn/content/2026-11/23/content_32219532.htm",
-      "sourceDomain": "eyeshenzhen.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
-      "highlighted": false
-    },
-    {
       "title": "German artist Susanne Kutter's first major museum exhibition in China to open in Shenzhen",
       "start": "2026-11-23",
       "end": "2027-01-22",
@@ -537,6 +525,18 @@
       "sourceDomain": "eyeshenzhen.com",
       "sourceCategory": "Lifestyle",
       "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "China Illustration Biennial marks 20 years in SZ",
+      "start": "2026-11-23",
+      "end": "2026-12-07",
+      "region": "shenzhen",
+      "location": "Shenzhen",
+      "url": "https://www.amazingshenzhen.com.cn/content/2026-11/23/content_32219532.htm",
+      "sourceDomain": "eyeshenzhen.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
       "highlighted": false
     },
     {
@@ -586,30 +586,6 @@
       "sourceCategory": "Lifestyle",
       "highlightScore": 28,
       "highlighted": true
-    },
-    {
-      "title": "Falling Awake at Freespace",
-      "start": "2026-11-26",
-      "end": "2026-11-28",
-      "region": "hk",
-      "location": "The Box, Freespace, West Kowloon",
-      "url": "https://www.westk.hk/en/event/falling-awake",
-      "sourceDomain": "westk.hk",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
-      "highlighted": false
-    },
-    {
-      "title": "Fine Art Asia Shenzhen 2026",
-      "start": "2026-11-26",
-      "end": "2026-11-29",
-      "region": "shenzhen",
-      "location": "Shenzhen Museum of Contemporary Art and Urban Planning, Futian",
-      "url": "https://www.amazingshenzhen.com.cn/content/2026-11/09/content_32211181.htm",
-      "sourceDomain": "eyeshenzhen.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 4,
-      "highlighted": false
     },
     {
       "title": "ITP Expo Shenzhen 2026",
@@ -672,6 +648,18 @@
       "highlighted": false
     },
     {
+      "title": "Falling Awake at Freespace",
+      "start": "2026-11-26",
+      "end": "2026-11-28",
+      "region": "hk",
+      "location": "The Box, Freespace, West Kowloon",
+      "url": "https://www.westk.hk/en/event/falling-awake",
+      "sourceDomain": "westk.hk",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
+    },
+    {
       "title": "China International Tourism Expo Shenzhen",
       "start": "2026-11-27",
       "end": "2026-11-29",
@@ -684,18 +672,6 @@
       "highlighted": true
     },
     {
-      "title": "Immersive exhibitions open at new digital art center",
-      "start": "2026-11-27",
-      "end": "2027-01-26",
-      "region": "shenzhen",
-      "location": "Shenzhen",
-      "url": "https://www.amazingshenzhen.com.cn/content/2026-11/27/content_32226411.htm",
-      "sourceDomain": "eyeshenzhen.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
-      "highlighted": false
-    },
-    {
       "title": "Shijiazhuang Sixian Opera at Xiqu Centre",
       "start": "2026-11-27",
       "end": "2026-11-29",
@@ -703,6 +679,18 @@
       "location": "Grand Theatre, Xiqu Centre, West Kowloon",
       "url": "https://www.westk.hk/en/whats-on",
       "sourceDomain": "westk.hk",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
+    },
+    {
+      "title": "Immersive exhibitions open at new digital art center",
+      "start": "2026-11-27",
+      "end": "2027-01-26",
+      "region": "shenzhen",
+      "location": "Shenzhen",
+      "url": "https://www.amazingshenzhen.com.cn/content/2026-11/27/content_32226411.htm",
+      "sourceDomain": "eyeshenzhen.com",
       "sourceCategory": "Lifestyle",
       "highlightScore": 12,
       "highlighted": false
@@ -720,11 +708,24 @@
       "highlighted": false
     },
     {
-      "title": "“Encounter Ancient China through Cultural and Creative Products” Exhibition in Macau",
+      "title": "1st International Joint University Art Exhibition: In Sync–45 Hz",
       "start": "2026-12-01",
-      "end": "2027-02-28",
+      "end": "2027-03-14",
       "region": "macao",
-      "location": "Macao Forum",
+      "location": "University of Macau Wu Yee Sun Library (E2)",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 28,
+      "highlighted": true
+    },
+    {
+      "title": "Summit of St. Augustine’s Square – Exhibition of architectural styles at St. Augustine’s …",
+      "start": "2026-12-01",
+      "end": "2026-12-17",
+      "region": "macao",
+      "location": "Sir Robert Ho Tung Library",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
@@ -733,11 +734,50 @@
       "highlighted": false
     },
     {
-      "title": "“Leisure” Buses",
+      "title": "The Soul of Macao – Painting Exhibition of Lio Man Cheong",
       "start": "2026-12-01",
-      "end": "2027-01-03",
+      "end": "2026-12-29",
       "region": "macao",
-      "location": "Leisure Area of Kun Iam Statue Waterfront",
+      "location": "Gallery of the International Institute of Macau",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 28,
+      "highlighted": true
+    },
+    {
+      "title": "Cultural Convection: Southeast Asia Design Exhibition",
+      "start": "2026-12-01",
+      "end": "2026-12-30",
+      "region": "macao",
+      "location": "Navy Yard No. 2",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "Duck! Life’s Beauty Was Here All Along – Dual-IP Art Exhibition",
+      "start": "2026-12-01",
+      "end": "2026-12-30",
+      "region": "macao",
+      "location": "10 Fantasia-A Creative Industries Incubator",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "Confluences: Water Memory and Future Narratives",
+      "start": "2026-12-01",
+      "end": "2026-12-22",
+      "region": "macao",
+      "location": "Portuguese Bookstore",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
@@ -746,7 +786,7 @@
       "highlighted": false
     },
     {
-      "title": "“Rewards and Leisure in the Community” programme",
+      "title": "Stay & Shop with Exclusive Rewards! 2026 ZAPE Shopping Festival",
       "start": "2026-12-01",
       "end": "2026-12-31",
       "region": "macao",
@@ -755,7 +795,20 @@
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
       "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
+      "highlightScore": 38,
+      "highlighted": true
+    },
+    {
+      "title": "Love & Understanding – Exhibition by Pedro Proença",
+      "start": "2026-12-01",
+      "end": "2026-12-06",
+      "region": "macao",
+      "location": "Albergue SCM",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 10,
       "highlighted": false
     },
     {
@@ -772,17 +825,56 @@
       "highlighted": false
     },
     {
-      "title": "1st International Joint University Art Exhibition: In Sync–45 Hz",
+      "title": "Beyond the Cube: Three-Region Young Artists Art Exchange Exhibition",
       "start": "2026-12-01",
-      "end": "2027-03-14",
+      "end": "2026-12-07",
       "region": "macao",
-      "location": "University of Macau Wu Yee Sun Library (E2)",
+      "location": "Albergue SCM",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
       "sourceCategory": "Lifestyle",
-      "highlightScore": 28,
-      "highlighted": true
+      "highlightScore": 14,
+      "highlighted": false
+    },
+    {
+      "title": "Heróis do Circuito: Driven by Courage - MP Man Racing Illustration Exhibition",
+      "start": "2026-12-01",
+      "end": "2026-12-29",
+      "region": "macao",
+      "location": "Macau Tower Convention & Entertainment Centre",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "Exhibition “Macao Coastline”",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "region": "macao",
+      "location": "Lai Chi Vun Shipyards",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "Centennial Celebrations Series – Centenary Echoes: Chronicle of Calçada da Vitória No. 55",
+      "start": "2026-12-01",
+      "end": "2026-12-30",
+      "region": "macao",
+      "location": "Centro de Cultura e Artes Performativas Cardeal Newman de Macau",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
     },
     {
       "title": "2026 Annual Arts Exhibition between China and the Portuguese-speaking Countries",
@@ -795,6 +887,136 @@
       "featured": false,
       "sourceCategory": "Lifestyle",
       "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "Macao Nostalgia: “Screen ‧ Era” Urban Memory of Film Industry",
+      "start": "2026-12-01",
+      "end": "2027-02-28",
+      "region": "macao",
+      "location": "Temporary Exhibitions Gallery of IAM",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
+    },
+    {
+      "title": "Public Safety Experience Exhibition",
+      "start": "2026-12-01",
+      "end": "2027-01-10",
+      "region": "macao",
+      "location": "Macao Science Center",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "Living Shorelines – Designing with Nature",
+      "start": "2026-12-01",
+      "end": "2027-01-14",
+      "region": "macao",
+      "location": "Macao Science Center",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
+    },
+    {
+      "title": "Rediscoveries of Rare Species",
+      "start": "2026-12-01",
+      "end": "2027-01-17",
+      "region": "macao",
+      "location": "Macao Science Center",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
+    },
+    {
+      "title": "“Encounter Ancient China through Cultural and Creative Products” Exhibition in Macau",
+      "start": "2026-12-01",
+      "end": "2027-02-28",
+      "region": "macao",
+      "location": "Macao Forum",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "Exhibition: The Empress Regnant – Wu Zetian and the Divine Capital of Luoyang",
+      "start": "2026-12-01",
+      "end": "2027-02-28",
+      "region": "macao",
+      "location": "Macao Museum",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "LUMINOUS BRILLIANCE – The Artistry of Zibo Liuli",
+      "start": "2026-12-01",
+      "end": "2027-03-31",
+      "region": "macao",
+      "location": "MGM Macau",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
+    },
+    {
+      "title": "Macao・In the Global Spotlight",
+      "start": "2026-12-01",
+      "end": "2027-07-31",
+      "region": "macao",
+      "location": "Cinematheque·Passion",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
+    },
+    {
+      "title": "Urban Romance: Exhibition of Works by Macao Writers",
+      "start": "2026-12-01",
+      "end": "2027-12-31",
+      "region": "macao",
+      "location": "House of Macao Literature",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "Fly you to Macao",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "region": "macao",
+      "location": "Macao",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
       "highlighted": false
     },
     {
@@ -824,16 +1046,29 @@
       "highlighted": false
     },
     {
-      "title": "A Arte de Batê-Saia",
+      "title": "The 8th China and the Portuguese-speaking Countries Film Festival",
       "start": "2026-12-01",
-      "end": "2026-12-05",
+      "end": "2026-12-07",
       "region": "macao",
-      "location": "Associação dos Macaenses ",
+      "location": "Cinematheque·Passion",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
       "sourceCategory": "Lifestyle",
-      "highlightScore": 4,
+      "highlightScore": 54,
+      "highlighted": true
+    },
+    {
+      "title": "Mak Mak-themed LRT",
+      "start": "2026-12-01",
+      "end": "2026-12-14",
+      "region": "macao",
+      "location": "Macao",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
       "highlighted": false
     },
     {
@@ -850,193 +1085,11 @@
       "highlighted": false
     },
     {
-      "title": "Beyond the Cube: Three-Region Young Artists Art Exchange Exhibition",
-      "start": "2026-12-01",
-      "end": "2026-12-07",
-      "region": "macao",
-      "location": "Albergue SCM",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 14,
-      "highlighted": false
-    },
-    {
-      "title": "Centennial Celebrations Series – Centenary Echoes: Chronicle of Calçada da Vitória No. 55",
-      "start": "2026-12-01",
-      "end": "2026-12-30",
-      "region": "macao",
-      "location": "Centro de Cultura e Artes Performativas Cardeal Newman de Macau",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
-      "highlighted": false
-    },
-    {
-      "title": "CHAN WAI SAN Miniature Art Exhibition – GROWING UP IS PROHIBITED HERE!",
-      "start": "2026-12-01",
-      "end": "2026-12-29",
-      "region": "macao",
-      "location": "10 Fantasia-A Creative Industries Incubator",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
-      "highlighted": false
-    },
-    {
-      "title": "Confluences: Water Memory and Future Narratives",
-      "start": "2026-12-01",
-      "end": "2026-12-22",
-      "region": "macao",
-      "location": "Portuguese Bookstore",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
-      "highlighted": false
-    },
-    {
-      "title": "Cultural Convection: Southeast Asia Design Exhibition",
-      "start": "2026-12-01",
-      "end": "2026-12-30",
-      "region": "macao",
-      "location": "Navy Yard No. 2",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
-      "highlighted": false
-    },
-    {
-      "title": "Duck! Life’s Beauty Was Here All Along – Dual-IP Art Exhibition",
-      "start": "2026-12-01",
-      "end": "2026-12-30",
-      "region": "macao",
-      "location": "10 Fantasia-A Creative Industries Incubator",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
-      "highlighted": false
-    },
-    {
-      "title": "Exhibition “Macao Coastline”",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "region": "macao",
-      "location": "Lai Chi Vun Shipyards",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
-      "highlighted": false
-    },
-    {
-      "title": "Exhibition: The Empress Regnant – Wu Zetian and the Divine Capital of Luoyang",
-      "start": "2026-12-01",
-      "end": "2027-02-28",
-      "region": "macao",
-      "location": "Macao Museum",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
-      "highlighted": false
-    },
-    {
-      "title": "Fly you to Macao",
+      "title": "“Rewards and Leisure in the Community” programme",
       "start": "2026-12-01",
       "end": "2026-12-31",
       "region": "macao",
       "location": "Macao",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
-      "highlighted": false
-    },
-    {
-      "title": "Heróis do Circuito: Driven by Courage - MP Man Racing Illustration Exhibition",
-      "start": "2026-12-01",
-      "end": "2026-12-29",
-      "region": "macao",
-      "location": "Macau Tower Convention & Entertainment Centre",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
-      "highlighted": false
-    },
-    {
-      "title": "Living Shorelines – Designing with Nature",
-      "start": "2026-12-01",
-      "end": "2027-01-14",
-      "region": "macao",
-      "location": "Macao Science Center",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
-      "highlighted": false
-    },
-    {
-      "title": "Love & Understanding – Exhibition by Pedro Proença",
-      "start": "2026-12-01",
-      "end": "2026-12-06",
-      "region": "macao",
-      "location": "Albergue SCM",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 10,
-      "highlighted": false
-    },
-    {
-      "title": "LUMINOUS BRILLIANCE – The Artistry of Zibo Liuli",
-      "start": "2026-12-01",
-      "end": "2027-03-31",
-      "region": "macao",
-      "location": "MGM Macau",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
-      "highlighted": false
-    },
-    {
-      "title": "Macao Nostalgia: “Screen ‧ Era” Urban Memory of Film Industry",
-      "start": "2026-12-01",
-      "end": "2027-02-28",
-      "region": "macao",
-      "location": "Temporary Exhibitions Gallery of IAM",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
-      "highlighted": false
-    },
-    {
-      "title": "Macao・In the Global Spotlight",
-      "start": "2026-12-01",
-      "end": "2027-07-31",
-      "region": "macao",
-      "location": "Cinematheque·Passion",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
@@ -1058,16 +1111,68 @@
       "highlighted": false
     },
     {
-      "title": "Mak Mak-themed LRT",
+      "title": "“Leisure” Buses",
       "start": "2026-12-01",
-      "end": "2026-12-14",
+      "end": "2027-01-03",
       "region": "macao",
-      "location": "Macao",
+      "location": "Leisure Area of Kun Iam Statue Waterfront",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
       "sourceCategory": "Lifestyle",
       "highlightScore": 12,
+      "highlighted": false
+    },
+    {
+      "title": "CHAN WAI SAN Miniature Art Exhibition – GROWING UP IS PROHIBITED HERE!",
+      "start": "2026-12-01",
+      "end": "2026-12-29",
+      "region": "macao",
+      "location": "10 Fantasia-A Creative Industries Incubator",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "Traces of Time: Printmaking Exhibition",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "region": "macao",
+      "location": "10 Fantasia-A Creative Industries Incubator",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "Thematic Exhibition “Dr. Sun Yat Sen in Guangdong, Hong Kong and Macao”",
+      "start": "2026-12-01",
+      "end": "2027-03-31",
+      "region": "macao",
+      "location": "Former Chong Sai Pharmacy",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "A Arte de Batê-Saia",
+      "start": "2026-12-01",
+      "end": "2026-12-05",
+      "region": "macao",
+      "location": "Associação dos Macaenses ",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 4,
       "highlighted": false
     },
     {
@@ -1097,68 +1202,16 @@
       "highlighted": false
     },
     {
-      "title": "Public Safety Experience Exhibition",
+      "title": "Winter on Rails Festival",
       "start": "2026-12-01",
-      "end": "2027-01-10",
+      "end": "2027-02-17",
       "region": "macao",
-      "location": "Macao Science Center",
+      "location": "LRT Barra Station",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
       "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
-      "highlighted": false
-    },
-    {
-      "title": "Rediscoveries of Rare Species",
-      "start": "2026-12-01",
-      "end": "2027-01-17",
-      "region": "macao",
-      "location": "Macao Science Center",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
-      "highlighted": false
-    },
-    {
-      "title": "Stay & Shop with Exclusive Rewards! 2026 ZAPE Shopping Festival",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "region": "macao",
-      "location": "Macao",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 38,
-      "highlighted": true
-    },
-    {
-      "title": "Summit of St. Augustine’s Square – Exhibition of architectural styles at St. Augustine’s …",
-      "start": "2026-12-01",
-      "end": "2026-12-17",
-      "region": "macao",
-      "location": "Sir Robert Ho Tung Library",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
-      "highlighted": false
-    },
-    {
-      "title": "The 8th China and the Portuguese-speaking Countries Film Festival",
-      "start": "2026-12-01",
-      "end": "2026-12-07",
-      "region": "macao",
-      "location": "Cinematheque·Passion",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 54,
+      "highlightScore": 30,
       "highlighted": true
     },
     {
@@ -1173,71 +1226,6 @@
       "sourceCategory": "Lifestyle",
       "highlightScore": 18,
       "highlighted": false
-    },
-    {
-      "title": "The Soul of Macao – Painting Exhibition of Lio Man Cheong",
-      "start": "2026-12-01",
-      "end": "2026-12-29",
-      "region": "macao",
-      "location": "Gallery of the International Institute of Macau",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 28,
-      "highlighted": true
-    },
-    {
-      "title": "Thematic Exhibition “Dr. Sun Yat Sen in Guangdong, Hong Kong and Macao”",
-      "start": "2026-12-01",
-      "end": "2027-03-31",
-      "region": "macao",
-      "location": "Former Chong Sai Pharmacy",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
-      "highlighted": false
-    },
-    {
-      "title": "Traces of Time: Printmaking Exhibition",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "region": "macao",
-      "location": "10 Fantasia-A Creative Industries Incubator",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
-      "highlighted": false
-    },
-    {
-      "title": "Urban Romance: Exhibition of Works by Macao Writers",
-      "start": "2026-12-01",
-      "end": "2027-12-31",
-      "region": "macao",
-      "location": "House of Macao Literature",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
-      "highlighted": false
-    },
-    {
-      "title": "Winter on Rails Festival",
-      "start": "2026-12-01",
-      "end": "2027-02-17",
-      "region": "macao",
-      "location": "LRT Barra Station",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 30,
-      "highlighted": true
     },
     {
       "title": "Wood & Clay Tour in Coloane: Art Promotion Project 2026",
@@ -1301,19 +1289,6 @@
       "highlighted": true
     },
     {
-      "title": "Global Artificial Intelligence Manufacturing and Electronics Expo (AIE)",
-      "start": "2026-12-03",
-      "end": "2026-12-05",
-      "region": "macao",
-      "location": "Cotai Expo, The Venetian Macao",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 20,
-      "highlighted": false
-    },
-    {
       "title": "Shenzhen International Ecological Agriculture and Food Expo",
       "start": "2026-12-03",
       "end": "2026-12-05",
@@ -1339,43 +1314,16 @@
       "highlighted": false
     },
     {
-      "title": "Chinese Culture Performances Season – Three Attacks on the White Bone Demon",
-      "start": "2026-12-04",
+      "title": "Global Artificial Intelligence Manufacturing and Electronics Expo (AIE)",
+      "start": "2026-12-03",
       "end": "2026-12-05",
       "region": "macao",
-      "location": "Macao Cultural Centre",
+      "location": "Cotai Expo, The Venetian Macao",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
       "sourceCategory": "Lifestyle",
-      "highlightScore": 8,
-      "highlighted": false
-    },
-    {
-      "title": "Clockenflap 2026",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "region": "hk",
-      "location": "Central Harbourfront Event Space, Hong Kong",
-      "url": "https://www.ticketflap.com/Clockenflap2026",
-      "sourceDomain": "ticketflap.com",
-      "featured": true,
-      "dateNote": "4 Dec 17:00–22:30; 5–6 Dec 13:00–22:30",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 72,
-      "highlighted": true
-    },
-    {
-      "title": "Crowd Lu HeartBreakFast Concert 2026 ver. The Venetian Macao",
-      "start": "2026-12-04",
-      "end": "2026-12-06",
-      "region": "macao",
-      "location": "The Venetian Arena",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 16,
+      "highlightScore": 20,
       "highlighted": false
     },
     {
@@ -1427,6 +1375,18 @@
       "highlighted": false
     },
     {
+      "title": "Secret Love at Xiqu Centre",
+      "start": "2026-12-04",
+      "end": "2026-12-26",
+      "region": "hk",
+      "location": "Grand Theatre, Xiqu Centre, West Kowloon",
+      "url": "https://www.westk.hk/en/whats-on",
+      "sourceDomain": "westk.hk",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 20,
+      "highlighted": false
+    },
+    {
       "title": "Macao Reading Festival 2026",
       "start": "2026-12-04",
       "end": "2026-12-06",
@@ -1437,6 +1397,19 @@
       "featured": false,
       "sourceCategory": "Lifestyle",
       "highlightScore": 22,
+      "highlighted": false
+    },
+    {
+      "title": "Chinese Culture Performances Season – Three Attacks on the White Bone Demon",
+      "start": "2026-12-04",
+      "end": "2026-12-05",
+      "region": "macao",
+      "location": "Macao Cultural Centre",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 8,
       "highlighted": false
     },
     {
@@ -1453,18 +1426,6 @@
       "highlighted": false
     },
     {
-      "title": "Secret Love at Xiqu Centre",
-      "start": "2026-12-04",
-      "end": "2026-12-26",
-      "region": "hk",
-      "location": "Grand Theatre, Xiqu Centre, West Kowloon",
-      "url": "https://www.westk.hk/en/whats-on",
-      "sourceDomain": "westk.hk",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 20,
-      "highlighted": false
-    },
-    {
       "title": "Winter Fun Carnival",
       "start": "2026-12-04",
       "end": "2026-12-06",
@@ -1475,6 +1436,46 @@
       "featured": false,
       "sourceCategory": "Lifestyle",
       "highlightScore": 16,
+      "highlighted": false
+    },
+    {
+      "title": "Crowd Lu HeartBreakFast Concert 2026 ver. The Venetian Macao",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "region": "macao",
+      "location": "The Venetian Arena",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 16,
+      "highlighted": false
+    },
+    {
+      "title": "Clockenflap 2026",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "region": "hk",
+      "location": "Central Harbourfront, Hong Kong",
+      "url": "https://www.ticketflap.com/Clockenflap2026",
+      "sourceDomain": "ticketflap.com",
+      "featured": true,
+      "dateNote": "Dates TBD",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 72,
+      "highlighted": true
+    },
+    {
+      "title": "The Soloist’s Journey",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "region": "macao",
+      "location": "Our Lady of Fátima Church",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 0,
       "highlighted": false
     },
     {
@@ -1491,63 +1492,11 @@
       "highlighted": false
     },
     {
-      "title": "2026 N.Flying LIVE ‘&CON5 : into REM’ IN MACAU",
+      "title": "MingmingNepjune 1st FAN MEETING in MACAU",
       "start": "2026-12-05",
       "end": "2026-12-05",
       "region": "macao",
-      "location": "Broadway Theatre, Broadway Macau",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 0,
-      "highlighted": false
-    },
-    {
-      "title": "2026 OMEGA X ASIA TOUR [BEYOND] IN MACAU",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "region": "macao",
-      "location": "Galaxy Macau™ Integrated Resort",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 0,
-      "highlighted": false
-    },
-    {
-      "title": "ARTM Artwork Charity Sale Exhibition",
-      "start": "2026-12-05",
-      "end": "2027-01-03",
-      "region": "macao",
-      "location": "Hold On to Hope Gallery",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
-      "highlighted": false
-    },
-    {
-      "title": "Exploring Macao’s History",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "region": "macao",
-      "location": "Rua de D. Belchior Carneiro",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 0,
-      "highlighted": false
-    },
-    {
-      "title": "Hong Kung Night Market",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "region": "macao",
-      "location": "Rua de Cinco de Outubro",
+      "location": "Grand Lisboa Palace Resort Macau",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
@@ -1561,6 +1510,19 @@
       "end": "2026-12-05",
       "region": "macao",
       "location": "Grand Lisboa Palace Resort Macau",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 0,
+      "highlighted": false
+    },
+    {
+      "title": "2026 OMEGA X ASIA TOUR [BEYOND] IN MACAU",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "region": "macao",
+      "location": "Galaxy Macau™ Integrated Resort",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
@@ -1595,11 +1557,50 @@
       "highlighted": false
     },
     {
-      "title": "MingmingNepjune 1st FAN MEETING in MACAU",
+      "title": "Taste the Streets: Urban Awakening",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "region": "macao",
+      "location": "Largo do Pagode do Bazar",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 0,
+      "highlighted": false
+    },
+    {
+      "title": "Hong Kung Night Market",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "region": "macao",
+      "location": "Rua de Cinco de Outubro",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 0,
+      "highlighted": false
+    },
+    {
+      "title": "ARTM Artwork Charity Sale Exhibition",
+      "start": "2026-12-05",
+      "end": "2027-01-03",
+      "region": "macao",
+      "location": "Hold On to Hope Gallery",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "2026 N.Flying LIVE ‘&CON5 : into REM’ IN MACAU",
       "start": "2026-12-05",
       "end": "2026-12-05",
       "region": "macao",
-      "location": "Grand Lisboa Palace Resort Macau",
+      "location": "Broadway Theatre, Broadway Macau",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
@@ -1621,19 +1622,6 @@
       "highlighted": false
     },
     {
-      "title": "Taste the Streets: Urban Awakening",
-      "start": "2026-12-05",
-      "end": "2026-12-06",
-      "region": "macao",
-      "location": "Largo do Pagode do Bazar",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 0,
-      "highlighted": false
-    },
-    {
       "title": "The Londoner Macao Proudly Presents: Karen Mok The MastersPiece",
       "start": "2026-12-05",
       "end": "2026-12-05",
@@ -1647,50 +1635,11 @@
       "highlighted": false
     },
     {
-      "title": "The Soloist’s Journey",
+      "title": "Exploring Macao’s History",
       "start": "2026-12-05",
-      "end": "2026-12-05",
-      "region": "macao",
-      "location": "Our Lady of Fátima Church",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 0,
-      "highlighted": false
-    },
-    {
-      "title": "2026 Galaxy Entertainment Macao International Marathon",
-      "start": "2026-12-06",
       "end": "2026-12-06",
       "region": "macao",
-      "location": "Olympic Sport Centre Stadium",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": true,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 78,
-      "highlighted": true
-    },
-    {
-      "title": "COPTERBANK FANMEETING IN MACAU 2026",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "region": "macao",
-      "location": "Broadway Theatre, Broadway Macau",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 0,
-      "highlighted": false
-    },
-    {
-      "title": "DAOUOFFROAD “AGAIN WITH US” FAN MEETING in Macau",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "region": "macao",
-      "location": "Grand Lisboa Palace Resort Macau",
+      "location": "Rua de D. Belchior Carneiro",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
@@ -1712,6 +1661,45 @@
       "highlighted": false
     },
     {
+      "title": "2026 Galaxy Entertainment Macao International Marathon",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "region": "macao",
+      "location": "Olympic Sport Centre Stadium",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": true,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 78,
+      "highlighted": true
+    },
+    {
+      "title": "DAOUOFFROAD “AGAIN WITH US” FAN MEETING in Macau",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "region": "macao",
+      "location": "Grand Lisboa Palace Resort Macau",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 0,
+      "highlighted": false
+    },
+    {
+      "title": "COPTERBANK FANMEETING IN MACAU 2026",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
+      "region": "macao",
+      "location": "Broadway Theatre, Broadway Macau",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 0,
+      "highlighted": false
+    },
+    {
       "title": "Procession of Our Lady of Carmel",
       "start": "2026-12-08",
       "end": "2026-12-08",
@@ -1722,19 +1710,6 @@
       "featured": false,
       "sourceCategory": "Lifestyle",
       "highlightScore": 0,
-      "highlighted": false
-    },
-    {
-      "title": "Chaparral – Landscape Photography Exhibition by Hugo Teixeira",
-      "start": "2026-12-09",
-      "end": "2027-02-19",
-      "region": "macao",
-      "location": "Regency Art Hotel",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
       "highlighted": false
     },
     {
@@ -1774,17 +1749,29 @@
       "highlighted": true
     },
     {
-      "title": "2026 Christmas Shopping Expo & The 7th Maternity Baby’s Products Expo",
-      "start": "2026-12-11",
-      "end": "2026-12-13",
+      "title": "Chaparral – Landscape Photography Exhibition by Hugo Teixeira",
+      "start": "2026-12-09",
+      "end": "2027-02-19",
       "region": "macao",
-      "location": "Cotai Expo, The Venetian Macao",
+      "location": "Regency Art Hotel",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
       "sourceCategory": "Lifestyle",
-      "highlightScore": 28,
-      "highlighted": true
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "Universal Tourism Exhibition Shenzhen",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "region": "shenzhen",
+      "location": "Shangri-La Shenzhen",
+      "url": "https://10times.com/ute-shenzhen",
+      "sourceDomain": "10times.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 6,
+      "highlighted": false
     },
     {
       "title": "Cultural Exchange and Buddhist Art along the Silk Roads — HK Palace Museum",
@@ -1794,6 +1781,19 @@
       "location": "Gallery 8, Hong Kong Palace Museum, West Kowloon",
       "url": "https://www.hkpm.org.hk/en/about/press-release/hong-kong-palace-museum-unveils-new-special-exhibition-gs-charity-foundation-presents-cultural-exchange-and-buddhist-art-along-the-silk-roads-in-december-2026",
       "sourceDomain": "westk.hk",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 28,
+      "highlighted": true
+    },
+    {
+      "title": "2026 Christmas Shopping Expo & The 7th Maternity Baby’s Products Expo",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "region": "macao",
+      "location": "Cotai Expo, The Venetian Macao",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
       "sourceCategory": "Lifestyle",
       "highlightScore": 28,
       "highlighted": true
@@ -1812,15 +1812,16 @@
       "highlighted": false
     },
     {
-      "title": "Universal Tourism Exhibition Shenzhen",
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "region": "shenzhen",
-      "location": "Shangri-La Shenzhen",
-      "url": "https://10times.com/ute-shenzhen",
-      "sourceDomain": "10times.com",
+      "title": "H853 Little Boss Pet Loving Market",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "region": "macao",
+      "location": "Lisboeta Macau",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
       "sourceCategory": "Lifestyle",
-      "highlightScore": 6,
+      "highlightScore": 0,
       "highlighted": false
     },
     {
@@ -1837,24 +1838,11 @@
       "highlighted": true
     },
     {
-      "title": "FIF Charity Concert 《The EverPresent LIVE》",
+      "title": "Sands China A Cappella Fest 2026",
       "start": "2026-12-12",
       "end": "2026-12-12",
       "region": "macao",
-      "location": "The Venetian Arena",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
-      "highlighted": false
-    },
-    {
-      "title": "H853 Little Boss Pet Loving Market",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "region": "macao",
-      "location": "Lisboeta Macau",
+      "location": "The Parisian Macao - The Parisian Theatre",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
@@ -1876,16 +1864,16 @@
       "highlighted": true
     },
     {
-      "title": "Sands China A Cappella Fest 2026",
+      "title": "FIF Charity Concert 《The EverPresent LIVE》",
       "start": "2026-12-12",
       "end": "2026-12-12",
       "region": "macao",
-      "location": "The Parisian Macao - The Parisian Theatre",
+      "location": "The Venetian Arena",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
       "sourceCategory": "Lifestyle",
-      "highlightScore": 0,
+      "highlightScore": 12,
       "highlighted": false
     },
     {
@@ -1953,6 +1941,18 @@
       "highlighted": true
     },
     {
+      "title": "Hong Kong Best Dance Crew 2026 at Freespace",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "region": "hk",
+      "location": "The Box, Freespace, West Kowloon",
+      "url": "https://www.westk.hk/en/whats-on",
+      "sourceDomain": "westk.hk",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
+    },
+    {
       "title": "Christmas Market",
       "start": "2026-12-18",
       "end": "2027-01-02",
@@ -1964,18 +1964,6 @@
       "sourceCategory": "Lifestyle",
       "highlightScore": 52,
       "highlighted": true
-    },
-    {
-      "title": "Hong Kong Best Dance Crew 2026 at Freespace",
-      "start": "2026-12-18",
-      "end": "2026-12-20",
-      "region": "hk",
-      "location": "The Box, Freespace, West Kowloon",
-      "url": "https://www.westk.hk/en/whats-on",
-      "sourceDomain": "westk.hk",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
-      "highlighted": false
     },
     {
       "title": "The Concert of Celebration of the 27th Anniversary of Macao’s Return to the Motherland “M…",
@@ -2004,16 +1992,16 @@
       "highlighted": false
     },
     {
-      "title": "2026 CRAVITY CONCERT ＜SONOROUS＞ in MACAU",
+      "title": "Concert in Celebration of the 27th Anniversary of Macao’s Return to the Motherland: Music…",
       "start": "2026-12-19",
       "end": "2026-12-19",
       "region": "macao",
-      "location": "The Londoner Theatre",
+      "location": "Macao Cultural Centre",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
       "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
+      "highlightScore": 20,
       "highlighted": false
     },
     {
@@ -2043,24 +2031,11 @@
       "highlighted": false
     },
     {
-      "title": "Concert in Celebration of the 27th Anniversary of Macao’s Return to the Motherland: Music…",
+      "title": "2026 CRAVITY CONCERT ＜SONOROUS＞ in MACAU",
       "start": "2026-12-19",
       "end": "2026-12-19",
       "region": "macao",
-      "location": "Macao Cultural Centre",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 20,
-      "highlighted": false
-    },
-    {
-      "title": "Floral Harmony, Natural Coexistence – Winter Flower Show",
-      "start": "2026-12-19",
-      "end": "2027-02-12",
-      "region": "macao",
-      "location": "Taipa Houses",
+      "location": "The Londoner Theatre",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
@@ -2079,6 +2054,19 @@
       "featured": false,
       "sourceCategory": "Lifestyle",
       "highlightScore": 0,
+      "highlighted": false
+    },
+    {
+      "title": "Floral Harmony, Natural Coexistence – Winter Flower Show",
+      "start": "2026-12-19",
+      "end": "2027-02-12",
+      "region": "macao",
+      "location": "Taipa Houses",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
       "highlighted": false
     },
     {
@@ -2108,32 +2096,6 @@
       "highlighted": false
     },
     {
-      "title": "2026 K-POP Chronicle Live: SUHO Fan-Con in MACAU",
-      "start": "2026-12-26",
-      "end": "2026-12-26",
-      "region": "macao",
-      "location": "Studio City Event Center",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 0,
-      "highlighted": false
-    },
-    {
-      "title": "2026 LVUP.ACG Macau Anime & Game Festival LV.4",
-      "start": "2026-12-26",
-      "end": "2026-12-27",
-      "region": "macao",
-      "location": "Macao Science Center",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
-      "highlighted": false
-    },
-    {
       "title": "831 [ Nobody Can Fly ] 2026 World Tour - Macau",
       "start": "2026-12-26",
       "end": "2026-12-26",
@@ -2157,6 +2119,32 @@
       "featured": false,
       "sourceCategory": "Lifestyle",
       "highlightScore": 12,
+      "highlighted": false
+    },
+    {
+      "title": "2026 LVUP.ACG Macau Anime & Game Festival LV.4",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "region": "macao",
+      "location": "Macao Science Center",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "2026 K-POP Chronicle Live: SUHO Fan-Con in MACAU",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "region": "macao",
+      "location": "Studio City Event Center",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 0,
       "highlighted": false
     },
     {
@@ -2186,6 +2174,18 @@
       "highlighted": false
     },
     {
+      "title": "CIBE 2026 — China International Beauty Expo Shenzhen",
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "region": "shenzhen",
+      "location": "Shenzhen World Exhibition & Convention Center",
+      "url": "https://10times.com/cibe-shenzhen",
+      "sourceDomain": "10times.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 40,
+      "highlighted": true
+    },
+    {
       "title": "2026 BESTie FANMEETING [LOVE OPTIONS] IN MACAU",
       "start": "2026-12-27",
       "end": "2026-12-27",
@@ -2197,18 +2197,6 @@
       "sourceCategory": "Lifestyle",
       "highlightScore": 0,
       "highlighted": false
-    },
-    {
-      "title": "CIBE 2026 — China International Beauty Expo Shenzhen",
-      "start": "2026-12-27",
-      "end": "2026-12-28",
-      "region": "shenzhen",
-      "location": "Shenzhen World Exhibition & Convention Center",
-      "url": "https://10times.com/cibe-shenzhen",
-      "sourceDomain": "10times.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 40,
-      "highlighted": true
     },
     {
       "title": "Cantonese Opera Excerpts at Xiqu Centre",
@@ -2223,19 +2211,6 @@
       "highlighted": false
     },
     {
-      "title": "Macao Orchestra 2026-27 Season Concert - Macao Orchestra 2027 New Year’s Concert: TAO Dan…",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "region": "macao",
-      "location": "Macao Cultural Centre",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 20,
-      "highlighted": false
-    },
-    {
       "title": "New Year’s Eve Countdown Events",
       "start": "2026-12-31",
       "end": "2026-12-31",
@@ -2247,6 +2222,19 @@
       "sourceCategory": "Lifestyle",
       "highlightScore": 40,
       "highlighted": true
+    },
+    {
+      "title": "Macao Orchestra 2026-27 Season Concert - Macao Orchestra 2027 New Year’s Concert: TAO Dan…",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "region": "macao",
+      "location": "Macao Cultural Centre",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 20,
+      "highlighted": false
     },
     {
       "title": "WE LOVE LIVE",
@@ -2480,12 +2468,24 @@
       "highlighted": false
     },
     {
-      "title": "DeLuxe PrintPack Hong Kong 2027 (HKCEC)",
+      "title": "HKTDC Hong Kong International Licensing Show & Asian Licensing Conference 2027",
+      "start": "2027-04-27",
+      "end": "2027-04-29",
+      "region": "hk",
+      "location": "Hong Kong",
+      "url": "https://www.hktdc.com/event/hklicensingshow/en",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 14,
+      "highlighted": false
+    },
+    {
+      "title": "Home InStyle 2027 (HKCEC)",
       "start": "2027-04-27",
       "end": "2027-04-30",
       "region": "hk",
-      "location": "Guangdong 9 cities,Nansha New Area,Other Mainland cities,Qianhai Shekou,Hengqin New Area",
-      "url": "https://www.hktdc.com/event/deluxeprintpackhk",
+      "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area,Other Mainland cities",
+      "url": "https://www.hktdc.com/event/homeinstyle/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
       "highlightScore": 12,
@@ -2516,24 +2516,12 @@
       "highlighted": true
     },
     {
-      "title": "HKTDC Hong Kong International Licensing Show & Asian Licensing Conference 2027",
-      "start": "2027-04-27",
-      "end": "2027-04-29",
-      "region": "hk",
-      "location": "Hong Kong",
-      "url": "https://www.hktdc.com/event/hklicensingshow/en",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 14,
-      "highlighted": false
-    },
-    {
-      "title": "Home InStyle 2027 (HKCEC)",
+      "title": "DeLuxe PrintPack Hong Kong 2027 (HKCEC)",
       "start": "2027-04-27",
       "end": "2027-04-30",
       "region": "hk",
-      "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area,Other Mainland cities",
-      "url": "https://www.hktdc.com/event/homeinstyle/en",
+      "location": "Guangdong 9 cities,Nansha New Area,Other Mainland cities,Qianhai Shekou,Hengqin New Area",
+      "url": "https://www.hktdc.com/event/deluxeprintpackhk",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
       "highlightScore": 12,
@@ -2602,6 +2590,18 @@
       "highlighted": false
     },
     {
+      "title": "HKTDC World of Snacks 2027 (HKCEC)",
+      "start": "2027-07-14",
+      "end": "2027-07-20",
+      "region": "hk",
+      "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area,Other Mainland cities",
+      "url": "https://www.hktdc.com/event/worldofsnacks/en",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 16,
+      "highlighted": false
+    },
+    {
       "title": "HKTDC Hong Kong Book Fair 2027 (HKCEC)",
       "start": "2027-07-14",
       "end": "2027-07-20",
@@ -2626,18 +2626,6 @@
       "highlighted": true
     },
     {
-      "title": "HKTDC World of Snacks 2027 (HKCEC)",
-      "start": "2027-07-14",
-      "end": "2027-07-20",
-      "region": "hk",
-      "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area,Other Mainland cities",
-      "url": "https://www.hktdc.com/event/worldofsnacks/en",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 16,
-      "highlighted": false
-    },
-    {
       "title": "Tarek Atoui: The Ground, The Rain, and The Harvesters at M+",
       "start": "2027-07-31",
       "end": "2028-01-31",
@@ -2649,6 +2637,18 @@
       "sourceCategory": "Lifestyle",
       "highlightScore": 20,
       "highlighted": false
+    },
+    {
+      "title": "HKTDC Home Delights Expo 2027 (HKCEC)",
+      "start": "2027-08-12",
+      "end": "2027-08-16",
+      "region": "hk",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
+      "url": "https://www.hktdc.com/event/homedelights/en",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 28,
+      "highlighted": true
     },
     {
       "title": "HKTDC Beauty & Wellness Expo 2027 (HKCEC)",
@@ -2663,15 +2663,15 @@
       "highlighted": true
     },
     {
-      "title": "HKTDC Food Expo 2027 (HKCEC)",
+      "title": "HKTDC Hong Kong International Wine & Spirits Fair 2027 (HKCEC)",
       "start": "2027-08-12",
-      "end": "2027-08-16",
+      "end": "2027-08-14",
       "region": "hk",
-      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
-      "url": "https://www.hktdc.com/event/hkfoodexpo/en",
+      "location": "Hong Kong",
+      "url": "https://www.hktdc.com/event/hkwinefair",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 28,
+      "highlightScore": 36,
       "highlighted": true
     },
     {
@@ -2681,18 +2681,6 @@
       "region": "hk",
       "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/foodexpopro/en",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 28,
-      "highlighted": true
-    },
-    {
-      "title": "HKTDC Home Delights Expo 2027 (HKCEC)",
-      "start": "2027-08-12",
-      "end": "2027-08-16",
-      "region": "hk",
-      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
-      "url": "https://www.hktdc.com/event/homedelights/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
       "highlightScore": 28,
@@ -2711,15 +2699,15 @@
       "highlighted": true
     },
     {
-      "title": "HKTDC Hong Kong International Wine & Spirits Fair 2027 (HKCEC)",
+      "title": "HKTDC Food Expo 2027 (HKCEC)",
       "start": "2027-08-12",
-      "end": "2027-08-14",
+      "end": "2027-08-16",
       "region": "hk",
-      "location": "Hong Kong",
-      "url": "https://www.hktdc.com/event/hkwinefair",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
+      "url": "https://www.hktdc.com/event/hkfoodexpo/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 36,
+      "highlightScore": 28,
       "highlighted": true
     },
     {
@@ -2736,18 +2724,6 @@
       "highlighted": false
     },
     {
-      "title": "HKTDC Hong Kong Watch & Clock Fair 2027 (HKCEC)",
-      "start": "2027-09-07",
-      "end": "2027-09-11",
-      "region": "hk",
-      "location": "Other Mainland cities,Guangdong 9 cities,Nansha New Area,Hengqin New Area,Qianhai Shekou",
-      "url": "https://www.hktdc.com/event/hkwatchfair",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 26,
-      "highlighted": true
-    },
-    {
       "title": "Salon de TIME 2027 (HKCEC)",
       "start": "2027-09-07",
       "end": "2027-09-11",
@@ -2758,6 +2734,18 @@
       "sourceCategory": "Lifestyle",
       "highlightScore": 12,
       "highlighted": false
+    },
+    {
+      "title": "HKTDC Hong Kong Watch & Clock Fair 2027 (HKCEC)",
+      "start": "2027-09-07",
+      "end": "2027-09-11",
+      "region": "hk",
+      "location": "Other Mainland cities,Guangdong 9 cities,Nansha New Area,Hengqin New Area,Qianhai Shekou",
+      "url": "https://www.hktdc.com/event/hkwatchfair",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 26,
+      "highlighted": true
     },
     {
       "title": "CENTRESTAGE 2027 (HKCEC) ",
@@ -2785,18 +2773,6 @@
       "highlighted": false
     },
     {
-      "title": "electronicAsia 2027 (HKCEC)",
-      "start": "2027-10-13",
-      "end": "2027-10-16",
-      "region": "hk",
-      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
-      "url": "https://www.hktdc.com/event/electronicasia",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
-      "highlighted": false
-    },
-    {
       "title": "HKTDC Hong Kong Electronics Fair (Autumn Edition) 2027 (HKCEC)",
       "start": "2027-10-13",
       "end": "2027-10-16",
@@ -2807,6 +2783,18 @@
       "sourceCategory": "Lifestyle",
       "highlightScore": 26,
       "highlighted": true
+    },
+    {
+      "title": "electronicAsia 2027 (HKCEC)",
+      "start": "2027-10-13",
+      "end": "2027-10-16",
+      "region": "hk",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
+      "url": "https://www.hktdc.com/event/electronicasia",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
     },
     {
       "title": "HKTDC Hong Kong International Lighting Fair (Autumn Edition) 2027 (HKCEC)",

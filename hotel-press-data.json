@@ -1,7 +1,7 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
   "updatedAt": "2026-12-01",
-  "refreshedAt": "2026-12-01T19:55:03+08:00",
+  "refreshedAt": "2026-12-01T20:00:55+08:00",
   "windowDays": 14,
   "windowStart": "2026-11-17",
   "windowEnd": "2026-12-01",
@@ -60,7 +60,7 @@
       "sourceDomain": "en.sandsresortsmacao.com",
       "sourceUrl": "https://en.sandsresortsmacao.com/sands-lifestyle/press-release.html",
       "kind": "good-news",
-      "summary": "Sands China was a major sponsor of the 73rd Macau Grand Prix (19–22 November) and, through Sands Cares, organised community activities so local families could share race week, including a Grand Prix Museum visit and a day at the Guia Circuit. The programme invited members of Caritas Macau’s family support centre as part of Macao’s ‘tourism + sport’ development.",
+      "summary": "Sands China press: Sands China Hosts Community Events to Support 73rd Macau Grand Prix.",
       "rank": 3
     },
     {
@@ -73,7 +73,7 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM donated MOP 700,000 to the 43rd Walk for a Million, including proceeds from the Macau satellite of the 2026 World Alba White Truffle Charity Auction, and will field 3,000 staff, families and friends on 13 December. A cheque presentation was held at Grand Lisboa Macau.",
+      "summary": "SJM press: SJM Donates MOP700,000 to Support the 43rd Walk for a Million.",
       "rank": 4
     },
     {
@@ -99,7 +99,7 @@
       "sourceDomain": "en.sandsresortsmacao.com",
       "sourceUrl": "https://en.sandsresortsmacao.com/sands-lifestyle/press-release.html",
       "kind": "good-news",
-      "summary": "Sands China unveiled The Hall of Glory – Iec Long Firecracker Factory, a permanent attraction on the original Iec Long site, developed with Professors Jeffrey Shaw and Sarah Kenderdine and international creative teams. The exhibition passes down Macao’s century-old firecracker culture through historical research, conservation, art and technology.",
+      "summary": "Sands China press: Sands China’s Community Revitalization Programme Unveils ‘The Hall of Glory – Iec Long Firecracker Factory’.",
       "rank": 6
     }
   ]
