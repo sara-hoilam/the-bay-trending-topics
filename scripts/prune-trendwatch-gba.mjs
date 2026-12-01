@@ -117,8 +117,1559 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (
+      /神舟二十三|神23|神舟23|神二十三|巴基斯坦航天|巴航天员|巴铁航天|中国单次在轨|3名航天员|火流星|天宫土特产|神23从太空|神23返回|航天员返回地球/i.test(
+        t,
+      )
+    )
+      return "cluster:shenzhou-23-return-nov30";
+    if (/金正恩将访华|金正恩/.test(t)) return "cluster:kim-visit-china-nov30";
+    if (/蔣萬安|蒋万安|台灣九合一|九合一選舉/.test(t)) return "cluster:taiwan-9in1-nov30";
+    if (/娜然|霍啟剛|霍启刚|霍啟山|霍启山|霍家三/.test(t)) return "cluster:fok-family-nov30";
+    if (/股災|藍籌股|蓝筹股/.test(t)) return "cluster:hk-equities-nov30";
+    if (/阿仙奴對曼城|arsenal vs man city|兵工廠對曼城/.test(t))
+      return "cluster:ars-mci-nov30";
+    if (/暖冬|前冬冷后冬暖|南方多省将达30度|坏回暖/.test(t)) return "cluster:warm-winter-nov30";
+    if (/非物质文化遗产|保护好传承好/.test(t)) return "cluster:unesco-ich-nov30";
+    if (/个税专项附加扣除/.test(t)) return "cluster:iit-deduction-nov30";
+    if (/金价反弹|金饰克价/.test(t)) return "cluster:gold-nov30";
+    if (/开机广告/.test(t)) return "cluster:tv-boot-ads-nov30";
+    if (/青衣火警|青衣大火|青衣火燭/.test(t)) return "cluster:tsing-yi-fire-nov30";
+    if (/广州国际车展|2026广州国际车展|雷军晒小米汽车广州/.test(t))
+      return "cluster:gz-autoshow-nov30";
+    if (/董明珠|魏建军|跳槽不是.?偷人|车企亏本走量|当魏建军面训斥|现场发火魏建军/i.test(t))
+      return "cluster:dong-wei-gree-nov28";
+    if (/歼-?35a|歼35a|珠海航展|中国航展陆军|六爷.?来了/i.test(t))
+      return "cluster:zhuhai-airshow-j35-nov28";
+    if (/澳门居民珠海养老/i.test(t)) return "cluster:mo-zhuhai-elderly-nov28";
+    if (/普京打包粤菜|普京打包深圳|普京爱吃粤菜/i.test(t))
+      return "cluster:putin-sz-cantonese-nov26";
+    if (/apec结束深圳人/i.test(t)) return "cluster:sz-apec-factory-reset-nov28";
+    if (/本周中国多领域捷报|神舟二十四|巴基斯坦航天/i.test(t))
+      return "cluster:shenzhou-24-nov25";
+    if (/iphone20pro|曝苹果器重/i.test(t)) return "cluster:iphone20pro-nov28";
+    if (/金饰克价|金价真的大涨/i.test(t)) return "cluster:gold-nov28";
+    if (/沈伯洋|台灣選舉|台北市長選舉|美国资助沈伯洋/i.test(t))
+      return "cluster:taiwan-election-nov28";
+    if (/馬刺對湖人|spurs vs lakers|湖人\s*马刺/i.test(t))
+      return "cluster:sas-lal-nov28";
+    if (/八达通|八達通/i.test(t)) return "cluster:octopus-nov28";
+    if (/護照|遣返|护照漏页|将军澳|^passport$|大律師/i.test(t))
+      return "cluster:hksar-passport-nov26";
+    if (/广州车展|宋茜现身广州|东风日产nx7/i.test(t))
+      return "cluster:gz-autoshow-nov28";
+    if (/华为matex8/i.test(t)) return "cluster:huawei-matex8-nov28";
+    if (/问界汽车发布整车一体l3/i.test(t)) return "cluster:wenjie-l3-nov28";
+    if (/小鹏x9/i.test(t)) return "cluster:xpeng-x9-nov28";
+    if (/梁靖崑/i.test(t)) return "cluster:liang-jingkun-nov28";
+    if (/冯骥后ai时代/i.test(t)) return "cluster:fengji-ai-nov28";
+    if (/国考公共科目/i.test(t)) return "cluster:guokao-nov28";
+    if (/河湖安澜/i.test(t)) return "cluster:river-chief-nov28";
+    if (/中纪委：决不让腐败/i.test(t)) return "cluster:ccdi-nov28";
+    if (/彭文正/i.test(t)) return "cluster:peng-wenzheng-nov28";
+    if (/日本可能发生大规模地震/i.test(t)) return "cluster:japan-quake-alert-nov28";
+    if (/不是霸总就是重生|刷来刷去怎么还是这几张脸/i.test(t))
+      return "cluster:ai-shortdrama-nov28";
+    if (/于东来/i.test(t)) return "cluster:yu-donglai-sz-nov28";
+    if (/超級市場|佳宝食品/i.test(t)) return "cluster:kaibo-supermarket-nov28";
+    if (/非法集會|混合團體/i.test(t)) return "cluster:unlawful-assembly-nov28";
+    if (/^chelsea$|車路士|諾丁漢森林/i.test(t)) return "cluster:chelsea-nffc-nov28";
+    if (/拓荒者對勇士|trail blazers vs warriors/i.test(t))
+      return "cluster:por-gsw-nov28";
+    if (/^smartone$/i.test(t)) return "cluster:smartone-outage-nov28";
+    if (/月球上盖房子|太阳窑炉在月球/i.test(t)) return "cluster:lunar-bricks-nov28";
+    if (/开放是深圳|习近平在深圳的这四个比喻|深圳与生俱来的基因/i.test(t))
+      return "cluster:xi-shenzhen-apec-nov26";
+    if (/深圳给特朗普|特朗普念念不忘的帽子菜|帽子菜破案/i.test(t))
+      return "cluster:trump-hat-dish-nov26";
+    if (/APEC礼宾车/i.test(t)) return "cluster:apec-motorcade-nov26";
+    if (/6G啥时候能用上|6G要来了|8省市能用上6G|新一代通信网建设实施方案/i.test(t))
+      return "cluster:6g-plan-nov26";
+    if (/潘國靈|潘国灵/i.test(t)) return "cluster:poon-kwok-ling-nov26";
+    if (/宏福苑/i.test(t)) return "cluster:wang-fuk-court-anniv-nov26";
+    if (/護照|遣返|护照漏页|将军澳/i.test(t)) return "cluster:hksar-passport-nov26";
+    if (/蔡磊/i.test(t)) return "cluster:cai-lei-als-nov26";
+    if (/医保上线新功能/i.test(t)) return "cluster:yibao-cloud-nov26";
+    if (/立陶宛：希望台当局|民进党造势现场播放大陆爱国歌曲/i.test(t))
+      return "cluster:cross-strait-nov26";
+    if (/奧璇璧/i.test(t)) return "cluster:osullivan-hkjc-nov26";
+    if (/梁文锋/i.test(t)) return "cluster:liang-wenfeng-deepseek-nov26";
+    if (/神秘万吨大驱/i.test(t)) return "cluster:zhuhai-055-nov26";
+    if (/遇事就举报/i.test(t)) return "cluster:pd-malicious-reports-nov26";
+    if (/小学生只上半天学/i.test(t)) return "cluster:pd-half-day-school-nov26";
+    if (/黃錦輝|黄锦辉/i.test(t)) return "cluster:wong-kam-fai-nov26";
+    if (/黃永幟|黄永帜/i.test(t)) return "cluster:wong-wing-chi-nov26";
+    if (/詹姆斯刷新最老三双|众球星谈詹姆斯三双/i.test(t)) return "cluster:lebron-td-nov26";
+    if (/勇士對國王|warriors vs kings/i.test(t)) return "cluster:gsw-sac-nov26";
+    if (/thanksgiving 2026|感恩节/i.test(t)) return "cluster:thanksgiving-2026";
+    if (/陈吉宁|陳吉寧/i.test(t)) return "cluster:chen-jining-nov25";
+    if (
+      /神舟二十四|神舟24|神24发射|神24与空间站|巴基斯坦航天|巴基斯坦人齐唱|中国空间站第1次|中国人上太空从不足|中国航天.“神图”|神23神24航天员|巴航天官员|汤洪波母亲|神舟二十四号发射成功/i.test(
+        t,
+      )
+    )
+      return "cluster:shenzhou-24-nov25";
+    if (/国台办回应|特朗普称不支持台独|高市早苗最新涉台|高市别在世界舞台/i.test(t))
+      return "cluster:tao-takaichi-nov25";
+    if (/一老一小|护卫银发与童心|警惕针对一老一小/i.test(t))
+      return "cluster:old-young-care-nov25";
+    if (/港怡醫院/i.test(t)) return "cluster:gleneagles-leak-nov25";
+    if (/^水位$/i.test(t)) return "cluster:hk-water-level-nov25";
+    if (/六合彩/i.test(t)) return "cluster:marksix-nov25";
+    if (/欧冠|歐冠|champions league|阿仙奴對多蒙特|曼城對拿坡里|布魯日對利物浦|布鲁日對利物浦/i.test(t))
+      return "cluster:ucl-nov25";
+    if (/可口可乐不再标生产日期/i.test(t)) return "cluster:coke-date-nov25";
+    if (/舒某某/i.test(t)) return "cluster:shu-extradition-nov25";
+    if (/^黄金$|黄金历史上最大的几次暴跌/i.test(t)) return "cluster:gold-nov25";
+    if (/港漂/i.test(t)) return "cluster:hk-gangpiao-nov25";
+    if (/伊朗\s*婦女|伊朗婦女/i.test(t)) return "cluster:iran-women-nov25";
+    if (/小米汽车利润/i.test(t)) return "cluster:xiaomi-auto-profit-nov25";
+    if (/两年近30家机器人/i.test(t)) return "cluster:robot-startups-nov25";
+    if (/个人养老金/i.test(t)) return "cluster:personal-pension-nov25";
+    if (/马斯克说上海跳舞/i.test(t)) return "cluster:musk-shanghai-ai-nov25";
+    if (/nio in 2026|蔚来创新科技日/i.test(t)) return "cluster:nio-in-2026-nov25";
+    if (/德国外长震惊|从未见过这样的干预/i.test(t)) return "cluster:huang-nvidia-nov18";
+    if (/^omart$|omart megabox|omart hk/i.test(t)) return "cluster:omart-megabox-nov22";
+    if (/寶勒巷|尖沙咀車禍|尖沙咀宝勒巷/i.test(t)) return "cluster:bowrington-crash-nov22";
+    if (/利物浦對曼聯|曼聯對利物浦|馬泰斯·德里赫特|liverpool vs man|matthijs de ligt/i.test(t))
+      return "cluster:liv-mun-nov22";
+    if (/陳健波|陈健波/i.test(t)) return "cluster:chan-kin-por-ha-nov23";
+    if (/小一自行分配學位|自行分配學位|小一派位/i.test(t)) return "cluster:poa-discretionary-nov23";
+    if (/张雪回应给外卖员做电摩|张雪称外卖电摩|张雪计划推出外卖骑手电摩|张雪将推外卖骑手电摩/i.test(t))
+      return "cluster:zhangxue-emoto-zhuhai-nov22";
+    if (/小鹏ngp率先开放欧洲|小鹏汇天a868|a868飞行汽车/i.test(t))
+      return "cluster:xpeng-ngp-a868-nov23";
+    if (/三个时间坐标 读懂apec|特朗普深圳行照片14张|日本网友对比石破茂与高市apec/i.test(t))
+      return "cluster:sz-apec-nov19";
+    if (/某部委机关干部因犯间谍罪|某部委员工与间谍合作泄密/i.test(t))
+      return "cluster:spy-death-sentence-nov23";
+    if (/129万一支抗癌药进医保|原价129万一针的药/i.test(t)) return "cluster:cart-yibao-nov22";
+    if (/上交所、深交所、北交所打出重磅组合拳|上交所推动修订科创板做市规则|A股迎来三大利好|^a股$/i.test(t))
+      return "cluster:exchange-combo-nov22";
+    if (/余承东回应问界m7|余承东官宣问界新m7|问界新m8大规模交付|华为mate90air/i.test(t))
+      return "cluster:huawei-wenjie-nov23";
+    if (/金银价格双双上涨|华尔街：黄金已跌入超卖区域/i.test(t)) return "cluster:gold-silver-nov21";
+    if (/用魔力擦洗碗的人天塌了/i.test(t)) return "cluster:sz-magic-eraser-nov23";
+    if (/幼儿园要招2岁孩子了/i.test(t)) return "cluster:toddler-kindergarten-nov23";
+    if (/石破茂就中日关系再批高市早苗/i.test(t)) return "cluster:takaichi-apec-nov21";
+    if (/特朗普：美股下跌100%怪民主党|特朗普对菲开条件/i.test(t))
+      return "cluster:trump-markets-ph-nov23";
+    if (/赖清德沈伯洋穿日本祭祀服/i.test(t)) return "cluster:lai-shen-nov23";
+    if (/首次！055大驱向公众开放/i.test(t)) return "cluster:zhuhai-airshow-055-nov23";
+    if (/陶哲轩称没从ai证明中学到数学|黎曼猜想/i.test(t)) return "cluster:riemann-ai-nov21";
+    if (/fsdv15|特斯拉fsdv15|特斯拉在美推出fsd/i.test(t)) return "cluster:tesla-fsd-nov22";
+    if (/贝森特要求英伟达说明合规文化/i.test(t)) return "cluster:nvidia-bessent-nov23";
+    if (/claude lean|25万页ai黎曼|机构认证：claude证明|邓煜谈ai证明黎曼|邓煜回应ai证明黎曼|ai证明黎曼猜想传闻/i.test(t))
+      return "cluster:riemann-ai-nov21";
+    if (/特朗普回应深圳乘车|特朗普深圳不拉窗帘/i.test(t))
+      return "cluster:trump-sz-curtains-nov22";
+    if (/为推动亚太合作行稳致远|apec“中国年”留下这些珍贵瞬间/i.test(t))
+      return "cluster:sz-apec-nov19";
+    if (/金价跌势凌厉|金饰克价年内大跌|金价连跌想买想卖|国际金价为何持续下跌/i.test(t))
+      return "cluster:gold-silver-nov21";
+    if (/方力申/i.test(t)) return "cluster:alex-fong-swim-nov22";
+    if (/華倫·巴菲特|^巴菲特$/i.test(t)) return "cluster:buffett-donate-nov17";
+    if (/羽绒服生意变天了|羽绒服越来越像时装|399元和3万元羽绒服/i.test(t))
+      return "cluster:down-jacket-nov22";
+    if (/习近平总书记广东行/i.test(t)) return "cluster:xi-guangdong-nov22";
+    if (/菲律宾总统涉华/i.test(t)) return "cluster:ph-president-china-nov22";
+    if (/特斯拉在美推出fsd/i.test(t)) return "cluster:tesla-fsd-nov22";
+    if (/英伟达被曝会计/i.test(t)) return "cluster:nvidia-accounting-nov22";
+    if (/原价129万一针的药/i.test(t)) return "cluster:cart-yibao-nov22";
+    if (/中方回应美拟禁止中国企业获取美号码/i.test(t))
+      return "cluster:us-phone-ban-nov22";
+    if (/宇树机器人打了6分钟/i.test(t)) return "cluster:unitree-boxing-nov22";
+    if (/墨西哥总统迷上八段锦/i.test(t)) return "cluster:sz-apec-nov19";
+    if (/从琼崖烽火到开放自贸港/i.test(t)) return "cluster:hainan-ftp-nov22";
+    if (/深圳高清卫星影像/i.test(t)) return "cluster:sz-satellite-nov22";
+    if (/假deepseek网站/i.test(t)) return "cluster:fake-deepseek-nov22";
+    if (/神舟二十四号|神二十四|神24发射/i.test(t)) return "cluster:shenzhou-24-nov22";
+    if (/日媒逐帧解析特朗普无视高市/i.test(t)) return "cluster:takaichi-apec-nov21";
+    if (/特朗普：将与伊朗达成|特朗普施压停战泽连斯基/i.test(t))
+      return "cluster:trump-iran-ukraine-nov22";
+    if (/央视揭秘网络女主播/i.test(t)) return "cluster:cctv-livestream-nov22";
+    if (/看看人家深圳|特朗普说看看深圳|特朗普说深圳干净整洁|特朗普称赞深圳|深圳人又开始原装出街/i.test(t))
+      return "cluster:trump-praises-sz-nov21";
+    if (/黎曼猜想|riemann hypothesis|ai疑证明黎曼|ai证明黎曼|陶哲轩回应ai证明/i.test(t))
+      return "cluster:riemann-ai-nov21";
+    if (/anthropic/i.test(t)) return "cluster:anthropic-ipo-nov21";
+    if (/寒冷天氣警告|降雨、暴雪、大风|新一轮冷空气/i.test(t))
+      return "cluster:hk-cold-weather-nov21";
+    if (/金价银价大跳水|黄金跌到7字头|金价下跌花同样的钱|金市风险|菜百金条/i.test(t))
+      return "cluster:gold-silver-nov21";
+    if (/华尔街上演|美股崩跌|纳指今年涨幅|美股 ai泡沫|美股ai股遭抛售|英伟达市值掉了|大空头.*英伟达|英伟达遭sec|但斌称纳指/i.test(t))
+      return "cluster:us-ai-stocks-nov21";
+    if (/特朗普称不支持.“台独”|特朗普称不支持“台独”/i.test(t))
+      return "cluster:trump-taiwan-nov21";
+    if (/澳門賽車2026|macau grand prix/i.test(t)) return "cluster:macau-gp-nov21";
+    if (/不允许美企海外建数据中心/i.test(t)) return "cluster:trump-datacenter-nov21";
+    if (/高市搭讪特朗普|高市早苗拍特朗普|日网民吐槽高市/i.test(t))
+      return "cluster:takaichi-apec-nov21";
+    if (/腾讯姚顺雨|混元任何问题/i.test(t)) return "cluster:tencent-hunyuan-nov21";
+    if (/比亚迪折叠方向盘/i.test(t)) return "cluster:byd-yoke-nov21";
+    if (/问界m9车主开辅助驾驶熟睡|余承东纠正l3|余承东称l3|余承东称现在l2|余承东称现在还是l2|享界v8/i.test(t))
+      return "cluster:huawei-l3-sleep-nov21";
+    if (/像大鹏一样展翅高飞|多国领导人感谢中国|apec欢迎晚宴大厨|特朗普：中俄美元首会晤|特朗普涉中俄美最新表态/i.test(t))
+      return "cluster:sz-apec-nov19";
+    if (/世界首个、蝉联榜首|多领域捷报频传/i.test(t))
+      return "cluster:sz-supercomputer-nov17";
+    if (/袁记云饺|中国最大饺子店要上市/i.test(t)) return "cluster:yuanji-hkipo-nov21";
+    if (/gta\s*6|gta6|《gta 6》/i.test(t)) return "cluster:gta6-launch-nov19";
+    if (/張德康|张德康/i.test(t)) return "cluster:cuhk-cheung-tak-hong-nov19";
+    if (/mate90air|mate 90 air|华为最薄mate|华为将发布新款轻薄|华为mate90air|90air或刷新|何刚官宣两款超薄|华为将发布首款超薄智能手表|watchair|watch air|数码闲聊站称华为watch|数码闲聊站曝华为mate90/i.test(t))
+      return "cluster:huawei-mate90-air-nov19";
+    if (/deepseek算力|deepseek适配华为cann/i.test(t))
+      return "cluster:deepseek-compute-nov19";
+    if (/格力电器成被执行人|格力业绩下滑/i.test(t))
+      return "cluster:gree-zhuhai-nov19";
+    if (/微软6万员工|自愿离职资格/i.test(t))
+      return "cluster:msft-vsp-nov19";
+    if (/mega召回|宁德曾建议大事化小/i.test(t))
+      return "cluster:nio-mega-recall-nov19";
+    if (/英伟达承诺12月加薪/i.test(t))
+      return "cluster:nvidia-raise-nov19";
+    if (/马斯克现身特朗普车队|马斯克已到深圳/i.test(t))
+      return "cluster:musk-sz-apec-nov19";
+    if (/领克07gt/i.test(t)) return "cluster:lynxk-07gt-nov19";
+    if (/微信及wechat月活|微信比qq多/i.test(t)) return "cluster:wechat-mau-nov19";
+    if (/雷军称真正挣钱的ai|雷军在深圳回答/i.test(t)) return "cluster:leijun-sz-apec-nov19";
+    if (/芦玉菲/i.test(t)) return "cluster:lu-yufei-pension-nov19";
+    if (/豆包画13个鸡蛋|豆包画不对13个鸡蛋|豆包工作日活/i.test(t))
+      return "cluster:doubao-eggs-nov19";
+    if (/apec机器人咖啡师|apec会议礼宾车|apec礼宾车|外交跑腿天团/i.test(t))
+      return "cluster:sz-apec-nov19";
+    if (/apec|亚太经合|与时偕行|共创亚太|习近平主持apec|中俄美元首|普京沿红毯|普京笔不离手|特朗普谈欢迎仪式|特朗普和普京握手|特朗普晚宴后回酒店|白宫发布特朗普访华|特朗普在车内|特朗普感激中国|特朗普普京等步入会场|特朗普在车内向民众挥手|外媒记者点赞深圳|从一枚车厘子读懂亚太|世纪晚宴菜单|apec欢迎晚宴|集体合影前外宾|全世界都在等中俄美|围观特朗普不耽误深圳|希望我的祖国也能有一个深圳|习近平主席引航亚太|俄美运输机|到访深圳的在任美总统|卡尼抵达深圳|苏林抵达深圳|智利总统.*深圳|智利总统夫人|王兴兴.*apec|apec现场王兴兴|王兴兴低调进入|雷军董明珠王传福李彦宏|华强北生意|华强北什么都能买到|俄记者惊叹深圳华强北|用24小时 看深圳的apec|打工者的拖鞋梳子|还得是深圳|中国办会 为什么连颜色|深圳apec主持人|数说apec|特朗普宣布将访华|元首外交|深圳时间|会见韩国总统李在明|李在明与夫人|李在明夫妇|凌晨接机|中国排面|特朗普将于18日晚抵达深圳|特朗普说去中国|普京抵华|伊尔96|文莱领导人|泰国总理阿努廷|马来西亚总理向三军|董明珠APEC|APEC晚宴|香蜜公园|红旗车全流程|亚太共同体|亚太新机遇|世界湾区经济合作联盟|雷军晒深圳|雷军APEC|王传福王兴雷军/i.test(t))
+      return "cluster:sz-apec-nov19";
+    if (/黄仁勋|英伟达明确排除|英伟达员工吐槽|愿回归英伟达|黄仁勋辞职后首次发声/i.test(t))
+      return "cluster:huang-nvidia-nov18";
+    if (/robert pattinson|蝙蝠侠转行当007|james bond|007/i.test(t))
+      return "cluster:pattinson-bond-nov17";
+    if (/gpt6\.2|openai发布gpt6/i.test(t))
+      return "cluster:gpt62-astra-nov18";
+    if (/deepseek限额|deepseek用户呼吁取消7天/i.test(t))
+      return "cluster:deepseek-limit-nov18";
+    if (/蔚来高管回应爸爸我爱你/i.test(t))
+      return "cluster:nio-lightshow-nov18";
+    if (/供应商快被车企拖死/i.test(t))
+      return "cluster:auto-suppliers-nov18";
+    if (/41人没症状被ai查出早期肠癌/i.test(t))
+      return "cluster:ai-colon-cancer-nov18";
+    if (/金价一直下跌|^黄金$/i.test(t))
+      return "cluster:gold-price-nov18";
+    if (/巴菲特宣布捐赠|沃伦·巴菲特|^巴菲特$/i.test(t))
+      return "cluster:buffett-donate-nov17";
+    if (/小米辟谣汽车召回|徐洁云辟谣小米汽车召回/i.test(t))
+      return "cluster:xiaomi-recall-sms-nov17";
+    if (/中国超算再夺世界第一|灵晟/i.test(t))
+      return "cluster:sz-supercomputer-nov17";
+    if (/字节只差一个聊天软件/i.test(t))
+      return "cluster:bytedance-chat-nov17";
+    if (/李飞飞正式加入amd|李飞飞出任amd/i.test(t))
+      return "cluster:feifei-amd-nov17";
+    if (/英伟达发布rubin|英伟达推出高性能计算新平台/i.test(t))
+      return "cluster:nvidia-rubin-nov17";
+    if (/首饰金价格跌破|水贝商户|现货黄金回落/i.test(t))
+      return "cluster:gold-price";
+    if (/科创50指数涨超3%|芯片产业链反弹|a股芯片产业链/i.test(t))
+      return "cluster:ashares-chips-nov17";
+    if (/10月货物进出口同比增长/i.test(t))
+      return "cluster:cn-trade-oct-nov17";
+    if (/九部门：加强废旧动力电池|废旧动力电池回收/i.test(t))
+      return "cluster:nev-battery-recycle-nov17";
+    if (/360集团副总裁卜思南/i.test(t))
+      return "cluster:360-businan-nov17";
+    if (/超4500亿.“国家队”|国家队.*资金扫货a股/i.test(t))
+      return "cluster:national-team-ashares-nov17";
+    if (/yoasobi 香港演唱會|yoasobi 演唱會/i.test(t))
+      return "cluster:yoasobi-hk-nov17";
+    if (/大家\s*樂|^大家樂$/i.test(t))
+      return "cluster:cafedecoral-nov17";
+    if (/^將軍澳$/i.test(t)) return "cluster:tko-nov17";
+    if (/^胆固醇$/i.test(t)) return "cluster:cholesterol-nov17";
+    if (/伊隆·馬斯克/i.test(t)) return "cluster:musk-hk-nov17";
+    if (/張家輝演唱會|張家輝大娛樂騷/i.test(t))
+      return "cluster:nickcheung-concert-nov17";
+    if (/周润发组团跑山|乐施毅行者/i.test(t))
+      return "cluster:chow-yunfat-trailwalker-nov17";
+    if (/美国发布ai芯片远程访问|ai芯片1200万tpp|ai芯片新规拖累/i.test(t))
+      return "cluster:us-ai-chip-rule-nov17";
+    if (/17家车企被点名查账/i.test(t))
+      return "cluster:auto-audit-nov17";
+    if (/中核集团原总经理顾军/i.test(t))
+      return "cluster:gujun-cnecc-nov17";
+    if (/段永平减持英伟达/i.test(t))
+      return "cluster:duan-nvidia-nov17";
+    if (/黄仁勋x账号删除ceo|奥尔特曼谈黄仁勋离职/i.test(t))
+      return "cluster:nvidia-huang-resign-nov13";
+    if (/华为门店曝星芒|华为门店称星芒|华为osta|osta星芒/i.test(t))
+      return "cluster:huawei-osta-nov12";
+    if (/苹果2027年或推出18款|苹果2027年新品前瞻|苹果2027年计划发布/i.test(t))
+      return "cluster:apple-6iphone-2027-nov16";
+    if (/iphone20pro四微曲/i.test(t))
+      return "cluster:iphone20-pro-nov12";
+    if (/深圳一机器人6s店|脑控抓娃娃/i.test(t))
+      return "cluster:sz-bci-claw-nov17";
+    if (/ai漫剧看多了觉得真人变丑/i.test(t))
+      return "cluster:ai-manhua";
+    if (/习近平将同普京特朗普在深圳会晤|中俄美元首会晤将在深圳举行|习近平的深圳情缘/i.test(t))
+      return "cluster:xi-putin-trump-sz-nov16";
+    if (/世界目光聚焦中国/i.test(t)) return "cluster:sz-apec-nov14";
+    if (/苹果2027年计划发布|6款iphone/i.test(t)) return "cluster:apple-6iphone-2027-nov16";
+    if (/iphoneduo2|iphone duo/i.test(t)) return "cluster:iphone-duo2-nov16";
+    if (/苹果首款智能眼镜/i.test(t)) return "cluster:apple-glasses-nov16";
+    if (/美财长施压英伟达|黄仁勋考虑重返|李国庆说黄仁勋|曝黄仁勋亲自为英伟达|英伟达五千亿美元循环贷/i.test(t))
+      return "cluster:nvidia-huang-resign-nov13";
+    if (/西班牙對英格蘭|spain vs england|西班牙2比3英格兰|英格蘭對西班牙/i.test(t))
+      return "cluster:esp-eng-nov16";
+    if (/new world development|新世界供股|新世界股價/i.test(t)) return "cluster:nwd-halt-nov13";
+    if (/水贝商户|现货黄金回落/i.test(t)) return "cluster:gold-price";
+    if (/国产芯片融资/i.test(t)) return "cluster:cn-chip-financing-nov16";
+    if (/居家机器人/i.test(t)) return "cluster:home-robot-nov16";
+    if (/空气凤梨|深圳湾海关/i.test(t)) return "cluster:sz-air-plant-nov16";
+    if (/美火箭升空10分钟|美火箭未能将亚马逊卫星/i.test(t)) return "cluster:vulcan-amazon-nov16";
+    if (/鸿蒙装机量/i.test(t)) return "cluster:harmonyos-100m-nov16";
+    if (/创投资本撤离具身智能|回流半导体/i.test(t)) return "cluster:vc-embodied-ai-nov16";
+    if (/南北方大片地区气温将创新低/i.test(t)) return "cluster:china-cold-nov16";
+    if (/^a股$|创业板指再创新低/i.test(t)) return "cluster:ashares-nov16";
+    if (/在深圳解锁最酷黑科技/i.test(t)) return "cluster:sz-black-tech-nov16";
+    if (/新闻主播|新聞主播/i.test(t)) return "cluster:hk-news-anchor-nov16";
+    if (/^貧窮$|^贫穷$/i.test(t)) return "cluster:hk-poverty-nov16";
+    if (/肌少症/i.test(t)) return "cluster:sarcopenia-nov16";
+    if (/^折扣$/i.test(t)) return "cluster:hk-senior-day";
+    if (/blg庆功宴|业内谈blg夺冠/i.test(t)) return "cluster:blg-s16-nov15";
+    if (/因outlook故障受伤|因微软故障受伤/i.test(t)) return "cluster:ms-outlook-outage-nov13";
+    if (/blg夺冠|blg捧杯|blg一穿四|s16总决赛|s16全球总决赛|中国战队时隔5年|bin成为lpl|bin 世一上|bin夺冠后哭了|bin熬过所有非议|knight s16|knight夺冠|on：24年失败|神bin天降|blg是不是史上|若blg未夺冠雷鸟|雷鸟这双眼睛|blg夺冠刷屏|blg夺冠 b站|blg夺冠b站|blg夺冠tim|viper炸弹人|bin 赛后采访|lol 世界賽 2026|^blg$|中国战队blg|英雄联盟》将全面升级|ruler回应blg|jackeylove谈blg|央视新闻祝贺blg|jdg决赛后发文|暖阳夺冠发文|冠军皮肤/i.test(t))
+      return "cluster:blg-s16-nov15";
+    if (/马斯克回应spacex|spacex首次实现筷子|星舰超重型助推器/i.test(t))
+      return "cluster:spacex-chopsticks-nov15";
+    if (/暴雨\s*警告|暴雨警告/i.test(t)) return "cluster:hk-rain-warning-nov15";
+    if (/长者日|長者日/i.test(t)) return "cluster:hk-senior-day";
+    if (/港珠澳大橋馬拉松|港珠澳半馬/i.test(t)) return "cluster:hzmb-marathon-nov15";
+    if (/維港泳/i.test(t)) return "cluster:harbour-swim-nov15";
+    if (/央视曝光假牛肉/i.test(t)) return "cluster:fake-beef-nov15";
+    if (/常州造全球最大无人货运飞机|国产纯电商用飞机/i.test(t))
+      return "cluster:cargo-plane-nov15";
+    if (/葡萄牙對丹麥|portugal vs denmark|葡萄牙1比4|后c罗时代首战/i.test(t))
+      return "cluster:por-den-nov15";
+    if (/北京天津等9省区市有浓雾|多地强浓雾/i.test(t)) return "cluster:fog-warning-nov15";
+    if (/20克金镯子/i.test(t)) return "cluster:gold-price";
+    if (/deepseek崩了|deepseek服务不可用|^deepseek$|deepseek开放|deepseek api|deepseek五大接口|deepseek开源聊天/i.test(t))
+      return "cluster:deepseek-nov15";
+    if (/boss直聘|拒请咖啡/i.test(t)) return "cluster:boss-coffee-nov15";
+    if (/华为嫡系超聚变/i.test(t)) return "cluster:xfusion-ipo-nov15";
+    if (/华为小米中低端机运存/i.test(t)) return "cluster:hw-mi-ram-nov15";
+    if (/金钟奖|金鐘獎/i.test(t)) return "cluster:golden-bell-nov15";
+    if (/啟欣苑/i.test(t)) return "cluster:kai-yan-court-nov15";
+    if (/巴基斯坦等17国/i.test(t)) return "cluster:gaza-17nations-nov15";
+    if (/本周多领域硬核成果/i.test(t)) return "cluster:hardcore-achievements-nov15";
+    if (/人民日报三问希望小学/i.test(t)) return "cluster:xingping-school-nov15";
+    if (/多部门暗访组调查/i.test(t)) return "cluster:fire-inspection-nov15";
+    if (/国足张玉宁|国足2比0/i.test(t)) return "cluster:cft-nov15";
+    if (/日本對巴西|巴西對日本/i.test(t)) return "cluster:jpn-bra-friendly-nov15";
+    if (/outlook|微软.*宕机|microsoft outage|微软多项服务宕机|微软copilot|outlook 死機|outlook死機|微软道歉|传真机时代|金融圈退回/i.test(t))
+      return "cluster:ms-outlook-outage-nov13";
+    if (/黄仁勋辞职|黃仁勳辭職|黄仁勋卸任|黄仁勋一走|黄仁勋离场|黄仁勋离职|临时女CEO|临时CEO|英伟达市值蒸发|黄仁勋将失去|nvidia 股價|辉达股价|輝達股價|英伟达临时CEO|黄仁勋4万美元|接替黄仁勋|黄仁勋离职后硅谷|未归属股权|王腾谈黄仁勋|英伟达创18|英伟达女员工|英伟达被微软|英伟达超97|黄仁勋留下|黄仁勋首次全中文|对英伟达亮匕首|最后几小时内幕|英伟达创18个月|加速国产算力落地|英伟达的中枢瘫了|英伟达离职员工|考验英伟达ai增长|ai项目融资真空/i.test(t))
+      return "cluster:nvidia-huang-resign-nov13";
+    if (/推动构建亚太共同体|一组数据读懂apec|深圳盛装喜迎亚太|亚太宾朋|apec“中国年|apec中国年|在深圳科技触手可及|\bapec\b|亚太合作之道|4分钟读懂apec|习近平主席妙论亚太/i.test(t))
+      return "cluster:sz-apec-nov14";
+    if (/全美航班|美国所有航班暂停|911后第二次全美|空管系统故障|地面停飞|美国发生了一件不该发生|\bfaa\b|美國停飛|美高官回应全美停飞|美全国范围实施地面停飞|特朗普说空管|欧航空安全组织|停飞赴美航班/i.test(t))
+      return "cluster:faa-ground-stop-nov14";
+    if (/阿根廷對烏拉圭|argentina vs uruguay/i.test(t))
+      return "cluster:arg-uru-nov14";
+    if (/weather tomorrow|^天氣$|^weather$|驟雨|明天的天氣|香港天氣/i.test(t))
+      return "cluster:hk-weather-nov14";
+    if (/王晶回应|麻将女王/i.test(t)) return "cluster:mahjong-queen-nov14";
+    if (/华强北爆款|销量飙涨150/i.test(t)) return "cluster:huaqiangbei-ai-nov14";
+    if (/deepseek开放全家桶/i.test(t)) return "cluster:deepseek-api-nov14";
+    if (/spacex星舰|星舰第15/i.test(t)) return "cluster:starship-15-nov14";
+    if (/openai解散机器人/i.test(t)) return "cluster:openai-robots-nov14";
+    if (/遇到这4种电话|700号段|号码保护服务/i.test(t)) return "cluster:miit-700-nov14";
+    if (/铁路部门通报外籍旅客高铁吸烟/i.test(t)) return "cluster:12306-smoking-nov14";
+    if (/凝心聚力铸伟业|这场大会释放的重要信号|共襄中华民族|实现孙中山/i.test(t))
+      return "cluster:sun-yat-sen-160-nov12";
+    if (/在深圳科技触手可及/i.test(t)) return "cluster:sz-apec-nov12";
+    if (/^新世界$|新世界停牌/i.test(t)) return "cluster:nwd-halt-nov13";
+    if (/收入中位數|收入 中 位 數/i.test(t)) return "cluster:hk-median-income-nov13";
+    if (/black friday|黑色星期五/i.test(t)) return "cluster:black-friday-nov13";
+    if (/hkexpress|hk express|hong kong express/i.test(t)) return "cluster:hkexpress-nov13";
+    if (/驟雨/i.test(t)) return "cluster:hk-weather-nov9";
+    if (/周生生/i.test(t)) return "cluster:chowsangsang-nov13";
+    if (/董明珠|格力技校/i.test(t)) return "cluster:gree-zhuhai-school-nov13";
+    if (/黄正利/i.test(t)) return "cluster:hwang-jung-lee-nov13";
+    if (/汪明荃/i.test(t)) return "cluster:liza-wang-foshan-nov13";
+    if (/金价再迎暴跌|^金价$/i.test(t)) return "cluster:gold-price";
+    if (/matex8|mate x8/i.test(t)) return "cluster:huawei-mate-x8-nov12";
+    if (/流感毒株/i.test(t)) return "cluster:flu-strain-nov13";
+    if (/控烟不能总让乘客忍着/i.test(t)) return "cluster:12306-smoking-nov12";
+    if (/台湾青年：我们的身份证/i.test(t)) return "cluster:taiwan-id-province-nov13";
+    if (/刘欢/i.test(t)) return "cluster:liu-huan-obit-nov13";
+    if (/英格兰對克羅埃西亞|england vs croatia|歐國聯|nations league/i.test(t))
+      return "cluster:england-croatia-nl-nov13";
+    if (/容祖兒演唱會|容祖儿演唱会/i.test(t)) return "cluster:joey-yung-concert-nov10";
+    if (/alice huang|kimberly powell|黄仁勋婚外情|中方回应黄仁勋|黄仁勋承认出轨|黄仁勋出轨|我对妻子不忠|41年爱妻|黄仁勋曾称穿的都是妻子|出轨对象|出轨马斯克|黄仁勋闭门会/i.test(t))
+      return "cluster:jensen-huang-affair-nov10";
+    if (/孙中山/i.test(t)) return "cluster:sun-yat-sen-160-nov12";
+    if (/\bapec\b|深圳准备好了/i.test(t)) return "cluster:sz-apec-nov12";
+    if (/^油价$|油价今晚/i.test(t)) return "cluster:cn-fuel-nov12";
+    if (/霍启刚|霍啟剛|郭晶晶/i.test(t)) return "cluster:fok-guo-14th-nov12";
+    if (/霍啟山|霍启山|^娜然$|娜然 霍|霍启山娜然/i.test(t))
+      return "cluster:fok-naran-wedding-nov12";
+    if (/李彦宏|百度世界2026/i.test(t)) return "cluster:baidu-world-nov12";
+    if (/比亚迪.*轮辋|轮辋装反|大唐轮辋/i.test(t)) return "cluster:byd-rim-nov12";
+    if (/claude.*封号/i.test(t)) return "cluster:claude-ban-nov12";
+    if (/iphone20pro|iphone 20 pro/i.test(t)) return "cluster:iphone20-pro-nov12";
+    if (/星芒|osta/i.test(t)) return "cluster:huawei-osta-nov12";
+    if (/mate x8/i.test(t)) return "cluster:huawei-mate-x8-nov12";
+    if (/奔驰.*中国|100%为中国|邓承浩|在中国车要大得惊人/i.test(t))
+      return "cluster:benz-china-nov12";
+    if (/冷鋒|cold front/i.test(t)) return "cluster:hk-cold-front-nov12";
+    if (/anthropic/i.test(t)) return "cluster:anthropic-amd-nov12";
+    if (/赵丽颖/i.test(t)) return "cluster:zhaoliying-hongguo-nov12";
+    if (/山姆.*羽绒服|羽绒服断货/i.test(t)) return "cluster:sams-down-nov12";
+    if (/大美|高迪/i.test(t)) return "cluster:damei-gaodi-nov12";
+    if (/后会友期/i.test(t)) return "cluster:houhuiyouqi-nov12";
+    if (/nba\s*直播/i.test(t)) return "cluster:nba-live-nov12";
+    if (/bigbang/i.test(t)) return "cluster:bigbang-hk-nov12";
+    if (/机械臂分拣/i.test(t)) return "cluster:robot-arm-nov12";
+    if (/domestic helper visa/i.test(t)) return "cluster:hk-fdh-visa-nov12";
+    if (/居者有其屋/i.test(t)) return "cluster:hos-nov12";
+    if (/小学生只上半天学/i.test(t)) return "cluster:half-day-primary-nov12";
+    if (/700号段/i.test(t)) return "cluster:miit-700-nov12";
+    if (/gemini decisions/i.test(t)) return "cluster:gemini-decisions-nov12";
+    if (/台积电十月营收/i.test(t)) return "cluster:tsmc-oct-nov12";
+    if (/脑机接口产品卖爆/i.test(t)) return "cluster:bci-sales-nov12";
+    if (/高市预设开战|高市早苗/i.test(t)) return "cluster:takaichi-nov12";
+    if (/12306回应外籍游客/i.test(t)) return "cluster:12306-smoking-nov12";
+    if (/黄金价格下跌|^黄金$/i.test(t)) return "cluster:gold-price";
+    if (/77万亿存款/i.test(t)) return "cluster:deposits-77tn-nov12";
+    if (/刚提车就降价|理想回应背刺/i.test(t)) return "cluster:li-auto-price-nov12";
+    if (/车辆召回谣言/i.test(t)) return "cluster:recall-rumour-nov12";
+    if (/现代人为什么越来越不敢接电话/i.test(t)) return "cluster:cn-phone-scam-nov12";
+    if (/决不能让一个梗毁掉/i.test(t)) return "cluster:jiahao-meme-nov12";
+    if (/双十一战绩/i.test(t)) return "cluster:double11-results-nov12";
+    if (/电脑双十一没降价/i.test(t)) return "cluster:pc-rental-d11-nov12";
+    if (/黄仁勋退出两场|谁能接管英伟达|英伟达除黄仁勋|英伟达接班人|失去黄仁勋英伟达|英伟达市值一夜蒸发|英伟达内部调查/i.test(t))
+      return "cluster:nvidia-succession-nov10";
+    if (/^nvda$|\bnvidia\b|^英伟达$|megaspeed|英伟达大劫案|专家解读英伟达/i.test(t))
+      return "cluster:nvidia-nov9";
+    if (/黃仁勳|^黄仁勋$|黄仁勋 megaspeed|黄仁勋我坚定/i.test(t))
+      return "cluster:jensen-huang-affair-nov10";
+    if (/大\s*快活|大快活快餐/i.test(t)) return "cluster:fairwood-nov10";
+    if (/容祖兒演唱會|容祖儿演唱会/i.test(t)) return "cluster:joey-yung-concert-nov10";
+    if (/^長假$|悠長假期|悠长假期/i.test(t)) return "cluster:long-vacation-viutv-nov10";
+    if (/幻彩詠香江|幻彩咏香江/i.test(t)) return "cluster:symphony-of-lights-nov10";
+    if (/跨越山海的双向奔赴|进博会.“一米展台”|进博会「一米展台」|浦江潮涌共赴进博|第九届进博会|进博会亮点/i.test(t))
+      return "cluster:ciie-nov10";
+    if (/学龄人口已经达峰|改造2万间4人|鼓励用人单位办托/i.test(t))
+      return "cluster:ndrc-livelihood-nov10";
+    if (/华为推出全新小折叠|华为小折叠电脑|华为曝光全新小折|华为matebook|matebookfolds|余承东用魔术打开华为/i.test(t))
+      return "cluster:huawei-matebook-fold-nov10";
+    if (/特斯拉中国10月销量|特斯拉国内10月销量/i.test(t))
+      return "cluster:tesla-cn-oct-sales-nov10";
+    if (/立陶宛.*台湾代表处|台湾代表处.*改名/i.test(t))
+      return "cluster:lithuania-taiwan-office-nov10";
+    if (/小米四款车|小米4款车|小米澎程n70|雷军回应10月|雷军回应小米澎程/i.test(t))
+      return "cluster:xiaomi-auto-oct-nov10";
+    if (/问界m9断轴/i.test(t)) return "cluster:aito-m9-axle-nov10";
+    if (/勇士對鵜鶘|warriors vs pelicans/i.test(t)) return "cluster:gsw-pelicans-nov10";
+    if (/^weather$|香港天氣|特別天氣提示/i.test(t)) return "cluster:hk-weather-nov9";
+    if (/明天的天氣|hk weather|^天文台$|^天氣$|東北季風/i.test(t))
+      return "cluster:hk-weather-nov9";
+    if (/曼聯對阿斯頓維拉|man utd vs aston villa|曼联4-4维拉|曼联4-4维拉/i.test(t))
+      return "cluster:manutd-villa-nov9";
+    if (/電梯|电梯|人行天桥|便民扶梯|只建不养|建而不用|赣州连夜成立调查组/i.test(t))
+      return "cluster:unused-lifts-nov9";
+    if (/感悟五年规划|五年规划的中国智慧/i.test(t))
+      return "cluster:five-year-plan-nov9";
+    if (/光刻机|新一代光刻机/i.test(t))
+      return "cluster:cn-lithography-nov9";
+    if (/把想法带到中国就能实现|透过关键词解码进博会/i.test(t))
+      return "cluster:ciie-nov9";
+    if (/香港进口冷藏鸡腿|强力霉素超标/i.test(t))
+      return "cluster:hk-chicken-doxy-nov9";
+    if (/铁门.?特遣|特朗普威胁1小时炸38座桥|特遣行动正全面展开/i.test(t))
+      return "cluster:trump-irongate-nov9";
+    if (/油价一周暴跌超16%/i.test(t))
+      return "cluster:oil-crash-nov9";
+    if (/老人数量第一次比孩子多/i.test(t))
+      return "cluster:cn-ageing-nov9";
+    if (/双十一|雙十一|天猫双11/i.test(t))
+      return "cluster:double11-nov9";
+    if (/卫星互联网低轨29组/i.test(t))
+      return "cluster:leo-sat-nov9";
+    if (/新能源车电池面临脱保/i.test(t))
+      return "cluster:nev-battery-warranty-nov9";
+    if (/付鹏称ai浪潮全部亏损/i.test(t))
+      return "cluster:fupeng-ai-nov9";
+    if (/软银高杠杆押注ai|软银涡轮机订单违约/i.test(t))
+      return "cluster:softbank-ai-nov9";
+    if (/马斯克交棒孙正义|马斯克 openai|马斯克 OpenAI/i.test(t))
+      return "cluster:musk-openai-nov9";
+    if (/华为大折叠x9|荣耀700真机/i.test(t))
+      return "cluster:huawei-fold-nov9";
+    if (/claire liu|alexandra eala/i.test(t))
+      return "cluster:claire-liu-nov9";
+    if (/至尊沙田|大衛施華|大卫施华/i.test(t))
+      return "cluster:david-silva-hk-nov8";
+    if (/blg战胜t1|blg成首支|blg晋级s16|blg翻过了那座山|blg翻盘t1|blg对战t1|blg对战gen|faker告别s16|faker太夸张|faker尽力了|中国战队首次在世界赛bo5战胜t1|战胜t1 就在今天|xun艺高人胆大|bin 世一上|on萨勒芬妮|lpl终结t1|管泽元说blg|众解说回应blg|^t1$|lol 世界賽/i.test(t))
+      return "cluster:lol-worlds-2026";
+    if (/总书记投下庄严一票|全过程人民民主的庄严一票/i.test(t))
+      return "cluster:xi-npc-vote-nov7";
+    if (/暴雨暴雪大降温|8省份大到暴雪|大风\+寒潮|河北秦皇岛暴雪/i.test(t))
+      return "cluster:cn-blizzard-nov8";
+    if (/^earthquake$|日本地震|名古屋/i.test(t)) return "cluster:nagoya-quake-nov8";
+    if (/以色列总统没有选择内塔尼亚胡|对手获权组阁 内塔尼亚胡/i.test(t))
+      return "cluster:israel-eisenkot-nov8";
+    if (/消费[“”"]新故事|共赴进博之约|进博会上的硬核|进博会10项黑科技|中国餐桌把东南亚榴莲/i.test(t))
+      return "cluster:ciie-consumption-nov8";
+    if (/ig0比3不敌gen|gen战胜ig|theshy评分|jiaqi失误|jiaqi评论区|ig队史首次|chovy首次|chovy刷新|chovy悟道|ig输gen|ig对战gen|ig选手赛后|blg lpl最后的希望|ruler谈ig/i.test(t))
+      return "cluster:s16-ig-gen-nov8";
+    if (/国乒男单今年6站|国乒六站冠军赛仅孙颖莎|国乒女单连输|国乒法兰克福冠军赛全军覆没/i.test(t))
+      return "cluster:wtt-frankfurt-nov8";
+    if (/奔驰承认l3|未来自动驾驶汽车变健身房/i.test(t)) return "cluster:benz-l3-nov8";
+    if (/仰望鼎曜/i.test(t)) return "cluster:yangwang-altior-nov8";
+    if (/富士康印度工厂/i.test(t)) return "cluster:foxconn-india-nov8";
+    if (/人民网三评.?字节时间/i.test(t)) return "cluster:bytedance-time-nov8";
+    if (/諾丁漢森林對曼城|诺丁汉森林对曼城|曼城离谱崩盘/i.test(t))
+      return "cluster:forest-mancity-nov8";
+    if (/瓦倫西亞對皇家馬德里|瓦伦西亚对皇家马德里|皇马与瓦伦西亚爆发冲突/i.test(t))
+      return "cluster:valencia-madrid-nov8";
+    if (/今天第27个中国记者节|当影视名场面遇到记者|以《武林外传》的方式打开记者节/i.test(t))
+      return "cluster:journalists-day-nov8";
+    if (/歼-15dt|歼-15DT/i.test(t)) return "cluster:fujian-j15dt-nov8";
+    if (/^大衛施華$|^大卫施华$|至尊沙田/i.test(t)) return "cluster:david-silva-hk-nov8";
+    if (/不想打工.的人形机器人|人形机器人在仓库吃灰/i.test(t))
+      return "cluster:humanoid-robot-dust-nov8";
+    if (/梁文锋deepseek不止国运级/i.test(t)) return "cluster:deepseek-liang-nov8";
+    if (/黑客花15美元卷走币安/i.test(t)) return "cluster:binance-hack";
+    if (/anthropic估值预期骤降/i.test(t)) return "cluster:anthropic-ipo";
+    if (/苹果折叠屏铰链|iphone20外观|iphone18电池|史上电池容量最大标准iphone|网传18标准和18e|macbookneo系列|苹果披露机器人大脑/i.test(t))
+      return "cluster:apple-hw-nov8";
+    if (/多地官宣调整中小学上学时间/i.test(t)) return "cluster:school-time-nov8";
+    if (/赵心童吴宜泽包揽斯诺克/i.test(t)) return "cluster:zhao-xintong-nov8";
+    if (/我国新一代通信网重要突破/i.test(t)) return "cluster:cn-telecom-nov8";
+    if (/马斯克高度评价中国车企/i.test(t)) return "cluster:musk-cn-auto-nov8";
+    if (/苹果halo调用千问|宇树g1/i.test(t)) return "cluster:apple-qwen-unitree-nov8";
+    if (/华为畅享100/i.test(t)) return "cluster:huawei-enjoy100-nov8";
+    if (/美国大模型算力或搬中国/i.test(t)) return "cluster:us-compute-china-nov8";
+    if (/央视曝光.“免费鉴宝/i.test(t)) return "cluster:cctv-antique-scam-nov8";
+    if (/央企中国国新：将举报/i.test(t)) return "cluster:china-reform-holdings-nov8";
+    if (/^羅艷卿$|^罗艳卿$/i.test(t)) return "cluster:lo-yim-hing-100";
+    if (/^公仔 麵$|^公仔麵$|^公仔面$/i.test(t)) return "cluster:doll-noodles-nov7";
+    if (/美國中期選舉|美国中期选举|中期选举|^中期選舉$|midterm elections|us midterm|us election|democratic party|republican party|美媒预计民主党|美国举行中期选举|美国中期选举杀出|特朗普中期选举|中期选举的四个|民主党称数据中心|民主党ai监管/i.test(t))
+      return "cluster:us-midterms-2026";
+    if (/马兴瑞被提起公诉|^马兴瑞$/i.test(t)) return "cluster:ma-xingrui-indictment";
+    if (/^金价$|金价急涨买还是卖/i.test(t)) return "cluster:gold-price-nov5";
+    if (/^a股$|a股今天继续大涨|创业板指翻红|美股史诗级暴涨|美股收盘 中国资产爆发/i.test(t))
+      return "cluster:ashare-us-rebound-nov5";
+    if (/内存涨价|内存短缺|存储巨头预警|手机厂商囤货锁产能/i.test(t))
+      return "cluster:memory-price-hike";
+    if (/6g有啥不一样|6g来了能做啥|乌镇峰会解锁6g|重温习主席的乌镇/i.test(t))
+      return "cluster:wuzhen-6g-nov5";
+    if (/福建舰/i.test(t)) return "cluster:fujian-carrier-nov5";
+    if (/广东明确：手机|电话手表不得带入校/i.test(t)) return "cluster:gd-phone-ban-nov5";
+    if (/深圳禁鸣喇叭/i.test(t)) return "cluster:sz-horn-ban-nov5";
+    if (/第九届进博会|进博会亮点/i.test(t)) return "cluster:ciie-9-nov5";
+    if (/嫁金钗/i.test(t)) return "cluster:gilded-hairpin-ai";
+    if (/全面从严治党|全面从严治军/i.test(t)) return "cluster:plenum-party-pla";
+    if (/長者\s*日|百佳超級市場/i.test(t)) return "cluster:hk-senior-day";
+    if (/^立冬$|今日立冬|立冬 2026|立冬时节|立冬上淘宝|立冬了又可以看/i.test(t))
+      return "cluster:lidong-2026";
+    if (/t1 vs kc|t1战胜kc|t1淘汰kc|t1晋级半决赛|s16半决赛|faker说很可惜blg/i.test(t))
+      return "cluster:t1-s16-nov7";
+    if (/特朗普任命新白宫办公厅主任/i.test(t)) return "cluster:trump-chief-staff-nov7";
+    if (/特朗普称打伊朗不算战争/i.test(t)) return "cluster:trump-iran-nov7";
+    if (/谁在把女性隐私|人民日报评女厕偷拍|偷拍黑产/i.test(t))
+      return "cluster:hidden-camera-nov7";
+    if (/全过程人民民主的庄严一票/i.test(t)) return "cluster:xi-npc-vote-nov7";
+    if (/余艳红/i.test(t)) return "cluster:yu-yanhong-nov7";
+    if (/第三个4万亿城市|深圳gdp/i.test(t)) return "cluster:sz-4tn-gdp-nov7";
+    if (/鹏城花开共赴apec|康辉深圳拍视频/i.test(t)) return "cluster:sz-apec-flowers-nov7";
+    if (/小米澎程主驾车门/i.test(t)) return "cluster:xiaomi-pengcheng-crash-nov7";
+    if (/iphone20按键|苹果静音键将退幕/i.test(t)) return "cluster:iphone20-buttons-nov7";
+    if (/天宫.将迎首位外籍|中国空间站将迎来1名外籍|外籍航天员/i.test(t))
+      return "cluster:css-foreign-astronaut-nov7";
+    if (/触屏macbook|触控macbook|苹果首款触控|macbookpro 硬件/i.test(t))
+      return "cluster:macbook-touch-nov7";
+    if (/惠康88|百佳 88|屈臣氏88/i.test(t)) return "cluster:hk-88off-nov7";
+    if (/^八達通$|^八达通$/i.test(t)) return "cluster:octopus-nov7";
+    if (/^圍標$|^围标$/i.test(t)) return "cluster:hk-bid-rigging-nov7";
+    if (/^人民币$|^人民幣$/i.test(t)) return "cluster:rmb-nov7";
+    if (/艾佛頓對科芬特里|愛華頓 對 考文垂|everton.*coventry/i.test(t))
+      return "cluster:everton-coventry-nov7";
+    if (/中央气象台发布暴雪|暴雪黄色预警/i.test(t)) return "cluster:cma-blizzard-nov7";
+    if (/首套首条首台/i.test(t)) return "cluster:hardcore-tech-nov7";
+    if (/波尔津吉斯/i.test(t)) return "cluster:porzingis-nov7";
+    if (/^公仔麵$|^公仔面$/i.test(t)) return "cluster:doll-noodles-nov7";
+    if (/^楊受成$|^杨受成$/i.test(t)) return "cluster:yeung-sau-shing-nov7";
+    if (/神24载人飞行任务标识/i.test(t)) return "cluster:shenzhou24-logo-nov7";
+    if (/特斯拉将逐步停产cybertruck/i.test(t)) return "cluster:cybertruck-nov7";
+    if (/iphoneduo适配|苹果高管回应iphoneduo/i.test(t)) return "cluster:iphone-duo-adapt-nov7";
+    if (/谷神星二号/i.test(t)) return "cluster:ceres-2-nov7";
+    if (/微软收缩ai算力/i.test(t)) return "cluster:msft-gpu-lease-nov7";
+    if (/deepseek主动/i.test(t)) return "cluster:deepseek-cn-chips-nov7";
+    if (/收1\.98万误转账/i.test(t)) return "cluster:mistaken-transfer-nov7";
+    if (/黃之鋒|黄之锋/i.test(t)) return "cluster:joshua-wong";
+    if (/布拉格斯拉維亞對兵工廠|slavia prague vs arsenal/i.test(t))
+      return "cluster:slavia-arsenal-ucl";
+    if (/萊比錫rb對曼城|leipzig.*man city/i.test(t)) return "cluster:leipzig-city-ucl";
+    if (/前claude code|cat wu|加入openai/i.test(t)) return "cluster:cat-wu-openai";
+    if (/苹果天气|iphone系统天气|iphone天气|气象局回应苹果|苹果客服回应天气|苹果已修复天气|天气bug|天气app预报极端/i.test(t))
+      return "cluster:iphone-weather-bug-nov4";
+    if (/^fraud$|^詐騙$|^诈骗$|電信詐騙|电信诈骗|清华留英硕士|疑遇电诈|东南亚电诈/i.test(t))
+      return "cluster:hk-fraud";
+    if (/曼聯對羅馬|man utd vs roma/i.test(t)) return "cluster:manutd-roma-ucl";
+    if (/巴塞隆納對阿斯頓維拉|barcelona vs aston villa|巴萨3-0阿斯顿维拉/i.test(t))
+      return "cluster:barca-villa-ucl";
+    if (/上汽奥迪.*买一赠一|买一赠一.*立案/i.test(t)) return "cluster:saic-audi-promo";
+    if (/小鹏mona|mona l05/i.test(t)) return "cluster:xpeng-mona-l05";
+    if (/美的.*回购/i.test(t)) return "cluster:midea-buyback";
+    if (/王毅.*菲律宾|不可容忍.*菲律宾/i.test(t)) return "cluster:wangyi-philippines";
+    if (/10万亿元大产业|集成电路等6大/i.test(t)) return "cluster:ndrc-10tn-industries";
+    if (/deepseekv5|deepseek v5|昇腾训练/i.test(t)) return "cluster:deepseek-v5";
+    if (/百\s*佳\s*88|百佳超市|parknshop/i.test(t)) return "cluster:parknshop-88";
+    if (/小米su7u|su7u纽北/i.test(t)) return "cluster:xiaomi-su7u-nurb";
+    if (/贺兰山失联|深圳女孩/i.test(t)) return "cluster:sz-helan-missing";
+    if (/特朗普称年底结束对以色列/i.test(t)) return "cluster:trump-israel-aid";
+    if (/^天氣$|^weather$|明天的天氣|天氣預報|香港天文台|^天文台$/.test(t))
+      return "cluster:hk-weather-nov3";
+    if (/iphone\s*duo|iphoneduo|特努斯回应|特努斯称iphone|一个成功的黄牛|duo屏幕/i.test(t))
+      return "cluster:iphone-duo";
+    if (/雷军误写小米yu7|雷军：小米yu7|雷军回应小米yu7|小米yu7保值|yu7一年期保值|yu7一年保值/i.test(t))
+      return "cluster:xiaomi-yu7-nov3";
+    if (/世界互联网大会乌镇|乌镇峰会|举报共治 护企远航|9图看中国互联网|全球仍有约20亿人尚未接入互联网/.test(t))
+      return "cluster:wuzhen-wic-2026";
+    if (/母亲河|黄河治理80年|让母亲河永续|让这条母亲河/.test(t)) return "cluster:yellow-river-80";
+    if (/最强厄尔尼诺|厄尔尼诺影响明显/.test(t)) return "cluster:elnino-2026";
+    if (/央行出手缓释人民币|外汇存款准备金率/.test(t)) return "cluster:pboc-fx-rrr-nov3";
+    if (/特朗普放话不在乎台海|没人在乎台海/.test(t)) return "cluster:trump-taiwan-strait";
+    if (/利物浦對兵工廠|liverpool vs arsenal|阿仙奴/.test(t))
+      return "cluster:liverpool-arsenal-nov3";
+    if (/gpt6不训练|gpt-6|gpt6/.test(t)) return "cluster:gpt6-weights";
+    if (/社保欠缴处罚/.test(t)) return "cluster:social-security-fine";
+    if (/国际油价大幅下跌|美袭击伊朗格什姆|美官员称美袭击伊朗/.test(t))
+      return "cluster:oil-iran-qeshm";
+    if (/美佛州坠机|美坠机遇难者/.test(t)) return "cluster:florida-jet-crash";
+    if (/張世華醫生|^張世華$/.test(t)) return "cluster:cheung-sai-wah";
+    if (/周慧賢|aqua chow/.test(t)) return "cluster:aqua-chow-trial";
+    if (/邱達根|曾俊華/.test(t)) return "cluster:chiu-tsang-crowd";
+    if (/佳宝食品|佳寶食品/.test(t)) return "cluster:kaibo-8off";
+    if (/港\s*漂|^港漂$/.test(t)) return "cluster:hk-drifters";
+    if (/紐卡索聯對艾佛頓|newcastle vs everton/.test(t)) return "cluster:newcastle-everton";
+    if (/勇士對太陽|warriors vs suns/.test(t)) return "cluster:warriors-suns";
+    if (/美國中期選舉|^中期選舉$/.test(t)) return "cluster:us-midterms-2026";
+    if (/kimi antonelli|\bf1\b|formula 1/.test(t)) return "cluster:f1-antonelli";
+    if (/陳奕迅演唱會抽籤|eason chan 抽籤|陳奕迅抽籤/.test(t))
+      return "cluster:eason-cityline";
+    if (/切爾西對曼聯|chelsea vs man utd|車路士對曼聯/i.test(t))
+      return "cluster:chelsea-manutd-2026";
+    if (/北都馬拉松|北部都會區馬拉松|北部都会区马拉松/i.test(t))
+      return "cluster:northern-metropolis-marathon";
+    if (/雷军回应小米汽车10月|李肖爽回应小米汽车10月|小米汽车10月交付/i.test(t))
+      return "cluster:xiaomi-oct-deliveries";
+    if (/不要加杠杆太吓人了/i.test(t)) return "cluster:ashare-leverage";
+    if (/巴塞隆納對艾拉維斯|barcelona vs alavés|barcelona vs alaves/i.test(t))
+      return "cluster:barca-alaves";
+    if (/熱刺對水晶宮/i.test(t)) return "cluster:spurs-palace";
+    if (/ac米蘭對國際米蘭/i.test(t)) return "cluster:milan-derby";
+    if (/内存涨价手机售价|内存涨价用户换机/i.test(t)) return "cluster:memory-price-hike";
+    if (/DeepSeek发布全新Agent/i.test(t)) return "cluster:deepseek-agent";
+    if (/梦舟揽月|中国人登月不是说说|载人月球探测|我国计划2030年前载人登月/i.test(t))
+      return "cluster:cn-moon-2030";
+    if (/蔡磊.*脑机|脑机接口拥抱儿子/i.test(t)) return "cluster:cai-lei-bci";
+    if (/近5000字公报|解读持之以恒推进全面从严治党|党的二十届五中全会侧记/i.test(t))
+      return "cluster:plenum-20-5";
+    if (/国乒男单全部出局|国乒男单连续三届|国乒男单无缘蒙彼利埃|国乒包揽女单四强|孙颖莎把早田希娜|蒯曼4比2淘汰张本美和|蒯曼说赢在有必胜信念|林诗栋3比4负莫雷加德/i.test(t))
+      return "cluster:wtt-montpellier-2026";
+    if (/何永賢|房屋局局長|房屋署/.test(t)) return "cluster:winnie-ho-resign";
+    if (/\bbinance\b|binance hack|bitcoin price usd/i.test(t)) return "cluster:binance-hack";
+    if (/萬聖節|halloween|trick or treat/i.test(t)) return "cluster:halloween-2026";
+    if (/美酒佳餚/.test(t)) return "cluster:wine-dine-2026";
+    if (/英特尔创52|英特尔美股暴跌|英特尔暴跌|纳指收跌2\.9|英特尔暴跌28|^英特尔$|英特尔暴跌原因/.test(t))
+      return "cluster:intel-crash";
+    if (/蘋果反超英伟达|苹果反超英伟达/.test(t)) return "cluster:aapl-nvda-mcap";
+    if (/华尔街|華爾街|intel 股價/.test(t)) return "cluster:intel-crash";
+    if (/习近平同德国总统|施泰因迈尔/.test(t)) return "cluster:steinmeier-china";
+    if (/生娃基本不花钱/.test(t)) return "cluster:childbirth-free-2026";
+    if (/深圳小学生用流利英语/.test(t)) return "cluster:sz-apec-kids";
+    if (/香港警方捣毁涉黑/.test(t)) return "cluster:hk-triad-drugs";
+    if (/076型兩棲|076型两栖|四川舰/.test(t)) return "cluster:type-076";
+    if (/中方对此强烈不满|联邦通信委员会/.test(t)) return "cluster:mofcom-fcc";
+    if (/日本访华代表团鞠躬/.test(t)) return "cluster:murayama-apology";
+    if (/一次性内裤终于有了/.test(t)) return "cluster:disposable-underwear";
+    if (/钱学森逝世17/.test(t)) return "cluster:qian-xuesen-17";
+    if (/国安部披露.“黑飞”|黑飞”侵入军机/.test(t)) return "cluster:mss-drone";
+    if (/关系民生的大事”务必抓实|供电供热/.test(t)) return "cluster:winter-heating";
+    if (/中国爆款AI漫剧/.test(t)) return "cluster:ai-manhua";
+    if (/小区物业退场/.test(t)) return "cluster:property-mgmt";
+    if (/工资发到数币钱包/.test(t)) return "cluster:ecny-payroll";
+    if (/76人對尼克|76人vs尼克斯/.test(t)) return "cluster:nba-76ers-knicks";
+    if (/勒阿弗爾對巴黎聖日耳曼/.test(t)) return "cluster:ligue1-psg";
+    if (/cathay pacific/i.test(t)) return "cluster:cathay";
+    if (/开创新时代管党治党|不怕远征难|红军突围靠打不靠让|系列长征辟谣/.test(t))
+      return "cluster:long-march-90";
+    if (/阿维塔省钱|阿维塔摆拍/.test(t)) return "cluster:avatr-sales";
+    if (/赛力斯日赚|赛力斯第三季度净利润/.test(t)) return "cluster:aito-seres";
+    if (/小米新su7ultra|小米 宁德时代|小米入股欣旺达|欣旺达 宁德|理想 欣旺达|小米龙甲电池|小米 欣旺达/i.test(t))
+      return "cluster:xiaomi-sunwoda";
+    if (/长鑫科技q3/i.test(t)) return "cluster:cxmt-dram";
+    if (/金球奖公布投票/.test(t)) return "cluster:ballon-dor-2026";
+    if (/麥巴比|姆巴佩说了什么|姆巴佩说了啥|姆巴佩不当|姆巴佩言論|姆巴佩辱華|姆巴佩辱华|姆巴佩的“天价”|西媒就姆巴佩|皇马道歉|姆巴佩恐面临|姆巴佩的道歉|曝有皇马高管|皇马道歉完还须补课|皇马道歉姗姗来迟/.test(t))
+      return "cluster:mbappe-china-comments";
+    if (/劉延東|刘延东/.test(t)) return "cluster:liu-yandong";
+    if (/乔布斯嘲讽的触屏|苹果发布首款触控屏|macbook pro|macbookpro|触屏macbook|触控屏macbook|触控版苹果笔记本|苹果ceo回应做触屏|macbook发光logo|^苹果发布会$|苹果发布会/i.test(t))
+      return "cluster:apple-macbook-touch";
+    if (/巴基斯坦对台湾|对台湾地区航司关闭领空|对台湾航司关闭领空/.test(t))
+      return "cluster:pakistan-taiwan-airspace";
+    if (/三丽鸥致歉|三丽鸥将与抹黑|王者荣耀等游戏与三丽鸥/.test(t)) return "cluster:sanrio-apology";
+    if (/特大暴雪暴雨|新一轮冷空气将来袭/.test(t)) return "cluster:cn-cold-air-oct";
+    if (/^关键密码$|全面从严治党为世界提供/.test(t)) return "cluster:xi-cpc-105";
+    if (/99新手机成抢手货|二手手机交易火爆/.test(t)) return "cluster:sz-huaqiangbei-phones";
+    if (/华为制药军团/.test(t)) return "cluster:huawei-pharma";
+    if (/华为阔直板|星芒新机为阔直板|子品牌首款新机疑似阔直板/.test(t))
+      return "cluster:huawei-wide-candybar";
+    if (/创业板指跌逾3%|^a股$|深赛格跌停/.test(t)) return "cluster:ashare-oct29";
+    if (/gemini 4 carbon|谷歌发布gemini 4/.test(t)) return "cluster:gemini-4-carbon";
+    if (/理想i6|2026款理想i6/.test(t)) return "cluster:li-auto-i6";
+    if (/微信新功能来了：只用动嘴|只用动嘴/.test(t)) return "cluster:wechat-voice-ai";
+    if (/cityline 陳奕迅|陳奕迅抽籤|eason chan 抽籤/.test(t)) return "cluster:eason-cityline";
+    if (/利物浦對切爾西|liverpool vs chelsea/.test(t)) return "cluster:efl-liverpool-chelsea";
+    if (/曼城對布萊頓|man city vs brighton/.test(t)) return "cluster:efl-city-brighton";
+    if (/阿维塔新车发布会取消/.test(t)) return "cluster:avatr-event-cancel";
+    if (/超十万人报名华为乾崑|华为乾崑智驾公开赛/.test(t)) return "cluster:huawei-qiankun-race";
+    if (/mona l05/i.test(t)) return "cluster:xpeng-mona-l05";
+    if (/一加ace7|一加Ace7/i.test(t)) return "cluster:oneplus-ace7";
+    if (/美联储宣布维持利率|美联储主席宣布将减少议息/.test(t)) return "cluster:fed-hold-oct28";
+    if (/西班牙高铁相撞|西班牙列车相撞/.test(t)) return "cluster:spain-hsr-crash";
+    if (/孙玉菡|宏福苑/.test(t)) return "cluster:chris-sun";
+    if (/^samsung$|三星电子q3/i.test(t)) return "cluster:samsung-hk";
+    if (/^奶茶$/.test(t)) return "cluster:hk-milk-tea";
+    if (/google stock|^goog$|^googl$/.test(t)) return "cluster:google-stock";
+    if (/灰狼對勇士|timberwolves vs warriors/.test(t)) return "cluster:nba-wolves-warriors";
+    if (/伯恩茅斯對阿斯頓維拉/.test(t)) return "cluster:efl-bournemouth-villa";
+    if (/^英聯盃$|^efl cup$/.test(t)) return "cluster:efl-cup";
+    if (/^银行$|^退休金$/.test(t)) return "cluster:hk-bank-pension";
+    if (/张本智和止步|张本智和爆冷|高茨生涯首次击败张本智和/.test(t))
+      return "cluster:harimoto-montpellier";
+    if (/ig时隔2565|ig从涅槃|ig战胜lyon|ig冠军相|ig抽到t1|ig拆迁|lyon对战ig/i.test(t))
+      return "cluster:ig-s16-quarters";
+    if (/多地以旧换新上新/.test(t)) return "cluster:tradein-subsidy-2026";
+    if (/中国“智造家”加速出海|第140届广交会第二期/.test(t))
+      return "cluster:canton-fair-140";
+    if (/华为“天才少年”杨玉雯|杨玉雯加盟南京大学/.test(t))
+      return "cluster:huawei-yang-yuwen";
+    if (/陌生电话接通量暴跌/.test(t)) return "cluster:stranger-calls";
+    if (/美股收盘：sk海力士|sk海力士涨超13/i.test(t)) return "cluster:sk-hynix-rally";
+    if (/李大钊诞辰137/.test(t)) return "cluster:li-dazhao-137";
+    if (/德国与日本将加强军事合作/.test(t)) return "cluster:de-jp-military";
+    if (/王腾今日宜休发布会/.test(t)) return "cluster:wang-teng-event";
+    if (/沈大師|沈大师|沈振盈|沈大師離世/.test(t)) return "cluster:master-shum";
+    if (/hkexpress|hong kong express|香港快運/.test(t)) return "cluster:hk-express";
+    if (/ballon d'or|金球獎|金球奖|凯恩获2026|凯恩荣膺金球|凯恩获金球|姆巴佩言论|^姆巴佩$/.test(t))
+      return "cluster:ballon-dor-2026";
+    if (/徽剑|柬埔寨电诈大佬|电诈大佬刘忍/.test(t)) return "cluster:huijian-scam";
+    if (/ios\s*27\.2|iOS27\.2/i.test(t)) return "cluster:ios27-2";
+    if (/iphone\s*duo|iphoneduo|富士康员工曝/i.test(t)) return "cluster:iphone-duo";
+    if (/anthropic|史上最大ipo|史上最亏ai|华尔街算力融资/i.test(t))
+      return "cluster:anthropic-ipo";
+    if (/华强北内存|内存条有价无市|内存条价格一年/.test(t)) return "cluster:huaqiangbei-ram";
+    if (/二十届五中全会|持之以恒推进全面从严治党/.test(t)) return "cluster:plenum-20-5";
+    if (/熱帶\s*氣旋|热带气旋/.test(t)) return "cluster:hk-storm";
+    if (/石鼓洲/.test(t)) return "cluster:shek-kwu-chau";
+    if (/皇\s*崗\s*口岸|皇岗口岸/.test(t)) return "cluster:hk-border";
+    if (/kimi致歉|kimi k3\.1/i.test(t)) return "cluster:kimi-k31";
+    if (/央行发公告 设立新工具|债市非银大额赎回|bnsf/i.test(t))
+      return "cluster:pboc-bnsf";
+    if (/国考报名确认/.test(t)) return "cluster:guokao-2027";
+    if (/减缓岗位替代|人工智能时代 如何减缓/.test(t)) return "cluster:ai-jobs-policy";
+    if (/医保钱包可为老家父母/.test(t)) return "cluster:yibao-wallet";
+    if (/德国总统抵达安徽|施泰因迈尔/.test(t)) return "cluster:steinmeier-china";
+    if (/看不见的外贸|数说中国外贸/.test(t)) return "cluster:cn-token-export";
+    if (/73名省部级/.test(t)) return "cluster:discipline-73";
+    if (/纯电小车变味|第二代海鸥/.test(t)) return "cluster:byd-seagull2";
+    if (/手机越卖越少越卖越贵/.test(t)) return "cluster:phone-shipments";
+    if (/上甘岭寄来的表情包|抗美援朝出国作战76/.test(t))
+      return "cluster:korean-war-76";
+    if (/俄警告日本：走复仇主义/.test(t)) return "cluster:ru-jp-revanchism";
+    if (/ipad mini/i.test(t)) return "cluster:ipad-mini-8";
+    if (/^ai bubble$/.test(t)) return "cluster:ai-bubble";
+    if (/^天文台$/.test(t)) return "cluster:hk-observatory";
+    if (/^業主$/.test(t)) return "cluster:hk-owners";
+    if (/樊振東|樊振东/.test(t)) return "cluster:fan-zhendong";
+    if (/多家A股半导体龙头/.test(t)) return "cluster:a-share-semis";
+    if (/中资网贷在印度/.test(t)) return "cluster:cn-npl-india";
+    if (/每个软件都搞AI/.test(t)) return "cluster:ai-app-fatigue";
+    if (/豆包手机二代/.test(t)) return "cluster:doubao-phone";
+    if (/在欧中国汽车季度销量/.test(t)) return "cluster:cn-eu-auto";
+    if (/DeepSeek为何开源/.test(t)) return "cluster:deepseek-oss";
+    if (/人造太阳正在变为现实/.test(t)) return "cluster:hefei-east";
+    if (/美股三大指数集体收涨/.test(t)) return "cluster:us-stocks";
+    if (/金价持续回落/.test(t)) return "cluster:gold-price";
+    if (/15个中央巡视组/.test(t)) return "cluster:inspection-round8";
+    if (/AI伪人广告/.test(t)) return "cluster:ai-fake-ads";
+    if (/台湾光复|太空视角俯瞰台湾|这是中国台湾省|东部战区发布台湾光复|台湾光复这条战线/.test(t))
+      return "cluster:taiwan-retrocession-81";
+    if (/抗美援朝出国作战76|抗美援朝.*76周年/.test(t)) return "cluster:korean-war-76";
+    if (/出口首破8万亿|“新”字挑大梁/.test(t)) return "cluster:cn-export-8tn";
+    if (/总书记这样.“数”说长征|数”说长征/.test(t)) return "cluster:long-march-90";
+    if (/金价大跌.*水贝|深圳水贝又被挤爆/.test(t)) return "cluster:sz-shuibei-gold";
+    if (/人民日报评.*不愿接陌生电话|人们不愿接陌生电话/.test(t))
+      return "cluster:stranger-calls";
+    if (/广州新规.*电鸡|电鸡.*多次违法/.test(t)) return "cluster:gz-ebike-rules";
+    if (/爱马仕.*卖不动|爱马仕称中国市场/.test(t)) return "cluster:hermes-china";
+    if (/无侦-7|无侦7/.test(t)) return "cluster:wz7-recon";
+    if (/the weeknd|the weekend|啟德體育園|启德体育园/.test(t))
+      return "cluster:weeknd-kaitak";
+    if (/金钟奖|金鐘獎/.test(t)) return "cluster:golden-bell-2026";
+    if (/chelsea vs spurs|車路士對熱刺|^車路士$/.test(t)) return "cluster:chelsea-spurs";
+    if (/兵工廠對艾佛頓/.test(t)) return "cluster:arsenal-everton";
+    if (/拜仁慕尼黑足球俱樂部|^拜仁慕尼黑$/.test(t)) return "cluster:bayern";
+    if (/徐嘉余50米仰泳/.test(t)) return "cluster:xu-jiayu-wr";
+    if (/渝昆高铁全线铺轨/.test(t)) return "cluster:yukun-hsr";
+    if (/不能让车企随便整活儿/.test(t)) return "cluster:auto-rush-rules";
+    if (/国考83个职位无人/.test(t)) return "cluster:guokao-2027";
+    if (/上海转移避险群众/.test(t)) return "cluster:hk-storm";
+    if (/曝手机平板产品线将停更|数码闲聊站曝多款产品线停更/.test(t))
+      return "cluster:phone-line-pause";
+    if (/小鹏副总裁回应老登|小鹏老登营销/.test(t)) return "cluster:xpeng-laodeng";
+    if (/最高法披露.“北大包丽案”|北大包丽案/.test(t)) return "cluster:pku-baoli";
+    if (/车辆被撞报废安全气囊未弹.*小鹏/.test(t)) return "cluster:xpeng-airbag";
+    if (/西藏.*地震|那曲地震|巴青|余震413|地震已致|地震亲历|牦牛同时奔跑|驰援西藏|西部战区.*西藏|西藏启动自然灾害|地震后巴青|震区酒店|警惕涉西藏巴青|西藏地震灾区卫星|拉张型破裂|生命三角/.test(t))
+      return "cluster:tibet-quake-2026";
+    if (/减缓人工智能|国办发文减缓人工智能|AI就业替代减缓/.test(t)) return "cluster:ai-jobs-policy";
+    if (/中共中央政治局10月23|政治局10月23日召开/.test(t)) return "cluster:politburo-oct23";
+    if (/孤儿车|维修经济性纳入新车/.test(t)) return "cluster:nev-orphan-cars";
+    if (/kimi k3\.1|kimik3\.1|月之暗面发布最强|月之暗面开源大模型/.test(t)) return "cluster:kimi-k31";
+    if (/遥感五十号|火箭云|长征六号|一抬头看见中国航天|北京天空飞过火箭云|^火箭云$|绝美“火箭云”|老君山云海之上看火箭/.test(t))
+      return "cluster:cz6-rocket-cloud";
+    if (/deepseek完成1000亿|deepseek完成千亿|DeepSeek新版本太抠门/.test(t)) return "cluster:deepseek-funding";
+    if (/lol worlds|lol 世界賽|\blpl\b|s16|blg|tes不敌|tes拿下lpl|al输给kc|ig被gen|ig战胜|ig拿下lpl|瑞士轮|dk世界赛翻盘|英雄联盟回应ig|\bhle gen\b|^lol$/.test(t))
+      return "cluster:lol-worlds-2026";
+    if (/娃哈哈.*辞职|许思敏/.test(t)) return "cluster:wahaha-chair";
+    if (/普京三问/.test(t)) return "cluster:putin-ukraine-q";
+    if (/白宫称第一夫人促成俄乌|俄乌局部停火/.test(t)) return "cluster:melania-ceasefire";
+    if (/特朗普称可能对伊/.test(t)) return "cluster:trump-iran-strike";
+    if (/俄开始对美供应柴油/.test(t)) return "cluster:ru-us-diesel";
+    if (/寒武纪/.test(t)) return "cluster:cambricon-q3";
+    if (/仰望hu|仰望超豪轿车/.test(t)) return "cluster:yangwang-hu";
+    if (/居民用电量10年来首次/.test(t)) return "cluster:power-use-drop";
+    if (/订单排到2031|重量级国货爆单|全球超八成新船|造船业三大指标/.test(t))
+      return "cluster:china-shipbuilding";
+    if (/国际油价飙涨/.test(t)) return "cluster:oil-overnight";
+    if (/两未成年人向火锅小便/.test(t)) return "cluster:hotpot-spit-case";
+    if (/独行侠步行者/.test(t)) return "cluster:nba-mavs-pacers";
+    if (/\bkddi\b/.test(t)) return "cluster:kddi-outage";
+    if (/^fraud$|^詐騙$|^诈骗$/.test(t)) return "cluster:hk-fraud";
+    if (/ai短剧公司几乎不需要/.test(t)) return "cluster:ai-short-drama-jobs";
+    if (/红星照耀青春长征路|党和人民军队铿锵前进/.test(t))
+      return "cluster:long-march-90";
+    if (/^朱振國$/.test(t)) return "cluster:chu-chun-kwok";
+    if (/縉庭山|婿麻山|陳 浩文|陈浩文/.test(t)) return "cluster:the-pavilia-inspector";
+    if (/^八達通$|^八达通$/.test(t)) return "cluster:octopus-card";
+    if (/^工資$|^工會$/.test(t)) return "cluster:hk-wages";
+    if (/定期\s*存款/.test(t)) return "cluster:hk-time-deposit";
+    if (/解放军三面围台|围台演习/.test(t)) return "cluster:pla-taiwan-drill";
+    if (/芯片人才百万年薪/.test(t)) return "cluster:chip-talent-pay";
+    if (/苹果办公三件套下架/.test(t)) return "cluster:apple-iwork-delist";
+    if (/奥迪中国|曝奥迪华为合作开发a8/.test(t)) return "cluster:audi-china-huawei";
+    if (/时速400公里|cr450/.test(t)) return "cluster:cr450-400kmh";
+    if (/利雅得传出爆炸/.test(t)) return "cluster:riyadh-explosions";
+    if (/奔赴香港假日狂欢/.test(t)) return "cluster:hk-holiday-carnival";
+    if (/ai裁员越来越普遍/.test(t)) return "cluster:ai-layoffs";
+    if (/76人對騎士|76ers vs cavaliers|76人vs骑士|骑士vs76人|76人快攻/.test(t))
+      return "cluster:nba-76ers-cavs";
+    if (/^赛马$|^拳馬$/.test(t)) return "cluster:hk-racing";
+    if (/张志超案改判无罪/.test(t)) return "cluster:zhang-zhichao";
+    if (/土耳其新教材虚构新疆/.test(t)) return "cluster:turkey-xinjiang-textbook";
+    if (/全球超八成新船订单/.test(t)) return "cluster:china-shipbuilding";
+    if (/^chiikawa$/.test(t)) return "cluster:chiikawa-ana";
+    if (/^郭晶晶$/.test(t)) return "cluster:guo-jingjing";
+    if (/^黃得生$/.test(t)) return "cluster:wong-tak-sang";
+    if (/^葉蒨文$/.test(t)) return "cluster:sally-yeh";
+    if (/特朗普痛批詹姆斯/.test(t)) return "cluster:trump-lebron";
+    if (/国乒女团2比3|国乒男团夺亚锦赛|林诗栋回应国乒|国乒女团 桥本|张本智和/.test(t))
+      return "cluster:attc-2026";
+    if (/anthropic推出个人智能体/.test(t)) return "cluster:anthropic-agent";
+    if (/伯恩茅斯對ac米蘭|伯恩茅斯對托里夫/.test(t)) return "cluster:uel-bournemouth-milan";
+    if (/亞布洛內茨對布萊頓|亚布洛内茨/.test(t)) return "cluster:uel-jablonec-brighton";
+    if (/走好新时代的长征路|它们为什么都叫.“长征”|我想记住你的名字 走你所走的长路|今天再唱《七律·长征》|400多件长征文物|把我撂得高高的|我们的长征路|^长征$|伟大远征|长征胜利90|小红军的长征|红军传单|夹金山|局部打光了|长征是刻在大国重器|让总书记驻足的长征|红军为何总能绝处逢生|大力弘扬伟大长征/.test(t))
+      return "cluster:long-march-90";
+    if (/科莫對曼聯|como vs man utd|^como$|曼联1比4惨负科莫|曼联1比4惨败科莫|曼联主帅回应不敌科莫|科莫vs曼联/i.test(t))
+      return "cluster:ucl-como-utd";
+    if (/拜仁慕尼黑對兵工廠|bayern vs arsenal|^arsenal$/i.test(t))
+      return "cluster:ucl-bayern-arsenal";
+    if (/^php$|php 問題|php出现严重漏洞|cve-2026-109618|全球70%网站都危险了/i.test(t))
+      return "cluster:php-cve-2026";
+    if (/皇家馬德里對萊比錫|皇马4比1大胜莱比锡/i.test(t))
+      return "cluster:ucl-madrid-leipzig";
+    if (/中国这一冠 等了20年|中国体操女队终结美国7连冠|中国体操姑娘们哭了|中国体操女团时隔20年夺冠|中国体操女团12套全顺|中国体操女队锁定洛杉矶|邱祺缘 体操世锦赛/.test(t))
+      return "cluster:gymnastics-wch-2026";
+    if (/地铁站内看书5小时被扣15元/.test(t))
+      return "cluster:gz-metro-timeout";
+    if (/广东一小区疑现大量骨灰房/.test(t))
+      return "cluster:taishan-ashes";
+    if (/问界回应车辆起火|问界m9起火|问界m9事故|问界称起火车辆|三问问界神木|问界m9 aeb/i.test(t))
+      return "cluster:aito-m9-fire";
+    if (/这台世界顶尖大科学装置首次出光|shine|硬x射线自由电子激光/i.test(t))
+      return "cluster:shine-fel";
+    if (/宇树机器人展示举起汽车救人/.test(t))
+      return "cluster:unitree-car-rescue";
+    if (/小米成立独立汽车安全研究中心/.test(t))
+      return "cluster:xiaomi-auto-safety";
+    if (/泽连斯基重大转变|泽连斯基：乌方支持尽快启动三方会谈/.test(t))
+      return "cluster:zelensky-talks";
+    if (/红果把观众的时间标好了价|红果短剧自砍摇钱树|红果短剧暂无全面收费|红果短剧回应金币|红果短剧 金币/.test(t))
+      return "cluster:hongguo-drama";
+    if (/14家银行叫停或限制个人异地存款/.test(t))
+      return "cluster:bank-remote-deposit";
+    if (/牙膏分类新规来了/.test(t))
+      return "cluster:toothpaste-rules";
+    if (/星巴克的沙发不养闲人/.test(t))
+      return "cluster:starbucks-seat";
+    if (/全国流行.“拼大学”/.test(t))
+      return "cluster:merge-universities";
+    if (/全球首款乙肝功能性治愈药物/.test(t))
+      return "cluster:hep-b-cure";
+    if (/^羅文$/.test(t))
+      return "cluster:roman-tam";
+    if (/^琵 眼$|超强台风蔷琵逼近中国/.test(t))
+      return "cluster:hk-storm";
+    if (/马斯克建议太空芯片|马斯克公布重大利好/.test(t))
+      return "cluster:musk-space-chip";
+    if (/黄仁勋谈智力变成商品|黄仁勋称不能监管不存在的东西/.test(t))
+      return "cluster:nvidia-huang";
+    if (/中国飞行汽车交付阿联酋/.test(t))
+      return "cluster:flying-car-uae";
+    if (/雷军参观小米汽车北京设计中心/.test(t))
+      return "cluster:xiaomi-pengcheng";
+    if (/诺奖得主称ai不会替代医生/i.test(t))
+      return "cluster:nobel-ai-doctors";
+    if (/五部门发布骗局风险提示/.test(t))
+      return "cluster:soe-job-scam";
+    if (/伟大远征|长征胜利90|小红军的长征|红军传单|夹金山|局部打光了/.test(t))
+      return "cluster:long-march-90";
+    if (/国家癌症中心公布发病前五|胃癌与食管癌跌出发病前五/.test(t))
+      return "cluster:cancer-top5-2026";
+    if (/医保个人账户跨省共济|医保钱包2\.0/.test(t))
+      return "cluster:yibao-wallet";
+    if (/华为带火阔直板|阔直板/.test(t))
+      return "cluster:huawei-wide-bar";
+    if (/仙宾礁|美舰冲闯|美舰首次在仙宾礁|菲媒：若驱逐中国大使/.test(t))
+      return "cluster:sabina-shoal-2026";
+    if (/前三季度中国经济|中国经济“成绩单”|前三季度国内生产总值/.test(t))
+      return "cluster:china-economy-q3";
+    if (/屍皮針|尸皮针|elravie re2o/i.test(t))
+      return "cluster:hk-corpse-filler";
+    if (/商务部回应.?美方制裁中国5家|美方制裁中国5家企业/.test(t))
+      return "cluster:mofcom-ai-sanctions";
+    if (/巴黎聖日耳曼對巴塞隆納|psg vs barcelona|大巴黎4-2|巴黎圣日耳曼4比2巴萨|巴黎圣日耳曼4比2巴萨/.test(t))
+      return "cluster:ucl-psg-barca";
+    if (/曼城對aek|曼城对aek|man city vs aek/i.test(t))
+      return "cluster:ucl-city-aek";
+    if (/liverpool vs villarreal/i.test(t))
+      return "cluster:ucl-liverpool-villarreal";
+    if (/詹姆斯76人|尼克對76人|knicks vs 76ers|乔治凯尔特人|活塞22分逆转|\bnba直播\b|\bnba線上看\b|^nba$/.test(t))
+      return "cluster:nba-open-2026";
+    if (/理想汽车发布电池保障|连山电池|科技新一谈理想汽车电池/.test(t))
+      return "cluster:li-auto-battery";
+    if (/DeepSeek全面开源DeepInfer|DeepSeek每卡每小时|曝DeepSeek今年底用华为升腾/.test(t))
+      return "cluster:deepseek-infer";
+    if (/宁德时代三季报|科技新一说宁德时代利润/.test(t))
+      return "cluster:catl-q3";
+    if (/SpaceX三季度业绩|SpaceX特斯拉成立委员会讨论合并/i.test(t))
+      return "cluster:spacex-q3";
+    if (/广东人.“最不爱接电话”|广东人最不爱接电话/.test(t))
+      return "cluster:gd-phone-scam";
+    if (/钟南山不老秘诀/.test(t))
+      return "cluster:zhong-nanshan";
+    if (/樊振东发文抵制偷拍/.test(t))
+      return "cluster:fan-zhendong";
+    if (/油车电车10年成本账/.test(t))
+      return "cluster:ev-ice-cost";
+    if (/德国盾构机卖印度/.test(t))
+      return "cluster:tbm-india";
+    if (/国家数据集团成立/.test(t))
+      return "cluster:national-data-group";
+    if (/微信聊天记录才能当证据/.test(t))
+      return "cluster:wechat-evidence";
+    if (/完美恋人.?背后的陷阱/.test(t))
+      return "cluster:romance-scam-ai";
+    if (/西太平洋战鼓|中美日排兵布阵/.test(t))
+      return "cluster:keen-sword-2026";
+    if (/工信部称确有部分车企产品验证|汽车可靠性测试验证不低于3万公里/.test(t))
+      return "cluster:auto-rush-rules";
+    if (/比亚迪第二代海鸥/.test(t))
+      return "cluster:byd-seagull2";
+    if (/问界计划明年秋季进入欧洲/.test(t))
+      return "cluster:aito-seres";
+    if (/世界乱成一锅粥.?中国安心过日子/.test(t))
+      return "cluster:world-chaos-china";
+    if (/OLED触屏版Mac价格/.test(t))
+      return "cluster:mac-oled";
+    if (/黄仁勋称看到德国落后/.test(t))
+      return "cluster:nvidia-huang";
+    if (/蔡天凤前公公买绞肉机/.test(t))
+      return "cluster:nancy-kwan";
+    if (/趙心童遭逆转|赵心童遭逆转/.test(t))
+      return "cluster:zhao-xintong";
+    if (/最强厄尔尼诺|赤道太平洋由绿变蓝/.test(t))
+      return "cluster:elnino-2026";
+    if (/法國|法国示威|法国多城|法国骚乱|法国多地宵禁|中国驻米兰|情侣无视火焰|欧洲多国爆发示威|马克龙就法国抗议|马克龙谴责暴力|动乱之际马克龙|法国乱成一锅粥|法国将部署军队/.test(t))
+      return "cluster:france-protests-2026";
+    if (/把黄旗海保护好|总书记为何关注这项新基建|黄旗海/.test(t))
+      return "cluster:xi-ulanchab-compute";
+    if (/C罗主动承认|葡萄牙足协宣布禁赛C罗|C罗禁赛30天|C罗致电葡足协|C罗遭葡萄牙足协/.test(t))
+      return "cluster:ronaldo-ban";
+    if (/全\s*紅\s*嬋|全红婵/.test(t)) return "cluster:quan-hongchan";
+    if (/蒙古国草原大火|蒙古国草原火灾/.test(t)) return "cluster:mongolia-grassfire";
+    if (/世界最轻无线介观显微镜|清华研发最小超级显微镜|airscope/i.test(t))
+      return "cluster:airscope-microscope";
+    if (/苹果本月第2场发布会|苹果这场发布会有哪些新品/.test(t))
+      return "cluster:apple-oct-event2";
+    if (/张雪.*电摩/.test(t)) return "cluster:zhangxue-emoto";
+    if (/医保钱包/.test(t)) return "cluster:yibao-wallet";
+    if (/成都游客觉得香港/.test(t)) return "cluster:chengdu-hk-rules";
+    if (/^金正恩$|kim jong un/.test(t)) return "cluster:kim-jong-un";
+    if (/圆通深夜致歉|圆通浙江省区/.test(t)) return "cluster:yto-apology";
+    if (/小天才手表/.test(t)) return "cluster:xiaotiancai-watch";
+    if (/^01$|共濟會/.test(t)) return "cluster:hk01-freemasonry";
+    if (/读懂中国经济的韧性|六个字读懂中国经济/.test(t)) return "cluster:china-economy-q3";
+    if (/旭日旗/.test(t)) return "cluster:rising-sun-flag";
+    if (/钓鱼式举报|不能惯着钓鱼/.test(t)) return "cluster:fishing-whistleblow";
+    if (/美日今起联合演习/.test(t)) return "cluster:keen-sword-2026";
+    if (/统筹区域发展|token之都|从“薯都”/.test(t)) return "cluster:ulanchab-tokens";
+    if (/^金$|^货币$/.test(t)) return "cluster:gold-price";
+    if (/\btyphoon\b/.test(t)) return "cluster:hk-storm";
+    if (/本西蒙斯|ben simmons/i.test(t)) return "cluster:ben-simmons";
+    if (/A股调整/.test(t)) return "cluster:a-share-selloff";
+    if (/iPhone\s*Duo|iphone duo|苹果内屏磨砂膜|苹果折叠屏首批体验|苹果多门店大排长龙/i.test(t))
+      return "cluster:iphone-duo";
+    if (/货轮沉没.*iphone|泡水iphone|iphone漂浮/i.test(t)) return "cluster:hormuz";
+    if (/吴越.*花姐|吴越质问|伪造演员吴越|打击AI假冒/i.test(t)) return "cluster:ai-fraud-wu-yue";
+    if (/广交会/i.test(t)) return "cluster:canton-fair-140";
+    if (/皇崗口岸|皇岗口岸/i.test(t)) return "cluster:hk-border";
+    if (/梅艷芳|梅艳芳/i.test(t)) return "cluster:anita-mui-ashes";
+    if (/高市政权|高市早苗|靖国神社/i.test(t)) return "cluster:takaichi-mfa";
+    if (/银发经济|銀髮經濟/i.test(t)) return "cluster:silver-economy";
+    if (/^tesla$|特斯拉飞行|特斯拉市值|马斯克飞行|特斯拉roadster|tesla roadster|花33.2万订特斯拉|当你买了新款特斯拉|特斯拉新车内部|韩国半导体工程师指控特斯拉|特斯拉飞行跑车/i.test(t))
+      return "cluster:tesla-roadster-fly";
+    if (/居者有其屋/i.test(t)) return "cluster:hos-2025";
+    if (/陳奕迅|陈奕迅/i.test(t)) return "cluster:eason-concert";
+    if (/重陽節|重阳节|今又重阳/i.test(t)) return "cluster:chongyang-2026";
+    if (/总书记心系万里绿色长城|绿色长城/i.test(t)) return "cluster:green-great-wall";
+    if (/AB型血|CisAB|AB型爸和A型妈/i.test(t)) return "cluster:sz-cisab";
+    if (/今冬我国大部大概率是暖冬|暖冬/i.test(t)) return "cluster:warm-winter-2026";
+    if (/英国拒对中国车加税/i.test(t)) return "cluster:uk-china-car-tariff";
+    if (/央国企招聘全是骗局|这类央国企招聘/i.test(t)) return "cluster:soe-job-scam";
+    if (/电影院玩法持续|电影院多样化经营/i.test(t)) return "cluster:cinema-policy";
+    if (/机器人出口暴增|南山机器人谷/i.test(t)) return "cluster:sz-robot-export";
+    if (/2700元搞死一家店铺/i.test(t)) return "cluster:shop-review-racket";
+    if (/蔷琵|薔\s*琵/i.test(t)) return "cluster:hk-storm";
+    if (/黄牛票/i.test(t)) return "cluster:scalper-tickets";
+    if (/公交转型|大车退场/i.test(t)) return "cluster:bus-downsize";
+    if (/直升高中/i.test(t)) return "cluster:direct-high-school";
+    if (/中国户外运动为什么这么火/i.test(t)) return "cluster:outdoor-sports";
+    if (/国际乒联回应来自中国的举报信/i.test(t)) return "cluster:ittf-letter";
+    if (/吴越发声AI诈骗|AI诈骗太恶劣/i.test(t)) return "cluster:ai-fraud-wu-yue";
+    if (/深圳全市全天禁鸣喇叭|全市全天禁鸣喇叭/i.test(t)) return "cluster:sz-horn-ban";
+    if (/美科技股惊天大逆转|美科技股一夜反转/i.test(t)) return "cluster:us-tech-reversal";
+    if (/11月1日起社保缴费|社保缴费有新变化/i.test(t)) return "cluster:social-insurance-nov";
+    if (/总书记强调这个关键词|坚定实施健康优先|预防是最经济/i.test(t))
+      return "cluster:health-first-15th";
+    if (/又一个千万人口大市|佛山计划到2030|佛山市公安局发布户口/i.test(t))
+      return "cluster:foshan-10m";
+    if (/粤芯半导体|台积电看不上的生意跑出了千亿/i.test(t)) return "cluster:yuexin-semi";
+    if (/北上广深楼市新政全部落地/i.test(t)) return "cluster:tier1-home-sales";
+    if (/佳\s*宝\s*食品|佳\s*寶\s*食品|kai ?bo/i.test(t)) return "cluster:kai-bo";
+    if (/九頭鳥米線|九头鸟米线/i.test(t)) return "cluster:nine-head-bird";
+    if (/臺日電梯|台日電梯|台日电梯/i.test(t)) return "cluster:taizoom-lifts";
+    if (/中央援港應急醫院|中央援港应急医院/i.test(t)) return "cluster:cgaeh";
+    if (/中国外贸何以/i.test(t)) return "cluster:cn-trade-sprint";
+    if (/全球智能手机出货量暴跌/i.test(t)) return "cluster:phone-shipments";
+    if (/马斯克称中国将生产大量内存|马斯克为何关注中国内存|中国内存突破让韩国/i.test(t))
+      return "cluster:cn-memory-musk";
+    if (/中建七局拖欠农民工工资/i.test(t)) return "cluster:cscec7-wages";
+    if (/iPhone Duo由中国独家制造|库克连连点赞爱奇艺Duo|库克称非常期待iPhoneDuo/i.test(t))
+      return "cluster:iphone-duo";
+    if (/进出口商品交易会|广交会|第140届中国进出口/i.test(t)) return "cluster:canton-fair-140";
+    if (/绿泡泡|红果果|绿泡泡对标红果|微信上线绿泡泡/i.test(t)) return "cluster:wechat-green-drama";
+    if (/国行iPhone接入通义|通义千问|苹果国行AI有望12月/i.test(t)) return "cluster:iphone-tongyi-ai";
+    if (/美AI科技股暴跌|日韩股市跌到刹不住车|美股科技题材全线下挫|\bkospi\b|美股科技股大跌|美股收盘：spacex|^美股$|a股 科技股/i.test(t))
+      return "cluster:ai-tech-selloff";
+    if (/21小时23分|第一个中国人上太空|杨利伟首飞|23年前的今天.*太空|神州五号|神舟五号|100秒回顾神州/i.test(t))
+      return "cluster:yang-liwei-23y";
+    if (/香港香烟包装/i.test(t)) return "cluster:hk-cigarette-pack";
+    if (/周生生.*香港|香港门店发生珠宝劫案/i.test(t)) return "cluster:chow-sang-sang-taipo";
+    if (/女子小区坠井|广州增城.*坠井/i.test(t)) return "cluster:gz-zengcheng-well";
+    if (/王毅会见拉夫罗夫/i.test(t)) return "cluster:wang-yi-lavrov";
+    if (/看病请人陪|陪诊服务/i.test(t)) return "cluster:escort-care-gb";
+    if (/把保障人民健康融入各项政策/i.test(t)) return "cluster:health-in-all-policies";
+    if (/今年双11告别算数题/i.test(t)) return "cluster:double11-pricing";
+    if (/办退休只需一张身份证|退休一件事|退休预服务/i.test(t)) return "cluster:retire-id-card";
+    if (/champions league|uefa champions league|man city vs psg|曼城2比4巴黎|大巴黎终结曼城/i.test(t))
+      return "cluster:ucl-psg-mancity";
+    if (/roma vs real madrid|皇马7分43秒|皇马1.3亿巨星/i.test(t)) return "cluster:ucl-roma-madrid";
+    if (/洪金寶|洪金宝/i.test(t)) return "cluster:sammo-hung";
+    if (/藍田站|蓝田站|kwun tong line|藍田.*火警/i.test(t)) return "cluster:lam-tin-mtr";
+    if (/黄奇帆|黃奇帆/i.test(t)) return "cluster:huang-qifan";
+    if (/apple homeview|苹果发布HomeView|苹果正式进军智能家居|苹果发布3款新品|苹果 智能家居|苹果智能家居|苹果发布会|苹果又一波新品|^apple$/i.test(t))
+      return "cluster:apple-homeview";
+    if (/Gemini ?4|谷歌发布Gemini4/i.test(t)) return "cluster:gemini-4";
+    if (/习近平同博茨瓦纳|中多命运共同体|博科会谈/i.test(t)) return "cluster:xi-botswana";
+    if (/馬德里競技對曼聯|马德里竞技对曼联|atlético vs man utd|曼联利马|manchester united/i.test(t))
+      return "cluster:ucl-atletico-utd";
+    if (/赛力斯起诉AI造谣|问界者索赔百万/i.test(t)) return "cluster:seres-aito-rumour";
+    if (/尊界V800|懂车帝 尊界|尊界检测|尊界汽车回应制动|尊界公布检测|尊界销售将与用户|懂车帝封存三辆尊界|懂车帝测试人回应尊界|懂车帝辟谣被立案|知情人回应尊界V800/i.test(t))
+      return "cluster:luxeed-v800-brake";
+    if (/電壓驟降|电压骤降|慈雲山/i.test(t)) return "cluster:tsz-wan-shan-voltage";
+    if (/微信上线绿泡泡/i.test(t)) return "cluster:wechat-green-drama";
+    if (/老干妈陶华碧用AI|老干妈用AI替代/i.test(t)) return "cluster:laoganma-ai";
+    if (/台退役中将|中国必将统一/i.test(t)) return "cluster:tw-reunification";
+    if (/奥利塞扔球|維京對拜仁|维京对拜仁/i.test(t)) return "cluster:ucl-olise-red";
+    if (/深圳宝安一人行道/i.test(t)) return "cluster:sz-baoan-sidewalk";
+    if (/居\s*屋\s*2025|居屋2025/i.test(t)) return "cluster:hos-2025";
+    if (/銀髮\s*經濟|银发经济/i.test(t)) return "cluster:silver-economy";
+    if (/尊界|韩路谈尊界|^懂车帝$/i.test(t) && /踏板|制动|v800|汽研|三问|^尊界$|^懂车帝$|升级方案/i.test(t))
+      return "cluster:luxeed-v800-brake";
+    if (/国考|2027国考|2027年度国考/i.test(t)) return "cluster:guokao-2027";
+    if (/珠海航展|空军一批成熟主战|首次开放海上展区/i.test(t))
+      return "cluster:zhuhai-airshow";
+    if (/新皇崗口岸|新皇岗口岸/i.test(t)) return "cluster:hk-border";
+    if (/利物浦對曼城|liverpool vs man city/i.test(t))
+      return "cluster:liverpool-mancity";
+    if (/土特产|金扁担/i.test(t)) return "cluster:specialty-agri-15th";
+    if (/29万亿应收账款|应收账款该怎么清欠/i.test(t))
+      return "cluster:receivables-29tn";
+    if (/陌生电话先沉默|国安部提醒/i.test(t)) return "cluster:mss-silence";
+    if (/又一.“中国造”全球爆单|深圳税则.*机器人/i.test(t))
+      return "cluster:sz-robot-export";
+    if (/俄乌能源停火/i.test(t)) return "cluster:trump-energy-ceasefire";
+    if (/蔡堅|蔡坚/i.test(t)) return "cluster:choi-kin";
+    if (/^adidas$/i.test(t)) return "cluster:adidas-hk";
+    if (/rj mitte|绝命毒师.*儿子|老白儿子/i.test(t)) return "cluster:rj-mitte";
+    if (/天眼核心区|住酒店可进天眼|中国科学院通报付费进天眼/i.test(t))
+      return "cluster:fast-hotel";
+    if (/韩股|韩国股市遭遇外资|韩股直线跳水/i.test(t)) return "cluster:kr-stocks";
+    if (/两款燃油车重回销量|9月销量前10有8款电车/i.test(t))
+      return "cluster:sep-auto-sales";
+    if (/DeepSeek或下场做机器人/i.test(t)) return "cluster:deepseek-robot";
+    if (/领克10翻下/i.test(t)) return "cluster:lynk-cliff";
+    if (/C罗和马宁|马宁亚冠/i.test(t)) return "cluster:ronaldo-ma-ning";
+    if (/卢伟国|盧偉國|余仲欣/i.test(t)) return "cluster:lo-wai-kwok-wedding";
+    if (/梅艳芳|梅艷芳|名人骨灰被盗|骨灰盗窃案/i.test(t))
+      return "cluster:anita-mui-ashes";
+    if (/施永青/i.test(t)) return "cluster:shih-wing-ching-condom";
+    if (/林詩棟|林诗栋/i.test(t)) return "cluster:lin-shidong";
+    if (/曼聯對熱刺|曼联.*热刺|premier league/i.test(t))
+      return "cluster:epl-manutd-spurs";
+    if (/^arsenal$|^阿仙奴$/i.test(t)) return "cluster:arsenal-leeds";
+    if (/切爾西對伯恩茅斯|chelsea vs bournemouth/i.test(t))
+      return "cluster:chelsea-bournemouth";
+    if (/^西甲$|^la liga$/i.test(t)) return "cluster:la-liga";
+    if (/利雅得|沙特.*机场|沙特首都机场|胡塞武装犯下|美国有可能加入沙特|美强烈谴责对沙特|驻沙特大使馆|中国旅客：在机场/i.test(t))
+      return "cluster:riyadh-airport";
+    if (/台湾民众.*统一|台北街头高喊/i.test(t)) return "cluster:tw-reunification";
+    if (/公积金/i.test(t)) return "cluster:housing-fund";
+    if (/华为整体成本涨了1400|华为也扛不住了|余承东：不得不涨价|余承东回应内存压力/i.test(t))
+      return "cluster:huawei-memory-price";
+    if (/李兆熊/i.test(t)) return "cluster:lee-siu-hung";
+    if (/單車節/i.test(t)) return "cluster:hk-cyclothon";
+    if (/以创新赢未来|新质生产力/i.test(t)) return "cluster:nqp-opinions";
+    if (/郑钦文|鄭欽文/i.test(t)) return "cluster:zheng-qinwen-china-open";
+    if (/四部门终结速成车|速成车乱象|车企跟风推新拟迎严管|汽车不得夸大宣传/i.test(t))
+      return "cluster:auto-rush-rules";
+    if (/袁文杰|袁文傑/i.test(t)) return "cluster:vincent-wan";
+    if (/雅思考试取消/i.test(t)) return "cluster:ielts-cancel";
+    if (/人社部：全面推进|未来五年推进就业|退休预服务/i.test(t))
+      return "cluster:mohrss-15th";
+    if (/特朗普：建议乌克兰|泽连斯基最凶险|泽连斯基与多个欧洲/i.test(t))
+      return "cluster:trump-zelensky";
+    if (/在曼谷失联|泰国警方回应大概率|两名中国男子国庆赴泰/i.test(t))
+      return "cluster:thailand-missing";
+    if (/AI把数学干废了/i.test(t)) return "cluster:ai-math";
+    if (/香港公務員事務|楊何蓓/i.test(t)) return "cluster:yeung-ho-pui-yan";
+    if (/david silva|大衛施華|大衞施華|至尊沙田/i.test(t))
+      return "cluster:david-silva-sha-tin";
+    if (/吳卓羲|张曦雯|張曦雯|璀璨之城/i.test(t)) return "cluster:ron-ng-drama";
+    if (/周啟豪|周启豪/i.test(t)) return "cluster:wtt-zhou-qihao";
+    if (/安達臣|安德臣道|长实首置|長實首置/i.test(t)) return "cluster:anderson-road";
+    if (/萬寧88|万宁88/i.test(t)) return "cluster:mannings-88";
+    if (/嚴秉泉|严秉泉/i.test(t)) return "cluster:yim-ping-chuen";
+    if (/郭晶晶|霍启刚：特别骄傲|岭南大学荣誉院士/i.test(t))
+      return "cluster:guo-jingjing-lingnan";
+    if (/花开宫宴|佛山.*食源性疾病|广东佛山：发生食源性/i.test(t))
+      return "cluster:foshan-foodborne";
+    if (/3000万黄金|黄金变30公斤柔顺剂/i.test(t)) return "cluster:kt-gold-swap";
+    if (/广州南站|全国最忙高铁站/i.test(t)) return "cluster:gz-south-station";
+    if (/创业板指|北证50|^A股$/i.test(t)) return "cluster:a-share-selloff";
+    if (/国际油价深夜大涨/i.test(t)) return "cluster:oil-overnight";
+    if (/GPT-?6\.1 Sol|OpenAI发布可交互|GPT6推出智能交互|GPT6付费版Sol|OpenAI推出GPT-6\.1/i.test(t))
+      return "cluster:gpt6-sol";
+    if (/庞清方/i.test(t)) return "cluster:pang-qingfang-ice";
+    if (/金与正/i.test(t)) return "cluster:kim-yo-jong-border";
+    if (/周星驰退出内地影院/i.test(t)) return "cluster:stephen-chow-cinemas";
+    if (/高市早苗/i.test(t)) return "cluster:takaichi-mfa";
+    if (/仁爱礁|菲方转运一名伤员|中方允许菲方转运/i.test(t))
+      return "cluster:second-thomas-shoal";
+    if (/探索浩瀚宇宙|发展航天事业/i.test(t)) return "cluster:cn-space-70";
+    if (/China Haul|老外.*行李箱来中国|“老外”人均三个行李箱/i.test(t))
+      return "cluster:china-haul";
+    if (/刚果.*撤离|中使馆提醒：中国公民尽快撤离/i.test(t))
+      return "cluster:drc-evacuate";
+    if (/小米17Ultra/i.test(t)) return "cluster:xiaomi-17ultra";
+    if (/苹果欢迎回家发布会/i.test(t)) return "cluster:apple-welcome-home";
+    if (/东山精密|光芯片采购限制/i.test(t)) return "cluster:dsbj-optical";
+    if (/伯特利|岚图董事长卢放|懂车帝尊界|懂车帝不认同极端|尊界V800 速成车|尊界V800 车主|尊界V800车主自测/i.test(t))
+      return "cluster:luxeed-v800-brake";
+    if (/無綫集團|无线集团/i.test(t)) return "cluster:tvb-group";
+    if (/衛蘭演唱會|janice 演唱會|^衛蘭$/i.test(t)) return "cluster:janice-vidal-concert";
+    if (/富泰邨|屯門女童/i.test(t)) return "cluster:futai-estate-girl";
+    if (/楊何蓓/i.test(t)) return "cluster:yeung-ho-pui-yan";
+    if (/安\s*柏\s*苑|安柏苑/i.test(t)) return "cluster:on-pak-court";
+    if (/尊界V800|尊界 懂车帝|懂车帝 脚力|刹车踏板国标|刹车踏板支架/i.test(t))
+      return "cluster:luxeed-v800-brake";
+    if (/彭玉去世|彭玉/i.test(t)) return "cluster:peng-yu-obit";
+    if (/粤J2888T/i.test(t)) return "cluster:yuej-2888t";
+    if (/OpenAI全面上线GPT-?6|OpenAI全面上线GPT6|\bchatgpt\b/i.test(t))
+      return "cluster:gpt6-oct8";
+    if (/核光钟/i.test(t)) return "cluster:nuclear-optical-clock";
+    if (/余承东.*霍英东|霍英东集团总裁交车/i.test(t)) return "cluster:yu-fok-delivery";
+    if (/华强北内存/i.test(t)) return "cluster:huaqiangbei-ram";
+    if (/高通买下华为部分美国专利/i.test(t)) return "cluster:qualcomm-huawei-patent";
+    if (/^寒露$|今日寒露|寒露是第1个|寒露 贴秋膘|用AI打开寒露/i.test(t))
+      return "cluster:hanlu-2026";
+    if (/国庆高速免费最后1分钟|男子最后1分钟卡点下高速|卡点下高速/i.test(t))
+      return "cluster:nday-highway-cutoff";
+    if (/白俄罗斯女歌手在缅甸|王星4天被卖|缅北明家|小四爷 缅北|网红小四爷/i.test(t))
+      return "cluster:myanmar-scam-cctv";
+    if (/金镯子断货|金银再度直线跳水/i.test(t)) return "cluster:gold-price";
+    if (/多家在港中资券商/i.test(t)) return "cluster:hk-broker-accounts";
+    if (/央行将开展12000亿/i.test(t)) return "cluster:pboc-oro";
+    if (/新能源汽车.“续航焦虑”|新能源车辆出行占比|中国新能源跑出四个/i.test(t))
+      return "cluster:china-nev";
+    if (/中国为什么一定要搞航天|从太空行李箱看中国航天|中国航天把路修到/i.test(t))
+      return "cluster:cn-space-70";
+    if (/余承东称国内正研发EUV/i.test(t)) return "cluster:huawei-euv";
+    if (/幸福都是奋斗出来的|总书记谈家国同心/i.test(t)) return "cluster:xi-strive";
+    if (/小米澎程首月|雷军谈小米澎程/i.test(t)) return "cluster:xiaomi-pengcheng";
+    if (/俄罗斯鼠疫|俄向世卫通报不明原因肺炎|俄罗斯不明病因肺炎|俄罗斯现不明原因肺炎|^鼠疫$|鼠疫与新冠/i.test(t))
+      return "cluster:russia-plague";
+    if (/argentina vs benin|^argentina$|^阿根廷$|阿根廷队长完美谢幕|阿根廷國家足球隊|阿根廷踢家足球隊|C罗回应阿根廷队长/i.test(t))
+      return "cluster:arg-benin-messi";
+    if (/何\s*麥|何麥/i.test(t)) return "cluster:mark-houghton";
+    if (/劉澤星|刘泽星/i.test(t)) return "cluster:lau-chak-sing";
+    if (/吴奇隆/i.test(t)) return "cluster:wu-qilong-flag";
+    if (/卡点下高速|别为省钱冒险卡点|千万别卡点下高速/i.test(t))
+      return "cluster:nday-highway-cutoff";
+    if (/高速上堵成腊肠|提前返程游客称高速堵成停车场|国庆返程高峰来了/i.test(t))
+      return "cluster:nday-return-jam";
+    if (/大国工程重器/i.test(t)) return "cluster:mega-projects";
+    if (/C罗重磅声明|C罗自请重罚|C罗公开离开国家队|C罗表态热苏斯|莫德里奇回应C罗/i.test(t))
+      return "cluster:ronaldo-squad";
+    if (/诺贝尔物理学|冰立方中微子|幽灵粒子|南极深冰里捕获|为啥今年的诺贝尔物理学|诺奖评委解密中微子/i.test(t))
+      return "cluster:nobel-physics-2026";
+    if (/缅北赚钱|缅北白家|16条人命|白俄女模特|白俄罗斯模特被诱骗|缅北电诈团伙窝点/i.test(t))
+      return "cluster:myanmar-scam-cctv";
+    if (/华为也扛不住了|余承东：不得不涨价|余承东回应内存压力/i.test(t))
+      return "cluster:huawei-memory-price";
+    if (/余承东称考虑把鸿蒙推向全球/i.test(t)) return "cluster:harmonyos-global";
+    if (/一粥麵|一\s*粥\s*麵/i.test(t)) return "cluster:super-super";
+    if (/hkexpress|hk express/i.test(t)) return "cluster:hk-express";
+    if (/SpaceX拟斥400亿美元购买英伟达/i.test(t)) return "cluster:spacex-nvidia";
+    if (/高通回应与华为达成专利/i.test(t)) return "cluster:qualcomm-huawei-patent";
+    if (/国内航线燃油附加费/i.test(t)) return "cluster:fuel-surcharge";
+    if (/向新图强|创新潮涌神州大地/i.test(t)) return "cluster:innovation-15th";
+    if (/只要在导弹射程内/i.test(t)) return "cluster:zunyi-destroyer";
+    if (/克羅埃西亞對西班牙|croatia vs spain/i.test(t)) return "cluster:cro-esp";
+    if (/法國對比利時|france vs belgium/i.test(t)) return "cluster:fra-bel";
+    if (/england vs czechia/i.test(t)) return "cluster:eng-cze";
+    if (/劉松仁|刘松仁/i.test(t)) return "cluster:damian-lau";
+    if (/夏竹欣/i.test(t)) return "cluster:ha-chuk-yan";
+    if (/邓萃雯|鄧萃雯/i.test(t)) return "cluster:sheren-tang";
+    if (/黄百鸣|黃百鳴/i.test(t)) return "cluster:wong-pak-ming";
+    if (/租者置其屋/i.test(t)) return "cluster:tps";
+    if (/clockenflap/i.test(t)) return "cluster:clockenflap";
+    if (/逃票/i.test(t)) return "cluster:fare-evasion";
+    if (/^乒乓\s*球$|^乒乓球$/i.test(t)) return "cluster:table-tennis";
+    if (/杨利伟透露我国月球|中国空间站将成开放/i.test(t)) return "cluster:cms-open-lab";
+    if (/蔡康永|零跑汽车下线蔡康永|大量网友抵制蔡康永/i.test(t)) return "cluster:kevin-tsai-leapmotor";
+    if (/超10万份孕妇血样|孕妇血样被偷运/i.test(t)) return "cluster:pregnant-blood-smuggle";
+    if (/^天文台$|香港天文台|天文台時間|\bhko\b|hk observatory/i.test(t))
+      return "cluster:hk-observatory";
+    if (/日本罕见1天3次强烈抗议|高市早苗称已向美国提出强烈抗议|日本197人专案组|驻日美士兵|驻冲绳美军/i.test(t))
+      return "cluster:japan-us-okinawa";
+    if (/邓紫棋演唱会大屏|邓紫棋.*深圳/i.test(t)) return "cluster:gem-sz-concert";
+    if (/75岁王石|深石城市更新|再造一个.“万科”/i.test(t)) return "cluster:wangshi-sz";
+    if (/格力技工学校|董明珠担任校长/i.test(t)) return "cluster:gree-zhuhai-school";
+    if (/深圳无人驾驶网约车/i.test(t)) return "cluster:sz-robotaxi";
+    if (/民进党用高压水炮|云林舰|金沙号/i.test(t)) return "cluster:dpp-water-cannon";
+    if (/全国客流持续高位|国庆出行警惕票务诈骗/i.test(t)) return "cluster:nday-travel-2026";
+    if (/因为国 所以潮|怀爱国之心立报国之志/i.test(t)) return "cluster:nday-guochao";
+    if (/中国正在织六张超级大网/i.test(t)) return "cluster:six-super-networks";
+    if (/缅北电诈/i.test(t)) return "cluster:myanmar-scam-cctv";
+    if (/^muse狂飙|muse狂飙 龙虾退潮/i.test(t)) return "cluster:meta-muse";
+    if (/高铁座椅|HPV感染重灾区|担心高铁座椅/i.test(t)) return "cluster:hsr-seat-hpv";
+    if (/八分饱.*新能源|新能源车.*八分饱/i.test(t)) return "cluster:ev-charge-holiday";
+    if (/明厨亮灶/i.test(t)) return "cluster:waimai-kitchen-fake";
+    if (/portugal vs norway|葡萄牙2比1挪威|詹俊称葡萄牙/i.test(t))
+      return "cluster:por-nor";
+    if (/六合彩|mark six/i.test(t)) return "cluster:mark-six";
+    if (/零跑汽车|leapmotor/i.test(t)) return "cluster:kevin-tsai-leapmotor";
+    if (/于子迪|亚运女子mvp/i.test(t)) return "cluster:yu-zidi-mvp";
+    if (/李昊：无所谓|安东尼奥：这一代|乌兹别克球员扔李昊|男足.*铜/i.test(t))
+      return "cluster:ag-football-2026";
+    if (/^f1$|f1 線上直播|f1直播/i.test(t)) return "cluster:f1";
+    if (/^湯怡$|^汤怡$/i.test(t)) return "cluster:tong-yi";
+    if (/蔡天凤|蔡天鳳|林锦岐当面烧毁沈嘉兰/i.test(t)) return "cluster:nancy-kwan";
+    if (/黄泽林|黃澤林|吴易昺|吳易昺|coleman wong|亞運網球/i.test(t)) return "cluster:coleman-wong";
+    if (/克羅埃西亞對英格蘭|克罗地亚0比7英格兰|croatia vs england|莫德里奇称首次感到羞愧|0比7惨败 莫德里奇/i.test(t))
+      return "cluster:cro-eng-7-0";
+    if (/西班牙對捷克|spain vs czechia/i.test(t)) return "cluster:esp-cze";
+    if (/東張西望|东张西望/i.test(t)) return "cluster:tvb-scoop";
+    if (/苹果将为受影响用户免费更换新机|苹果手机突发网络故障|苹果回应iPhone18ProMax故障|美版iPhone18ProMax/i.test(t))
+      return "cluster:iphone18-signal";
+    if (/李飞飞称十年后只剩两类劳动/i.test(t)) return "cluster:li-feifei-labor";
+    if (/argentina vs burkina faso|阿根廷7比0布基纳法索/i.test(t)) return "cluster:arg-bfa";
+    if (/東盟盃|东盟盃|東盟志|香港對柬埔寨/i.test(t)) return "cluster:asean-cup-hk";
+    if (/胆固醇/i.test(t)) return "cluster:cholesterol";
+    if (/外傭最低工資|外佣最低工资/i.test(t)) return "cluster:fdh-wage";
+    if (/一国两制.?台湾方案|解放军报评论员：推进祖国统一/i.test(t))
+      return "cluster:one-country-two-systems-tw";
+    if (/古树新翠|总书记心中的家与国/i.test(t)) return "cluster:xi-ancient-trees";
+    if (/男足亚运摘铜|国足摘铜|张玉宁在赛后冲突|亚运会男足颁奖礼韩国国旗|韩国网友不满亚运夺金免兵役/i.test(t))
+      return "cluster:ag-football-2026";
+    if (/用九宫格打开亚运|亚运会最有价值运动员|闭幕式中国旗手 毕焜|亚运会夺奖牌回家|张继科复刻王楚钦/i.test(t))
+      return "cluster:asian-games-2026";
+    if (/中方回应“美方批星巴克在新疆|中方回应是否延长.“喀秋莎”/i.test(t))
+      return "cluster:mfa-oct4";
+    if (/中俄白等八国超4.7万人集结大练兵/i.test(t)) return "cluster:cn-ru-drill";
+    if (/全球债市拉响警报/i.test(t)) return "cluster:global-bonds";
+    if (/WTT中国大满贯/i.test(t)) return "cluster:wtt-china";
+    if (/台积电或与马斯克/i.test(t)) return "cluster:tsmc-musk";
+    if (/12家上市车企前三季度/i.test(t)) return "cluster:auto-q3";
+    if (/DeepSeek更新后被指变冷漠|DeepSeek评论区啊对对对/i.test(t)) return "cluster:deepseek-cold";
+    if (/雷军回应假期安排|雷军回应小米VisionGT/i.test(t)) return "cluster:leijun-holiday";
+    if (/男子高速开智驾睡着|司机被拍到高速开智驾睡着/i.test(t)) return "cluster:adas-asleep";
+    if (/新能源电车还有多少想象空间|纯电车主称增程车应让出充电桩|服务区闪充变慢充|科技新一谈服务区电车排队充电|增程车主称理解高速充电80%离场|专家发表3分钟充电80%|国庆高速公路2天充电量/i.test(t))
+      return "cluster:ev-charge-holiday";
+    if (/华为赛力斯|问界二手车|二手车商否认问界/i.test(t)) return "cluster:aito-seres";
+    if (/七国集团将释放|美法德英意日加7国/i.test(t)) return "cluster:g7-oil";
+    if (/国足争亚运|中国男足争亚运|邵佳一|董路.?国足|国足首发身价|国足没找回信心|韩媒：中国男足|有球员还想着联赛/i.test(t))
+      return "cluster:team-china-football";
+    if (/迈步新征程|万里边关|多国点亮.?中国红/i.test(t)) return "cluster:nday-77";
+    if (/新能源车 假日充电|跑4个服务区排队|1780万辆新能源车|高速充电充至80%|鼓励新能源车主充电/i.test(t))
+      return "cluster:ev-charge-holiday";
+    if (/Mate90|杨长顺拆解华为Mate90|央视赞Mate90/i.test(t)) return "cluster:huawei-mate90";
+    if (/東北季風|东北季风|天文台|^weather$|weather tomorrow|明天的天氣|\bhko\b/i.test(t))
+      return "cluster:hk-observatory";
+    if (/國慶煙花|国庆烟花/i.test(t)) return "cluster:hk-nday-fireworks";
+    if (/國慶優惠|国庆优惠/i.test(t)) return "cluster:hk-nday-deals";
+    if (/簡約.?公.?屋|简约.?公.?屋/i.test(t)) return "cluster:hk-lph";
+    if (/^惠\s*康$|^惠康$/i.test(t)) return "cluster:wellcome";
+    if (/11 skies/i.test(t)) return "cluster:11-skies";
+    if (/房贷贴息|公积金贷款只能二选一|购房贴息/i.test(t))
+      return "cluster:mortgage-subsidy-2026";
+    if (/银鳕鱼|盒马银鳕鱼/i.test(t)) return "cluster:cod-mercury";
+    if (/歌唱祖国|跟着习近平总书记一起唱/i.test(t)) return "cluster:nday-sing";
+    if (/恒安两创始人|心相印/i.test(t)) return "cluster:hengan-founder";
+    if (/许鞍华|第一炉香/i.test(t)) return "cluster:ann-hui";
+    if (/DeepSeek开源.*昇腾|DeepSeek开源华为/i.test(t)) return "cluster:deepseek-ascend";
+    if (/广东票房领跑|国庆假期首日广东票房/i.test(t)) return "cluster:gd-box-office";
+    if (/赵心童/i.test(t)) return "cluster:zhao-xintong-sz";
+    if (/一根小钻针|鼎泰高科/i.test(t)) return "cluster:pcb-drill";
+    if (/村田晃大|中使馆回应村田/i.test(t)) return "cluster:embassy-tokyo";
+    if (/联大三委|中方在联大/i.test(t)) return "cluster:unga-3c";
+    if (/国庆假期流动的中国|这一帧的中国很精彩/i.test(t)) return "cluster:nday-travel";
+    if (/开国大典上他驾机|我们的飞机不用再飞第二遍/i.test(t))
+      return "cluster:nday-airshow";
+    if (/丹麥對葡萄牙|denmark vs portugal|葡萄牙4比2丹麦|葡萄牙首次在无C罗|C罗退队|霍伊伦|门德斯回应葡萄牙/i.test(t))
+      return "cluster:nations-league";
+    if (/日本對厄瓜多/i.test(t)) return "cluster:japan-ecuador";
+    if (/argentina vs bolivia/i.test(t)) return "cluster:arg-bolivia";
+    if (/华为赛力斯 复合|华为与赛力斯达成新五年/i.test(t)) return "cluster:aito-seres";
+    if (/Mate90开售|华为Mate万元旗舰|华为Mate90已有版本缺货/i.test(t))
+      return "cluster:huawei-mate90";
+    if (/上京东和蒋欣一起买华为Mate/i.test(t)) return "cluster:huawei-mate90";
+    if (/华为泡泡玛特/i.test(t)) return "cluster:huawei-popmart";
+    if (/iPhoneDuo/i.test(t)) return "cluster:iphone-duo";
+    if (/Figure机器人|Figure让退役机器人/i.test(t)) return "cluster:figure-robot";
+    if (/高速充电充至80%/i.test(t)) return "cluster:ev-charge-holiday";
+    if (/美股光通信芯片/i.test(t)) return "cluster:us-optical-chips";
+    if (/皮皮虾梭子蟹/i.test(t)) return "cluster:sz-seafood";
+    if (/手机号注销后被免密支付/i.test(t)) return "cluster:gz-silent-pay";
+    if (/享界V8/i.test(t)) return "cluster:stels-v8";
+    if (/美议员称绝不能让中国AI/i.test(t)) return "cluster:us-china-ai";
+    if (/合肥人造太阳/i.test(t)) return "cluster:hefei-east";
+    if (/鄧龍威|邓龙威/i.test(t)) return "cluster:tang-lung-wai";
+    if (/大灣區航空|大湾区航空/i.test(t)) return "cluster:gba-airlines";
+    if (/烈士纪念日|山河永念|念给你听这八个年轻|此刻是他们不曾到达|英魂不朽山河永念/i.test(t))
+      return "cluster:martyrs-day-2026";
+    if (/三张照片.?见证中美|见证中美关系的刻度/i.test(t)) return "cluster:xi-us-visit";
+    if (/买房也有.?国补|购房贴息|房地产迎来史诗级大招/i.test(t))
+      return "cluster:mortgage-subsidy-2026";
+    if (/空姐跪地道歉|东航回应网传空姐/i.test(t)) return "cluster:mu-kneel";
+    if (/世界互联网大会乌镇|2026世界互联网大会/i.test(t)) return "cluster:wuzhen-wic";
+    if (/妙瓦底电诈/i.test(t)) return "cluster:myanmar-mw-scam";
+    if (/邓亚萍|王楚钦：竞技体育|国乒需要一个内心/i.test(t)) return "cluster:ag-tt-2026";
+    if (/GPT6\.1Sol|ChatGPT 智能体平台|ChatGPT智能体/i.test(t)) return "cluster:gpt6-sol";
+    if (/这股冷空气到底有多猛|今年下半年最强冷空气/i.test(t)) return "cluster:cold-air-sep";
+    if (/10月起.?这些新规将影响/i.test(t)) return "cluster:oct-2026-rules";
+    if (/中国海警同日公布/i.test(t)) return "cluster:ccg-taiwan";
+    if (/华为外挂.?巨炮/i.test(t)) return "cluster:huawei-cannon-lens";
+    if (/丁俊晖连丢两赛点|深圳公开赛/i.test(t)) return "cluster:ding-sz-snooker";
+    if (/独居男孩.?母亲|珠海一房东/i.test(t)) return "cluster:zhuhai-tenant-boy";
+    if (/明天的天氣|weather tomorrow|^weather$/i.test(t)) return "cluster:hk-weather-tmr";
+    if (/擎海|the atlas/i.test(t)) return "cluster:yau-tong-atlas";
+    if (/快達票|kkday/i.test(t)) return "cluster:kkday";
+    if (/捷克對英格蘭|czechia vs england/i.test(t)) return "cluster:nations-league";
+    if (/油价暴跌黄金飙涨|金价跌的有多夸张|金价逼近4200/i.test(t))
+      return "cluster:gold-price";
+    if (/亚运会今日决出|亚运MVP|^亚运会$/i.test(t)) return "cluster:asian-games-2026";
+    if (/AI漫剧要拍真人版/i.test(t)) return "cluster:ai-short-drama";
+    if (/华为Mate90|Mate90系列正式定档/i.test(t)) return "cluster:huawei-mate90";
+    if (/智界R7售价|智界R7/i.test(t)) return "cluster:aito-r7";
+    if (/AMD收购李飞飞|World Labs|李飞飞初创/i.test(t)) return "cluster:amd-worldlabs";
+    if (/平平.?福双|美民众热切期待见到/i.test(t)) return "cluster:pandas-atlanta";
+    if (/水贝金饰|金饰爆单|金饰降价卖爆/i.test(t)) return "cluster:sz-shuibei-gold";
+    if (/应急办大楼传出麻将|深圳一街道办深夜打麻将/i.test(t)) return "cluster:sz-mahjong-street";
+    if (/特朗普评价中美元首|日方官员称特朗普表态/i.test(t)) return "cluster:trump-xi-amazing";
+    if (/坚定不移贯彻总体国家安全观|更高水平平安中国/i.test(t)) return "cluster:overall-security";
+    if (/中疾控：南方流感|南方流感阳性率/i.test(t)) return "cluster:south-flu";
+    if (/城市售票網|城市售票网|urbtix/i.test(t)) return "cluster:urbtix";
+    if (/^wage$/i.test(t)) return "cluster:hk-wages";
+    if (/盧海鵬|卢海鹏/i.test(t)) return "cluster:lo-hoi-pang";
+    if (/邵首岩/i.test(t)) return "cluster:shao-shou-yan";
+    if (/火车票候补妙招/i.test(t)) return "cluster:12306-waitlist";
+    if (/iOS27\.0\.1/i.test(t)) return "cluster:ios27-001";
+    if (/Manus2\.0|Manus 2\.0/i.test(t)) return "cluster:manus-20";
+    if (/吴艳夺得举重|举重女子86公斤/i.test(t)) return "cluster:ag-wu-yan";
+    if (/中国男乒优势|国乒启程回国|王楚钦称唯一遗憾/i.test(t)) return "cluster:ag-tt-2026";
+    if (/北京大学禁止赴风景名胜区开会|多所高校下发过紧日子/i.test(t)) return "cluster:campus-austerity";
+    if (/仅退款把商家逼成/i.test(t)) return "cluster:only-refund";
+    if (/接力夺冠姑娘们把国旗|女子4×100米接力/i.test(t)) return "cluster:ag-relay";
+    if (/创亚运最差战绩 国羽|羽毛球选手吐槽亚运会/i.test(t)) return "cluster:ag-badminton";
+    if (/教育部：坚决拥护党中央决定/i.test(t)) return "cluster:moe-lixin";
+    if (/国庆大花篮里有什么花/i.test(t)) return "cluster:nday-baskets";
+    if (/比利时对法国|比利時對法國|belgium vs france/i.test(t))
+      return "cluster:nations-league";
+    if (/习近平抵达美国|习近平：中美应该成为伙伴|习近平：中国和美国|特朗普夫妇机场迎接|特朗普挥手并目送|美军战机致敬习主席|沿途人群唱起《我的祖国》|在华盛顿遇见中美|跨越太平洋的历史性握手|中美元首半年内|中美元首华盛顿会晤|中美元首华盛顿再次见面|特朗普抵达机场|特朗普提前近1小时抵达机场|特朗普夫人说美方要拿出最高礼遇|特朗普遗憾欢迎晚宴|小球接力|专家称美国总统接机|中美关系三个没有变|习主席访问美国|习近平同美国总统特朗普会谈|习近平在欢迎宴会上的祝酒辞|习近平和彭丽媛出席欢迎宴会|白宫墙上悬挂中美元首握手照片|特朗普夫妇热情迎接习近平夫妇|特朗普：这是一次“伟大的会晤”|白宫响起“月亮代表我的心”|中美元首夫人参观国立亚洲艺术博物馆|特朗普在欢迎宴会上发表致辞|中美元首会谈的开场白|中美两国元首夫妇观看海军陆战队表演|中美经贸团队达成一份新的联合安排|中美元首不到半年实现互访|战机飞越白宫|中美不必讳言竞争|习近平和彭丽媛同特朗普夫妇茶叙|习近平圆满结束对美国的国事访问|特朗普：这次访问富有成效|中美元首夫妇茶叙|中美两国元首夫妇茶叙|中美两国元首夫妇参观美国国家档案馆|从一撇一捺看中美青年双向奔赴|我和尼克松作出了相同的选择|习近平主席美国之行|把中美建设性战略稳定关系|中美关系定位内涵|中美达成八点成果|中美八点成果共识|美国罕见超规格接待|习主席圆满结束对美国|大国正确相处的新路|第八轮中美经贸磋商|中美建立推进贸易理事会|80秒回顾习近平美国之行/i.test(t))
+      return "cluster:xi-us-visit";
+    if (/电车.?买得起修不起|买得起修不起/i.test(t)) return "cluster:ev-repair-cost";
+    if (/武契奇宣布辞职|武契奇正式辞职|^武契奇/i.test(t)) return "cluster:vucic-resign";
+    if (/特奥多罗极端反华|特奥多罗/i.test(t)) return "cluster:teodoro-ph";
+    if (/贷款中介这几天集体删除|贷款中介集体删除朋友圈/i.test(t)) return "cluster:loan-agent-ban";
+    if (/蔚来吉利.?充换电|吉利安聪慧回应与蔚来/i.test(t)) return "cluster:nio-geely-swap";
+    if (/下半年来最强冷空气/i.test(t)) return "cluster:cold-air-sep";
+    if (/高铁集中上新|四条新线今日开通|京港高铁雄商/i.test(t)) return "cluster:cn-hsr-sep28";
+    if (/陈圆将|110米栏冠军|吴艳妮.?100米栏|吴艳妮决赛/i.test(t)) return "cluster:ag-hurdles";
+    if (/王曼昱亚运女单|王曼昱总共就参加/i.test(t)) return "cluster:ag-tt-2026";
+    if (/原研药和仿制药/i.test(t)) return "cluster:originator-generic";
+    if (/中国四足机器人/i.test(t)) return "cluster:quadruped-robot";
+    if (/小米18Pro.?防窥|小米18Pro 缓解|卢伟冰拉黑10年|雷军评论区呼吁无防窥|^雷军 小米18Pro$/i.test(t))
+      return "cluster:xiaomi-18pro";
+    if (/iPhone18Pro系列国内销量|苹果18Pro开售7天/i.test(t)) return "cluster:iphone18";
+    if (/问界华为合作模式|问界每车十三万|科技新一说问界/i.test(t)) return "cluster:aito-seres";
+    if (/norway vs portugal|挪威1比2葡萄牙|^歐國聯$|^欧国联$/i.test(t))
+      return "cluster:nations-league";
+    if (/^風 眼$|^風眼$|^风眼$/i.test(t)) return "cluster:storm-eye";
+    if (/^旺角$/i.test(t)) return "cluster:mong-kok";
+    if (/传华为或于今年11月推出星耀/i.test(t)) return "cluster:huawei-xingyao";
+    if (/Muse下载量或超ChatGPT/i.test(t)) return "cluster:meta-muse";
+    if (/荣耀Magic9/i.test(t)) return "cluster:honor-magic9";
+    if (/英伟达押注玻璃基板/i.test(t)) return "cluster:nvidia-huang";
+    if (/OpenAI等调查数万起AI/i.test(t)) return "cluster:openai-ns";
+    if (/豆包手机助手致歉/i.test(t)) return "cluster:doubao-phone";
+    if (/一对大熊猫即将赴美|“平平”“福双”将赴美|平平.*福双|美民众热烈期盼大熊猫/i.test(t))
+      return "cluster:pandas-atlanta";
+    if (/劉歡|刘欢|缅怀刘欢|痛失我欢|弯弯的月亮|刘欢最瘦|刘欢到退休|春晚导演组发文悼念刘欢/i.test(t))
+      return "cluster:liu-huan";
+    if (/0元购机|三大运营商为何全面暂停/i.test(t)) return "cluster:zero-yuan-phone";
+    if (/英格蘭對西班牙|england vs spain|欧国联英格兰|英格兰2比3西班牙/i.test(t))
+      return "cluster:nations-league";
+    if (/林诗栋|蒯曼|王楚钦|王楚欽|孙颖莎|亚运乒乓球|國乒|国乒/i.test(t))
+      return "cluster:ag-tt-2026";
+    if (/销量暴涨超1600%|中秋爆款在欧洲/i.test(t)) return "cluster:gz-mooncake-export";
+    if (/中国队 第100金|中国队冲金点/i.test(t)) return "cluster:ag-100-gold";
+    if (/尘封36年的纪录|粟文/i.test(t)) return "cluster:suwen-tj";
+    if (/打破苏炳添|亚洲新飞人|布里蓬/i.test(t)) return "cluster:ag-100m";
+    if (/google's birthday/i.test(t)) return "cluster:google-bday";
+    if (/饮 茶|飲茶|^饮茶$/i.test(t)) return "cluster:yum-cha";
+    if (/大坑舞火龍|大坑舞火龙/i.test(t)) return "cluster:taihang-dragon";
+    if (/十五的月亮十七圆/i.test(t)) return "cluster:full-moon-17";
+    if (/陈芋汐|卢为10米台/i.test(t)) return "cluster:ag-diving";
+    if (/中国驻泰国大使馆|泰国曼谷全市成为灾区/i.test(t)) return "cluster:bangkok-flood";
+    if (/鄂尔多斯盆地|千亿方深层煤层气/i.test(t)) return "cluster:ordos-cbm";
+    if (/罗湖|^羅湖$|皇崗口岸|皇 崗 口岸/i.test(t)) return "cluster:hk-border";
+    if (/以色列大使被逐出联合国/i.test(t)) return "cluster:israel-unga";
+    if (/Pocket4|大疆联名|华为回应与大疆/i.test(t)) return "cluster:huawei-dji-pocket";
+    if (/曙光8000/i.test(t)) return "cluster:sugon-8000";
+    if (/C盘爆红/i.test(t)) return "cluster:c-drive";
+    if (/Claude刷新物理学/i.test(t)) return "cluster:claude-physics";
+    if (/马斯克说中国AI|马斯克称中国AI/i.test(t)) return "cluster:musk-china";
+    if (/一部iPhone到底有多贵|王自如称不建议换机iPhone/i.test(t))
+      return "cluster:iphone18";
+    if (/洪楗華|洪健華/i.test(t)) return "cluster:hung-kin-wah";
+    if (/奕境X9|奕境 X9/i.test(t)) return "cluster:avatr-x9";
+    if (/Optimus|特斯拉Optimus/i.test(t)) return "cluster:tesla-optimus";
+    if (/陈妤颉|小孩姐能飞|宁波小孩姐|17岁“女飞人”/i.test(t))
+      return "cluster:chen-yujie";
+    if (/唐寧|唐宁被经纪公司|前TVB花旦唐宁/i.test(t)) return "cluster:tong-ning";
+    if (/四条高铁将开通|京港高铁雄安/i.test(t)) return "cluster:cn-hsr-sep26";
+    if (/一对大熊猫即将赴美|“平平”“福双”将赴美|平平.*福双/i.test(t))
+      return "cluster:pandas-atlanta";
+    if (/国家出手调控油价|国际油价25日下跌/i.test(t)) return "cluster:oil-price-ctrl";
+    if (/宜宾地震|四川宜宾发生4\.5级/i.test(t)) return "cluster:yibin-quake";
+    if (/中国天眼|FAST升级/i.test(t)) return "cluster:fast-seabed";
+    if (/硅基生物看人工智能短剧/i.test(t)) return "cluster:ai-short-drama";
+    if (/維園花燈|维园花灯|雄圖花燈/i.test(t)) return "cluster:victoria-lantern";
+    if (/超級 市場|超级市场/i.test(t)) return "cluster:parknshop-88";
+    if (/^中秋節$|^中秋节$|^中秋$|中秋節 2026|mid-autumn festival|低糖月饼|为什么中秋要在八月十五|第一批中秋月亮/i.test(t)) return "cluster:midautumn-2026";
+    if (/荷蘭對德國|葡萄牙對威爾斯|^歐國聯$|^nations league$|norway vs denmark/i.test(t))
+      return "cluster:nations-league";
+    if (/第一波出发的大聪明堵路上了|广昆高速肇庆/i.test(t)) return "cluster:zq-holiday-traffic";
+    if (/国家对成品油价格实施调控/i.test(t)) return "cluster:oil-price-ctrl";
+    if (/孙卓被拐案/i.test(t)) return "cluster:sun-zhuo";
+    if (/人类或在5年内对AI失去控制/i.test(t)) return "cluster:ai-control";
+    if (/绿色 债券|绿色债券/i.test(t)) return "cluster:green-bond";
+    if (/^e-道$/i.test(t)) return "cluster:e-channel";
+    if (/^蔡天鳳$/i.test(t)) return "cluster:nancy-kwan";
+    if (/美方应慎重处理台湾问题/i.test(t)) return "cluster:taiwan-us-xi";
+    if (/比亚迪第2000座闪充/i.test(t)) return "cluster:byd-flash-charge";
+    if (/四界集体回应余承东|余承东回应四界|余承东称问界今年新车|上汽追加10亿加注尚界|^赛力斯 华为$|重庆小康控股增持赛力斯|问界 四界/i.test(t))
+      return "cluster:aito-seres";
+    if (/游本昌|济公.*去世|宝总的爷叔/i.test(t)) return "cluster:you-benchang";
+    if (/国羽|羽毛球女团/i.test(t)) return "cluster:asian-games-badminton";
+    if (/腾讯龙虾/i.test(t)) return "cluster:tencent-lobster";
+    if (/美团.?抽成/i.test(t)) return "cluster:meituan-cut";
+    if (/在泰.*囚禁|3名中国女子在泰/i.test(t)) return "cluster:thailand-abduction";
+    if (/张博恒/i.test(t)) return "cluster:zhang-boheng";
+    if (/卫星互联网低轨/i.test(t)) return "cluster:sat-internet";
+    if (/宾利.*电动|宾利.*纯电/i.test(t)) return "cluster:bentley-ev";
+    if (/吉利.*智充|AI智充/i.test(t)) return "cluster:geely-charge";
+    if (/考研报名|考研初试|^考研$/i.test(t)) return "cluster:kaoyan-2027";
+    if (/中秋福利/i.test(t)) return "cluster:midautumn-welfare";
+    if (/菜篮子/i.test(t)) return "cluster:veg-basket";
+    if (/英国向中国返还/i.test(t)) return "cluster:uk-relics";
+    if (/梅姨/i.test(t)) return "cluster:aunt-mei";
+    if (/^mcl$/i.test(t)) return "cluster:mcl-cinema";
+    if (/滙豐|汇丰/i.test(t)) return "cluster:hsbc";
+    if (/AI重构智能手机/i.test(t)) return "cluster:ai-smartphone";
+    if (/杨洋夺得举重|举重男子60公斤/i.test(t)) return "cluster:asian-games-weightlifting";
+    if (/中国队两小时连夺9金|亚运会官网追不上/i.test(t)) return "cluster:asian-games-2026";
+    if (/獨居長者|独居长者/i.test(t)) return "cluster:hk-elderly-alone";
+    if (/佳宝食品|佳寶食品/i.test(t)) return "cluster:kai-bo";
+    if (/關嘉敏|关嘉敏|关嘉敦/i.test(t)) return "cluster:carman-kwan";
+    if (/降压疫苗|打一针管数月的降压疫苗/i.test(t)) return "cluster:bp-vaccine";
+    if (/十五五.*养老服务法|5300多万名老年人享受老年人补贴/i.test(t))
+      return "cluster:elderly-care-law";
+    if (/豆包员工感慨|豆包成边缘产品|豆包在最后一刻也不装了/i.test(t))
+      return "cluster:doubao-edge";
+    if (/一张物流网跑出中国加速度/i.test(t)) return "cluster:china-logistics";
+    if (/兰香如故/i.test(t)) return "cluster:lanxiang-tw";
+    if (/中国女排夺冠 香港记者|中国女排/i.test(t)) return "cluster:china-volleyball";
+    if (/任正非重申华为不造车/i.test(t)) return "cluster:ren-zhengfei";
     if (/八达通|八達通/i.test(t)) return "cluster:octopus";
-    if (/^月餅$|^月饼$|95后对月饼|美心月饼/i.test(t)) return "cluster:mooncake";
+    if (/^月餅$|^月饼$|95后对月饼|美心月饼|月饼市场从/i.test(t)) return "cluster:mooncake";
     if (/闲鱼公布调查结果|闲鱼已报案|闲鱼 天才程序员|闲鱼 甩锅/i.test(t))
       return "cluster:xianyu-probe";
     if (/安徽、河南、福建省委书记|安徽河南福建省委书记|刘宁卸任河南省委书记|李乐成任安徽省委书记/i.test(t))
@@ -799,14 +2350,28 @@ function pruneData(data) {
     if (head.length < 20) head.push(c);
     else if (editorial) restEditorial.push(c);
   }
-  const GBA_PLACE = /香港|澳门|广州|深圳|珠海|佛山|东莞|富士康|横琴|前海|南沙|jupas|百 佳|雷暴|許家印|许家印/i;
+  const GBA_PLACE = /香港|澳门|广州|深圳|珠海|佛山|东莞|富士康|横琴|前海|南沙|jupas|百 佳|雷暴|許家印|许家印|沙田|至尊沙田|大衛施華|八達通|公仔|仰望|比亚迪|BYD/i;
   restEditorial.sort((a, b) => {
     const aLoc = GBA_PLACE.test(a.displayTitle + a.platformHits.map((h) => h.title).join()) ? 1 : 0;
     const bLoc = GBA_PLACE.test(b.displayTitle + b.platformHits.map((h) => h.title).join()) ? 1 : 0;
     if (aLoc !== bLoc) return bLoc - aLoc;
     return b.compositeScore - a.compositeScore;
   });
-  data.topicCandidates = [...head, ...restEditorial].slice(0, 40);
+  const picked = [...head, ...restEditorial];
+  const pickedTitles = new Set(
+    picked.flatMap((c) => [c.displayTitle, ...(c.platformHits || []).map((h) => h.title)].map((t) =>
+      String(t || "").trim().toLowerCase(),
+    )),
+  );
+  const googleHkLeftovers = topicCandidates.filter((c) => {
+    const titles = [c.displayTitle, ...(c.platformHits || []).map((h) => h.title)].map((t) =>
+      String(t || "").trim().toLowerCase(),
+    );
+    if (titles.some((t) => pickedTitles.has(t))) return false;
+    if (c.isGossip) return false;
+    return (c.platformHits || []).some((h) => h.platform === "google_trends" && GBA_GOOGLE_GEOS.has(h.geo));
+  });
+  data.topicCandidates = [...picked, ...googleHkLeftovers].slice(0, 45);
 
   for (const secId of ["baidu", "weibo"]) {
     const sec = data.sections.find((s) => s.id === secId);

@@ -1,44 +1,47 @@
 {
-  "capturedAt": "2026-09-23",
+  "capturedAt": "2026-11-30",
   "notes": [
-    "scmpnews: 701,422 followers (instagram-api)",
-    "tatlerhongkong: 280,165 followers (instagram-api)",
-    "the_trip_addict: 98,375 followers (instagram-api)",
-    "sassyhongkong: fetch failed (HTTP 400) — Asset asset://laser.provider/ig_business_category_subvertical has been deleted. You cannot use this schema",
-    "thebayasia: 49,547 followers (instagram-api)",
-    "greaterbayvibes: 19,838 followers (instagram-api)",
-    "thebeatasia: 2,005 followers (instagram-api)",
-    "o.cultmag: 53,521 followers (instagram-api)",
-    "lifestyleasiahk: 133,234 followers (instagram-api)",
-    "timeouthk: 205,466 followers (instagram-api)"
+    "scmpnews: 733,003 followers (instagram-embed)",
+    "tatlerhongkong: 295,512 followers (instagram-embed)",
+    "the_trip_addict: 99,074 followers (instagram-embed)",
+    "sassyhongkong: 93,679 followers (instagram-embed)",
+    "thebayasia: 53,499 followers (instagram-embed)",
+    "greaterbayvibes: 20,907 followers (instagram-embed)",
+    "thebeatasia: 1,991 followers (instagram-embed)",
+    "o.cultmag: 55,203 followers (instagram-embed)",
+    "lifestyleasiahk: 135,257 followers (instagram-embed)",
+    "timeouthk: 207,550 followers (instagram-embed)"
   ],
   "accounts": {
     "scmpnews": {
-      "followers": 701422
+      "followers": 733003
     },
     "tatlerhongkong": {
-      "followers": 280165
+      "followers": 295512
     },
     "the_trip_addict": {
-      "followers": 98375
+      "followers": 99074
+    },
+    "sassyhongkong": {
+      "followers": 93679
     },
     "thebayasia": {
-      "followers": 49547
+      "followers": 53499
     },
     "greaterbayvibes": {
-      "followers": 19838
+      "followers": 20907
     },
     "thebeatasia": {
-      "followers": 2005
+      "followers": 1991
     },
     "o.cultmag": {
-      "followers": 53521
+      "followers": 55203
     },
     "lifestyleasiahk": {
-      "followers": 133234
+      "followers": 135257
     },
     "timeouthk": {
-      "followers": 205466
+      "followers": 207550
     }
   }
 }

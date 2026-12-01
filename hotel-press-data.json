@@ -1,122 +1,93 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
-  "updatedAt": "2026-09-23",
-  "refreshedAt": "2026-09-23T13:11:30+08:00",
+  "updatedAt": "2026-11-30",
+  "refreshedAt": "2026-11-30T12:36:47+08:00",
   "windowDays": 14,
-  "windowStart": "2026-09-09",
-  "windowEnd": "2026-09-23",
-  "count": 8,
+  "windowStart": "2026-11-16",
+  "windowEnd": "2026-11-30",
+  "count": 5,
   "sourceErrors": [
     {
       "domain": "ir.melco-resorts.com",
       "listingUrl": "https://ir.melco-resorts.com/press-releases",
       "error": "The operation was aborted due to timeout"
+    },
+    {
+      "domain": "en.mgmchinaholdings.com",
+      "listingUrl": "https://en.mgmchinaholdings.com/media-releases",
+      "error": "HTTP 403 for https://en.mgmchinaholdings.com/media-releases"
+    },
+    {
+      "domain": "shangri-la.com",
+      "listingUrl": "https://www.shangri-la.com/group/media/",
+      "error": "HTTP 403 for Shangri-La loadArticles"
     }
   ],
   "articles": [
     {
-      "title": "Celebrating Two Michelin Keys for Four Seasons Hotel Hong Kong",
-      "url": "https://press.fourseasons.com/hongkong/hotel-news/2026/two-michelin-keys",
-      "posted": "2026-09-22",
-      "rawDate": "September 22, 2026, Hong Kong, China",
-      "hotelGroup": "Four Seasons",
-      "sourceName": "Four Seasons Hong Kong",
-      "sourceDomain": "press.fourseasons.com",
-      "sourceUrl": "https://press.fourseasons.com/hongkong/hotel-news/",
-      "kind": "award",
-      "summary": "Four Seasons Hotel Hong Kong has been elevated from One Michelin Key to Two Michelin Keys in the Michelin Guide’s 2026 hotel selection, marking a significant milestone just one year after the Michelin Key distinction was first introduced in Hong Kong.",
-      "rank": 1
-    },
-    {
-      "title": "Sands China Leads Macao Awardees with Most Restaurants Recognised on Trip.Gourmet's 2027 Fine Dining List",
-      "url": "https://assets.sandsresortsmacao.cn/content/venetianmacao/press-release/2026/09-19-most-restaurants-recognised/en.pdf",
-      "posted": "2026-09-19",
-      "rawDate": "Sep.19 Sands China Leads Macao Awardees with Most Restaurants Recognised on Trip.Gourmet's 2027 Fine Dining List",
-      "hotelGroup": "Sands China",
-      "sourceName": "Sands China Press",
-      "sourceDomain": "en.sandsresortsmacao.com",
-      "sourceUrl": "https://en.sandsresortsmacao.com/sands-lifestyle/press-release.html",
-      "kind": "award",
-      "summary": "Sands China press: Sands China Leads Macao Awardees with Most Restaurants Recognised on Trip.Gourmet's 2027 Fine Dining List.",
-      "rank": 2
-    },
-    {
-      "title": "Grand Lisboa Palace Becomes Greater China’s First Sustained Carbon-Neutral Integrated MICE Venue",
-      "url": "https://www.sjmholdings.com/resources/images/uploads/2026-09-18-01-19-36.pdf",
-      "posted": "2026-09-17",
-      "rawDate": "17 Sep 2026",
-      "hotelGroup": "SJM",
-      "sourceName": "SJM Holdings",
-      "sourceDomain": "sjmholdings.com",
-      "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
-      "kind": "award",
-      "summary": "SJM press: Grand Lisboa Palace Becomes Greater China’s First Sustained Carbon-Neutral Integrated MICE Venue.",
-      "rank": 3
-    },
-    {
-      "title": "GEG Wins Four Accolades at the 2026 IAG Academy IR Awards; Including “Best Integrated Resort” for the Fourth Consecutive Year and “Best Individual CSR Initiative”",
-      "url": "https://www.galaxyentertainment.com/en/media/press-releases/1212/20260916",
-      "posted": "2026-09-16",
-      "rawDate": "Sep 16, 2026",
-      "hotelGroup": "Galaxy Entertainment",
-      "sourceName": "Galaxy Entertainment",
-      "sourceDomain": "galaxyentertainment.com",
-      "sourceUrl": "https://www.galaxyentertainment.com/en/media/press-releases?year=all",
-      "kind": "award",
-      "summary": "September 16, 2026 – Galaxy Entertainment Group (“GEG”) garnered four awards at the 2026 IAG Academy IR Awards held yesterday in Manila, Philippines, making it once again the most awarded integrated resort operator in Macau. Among the honors, GEG’s flagship property, Galaxy Macau was named “Best Integrated Resort” for the fourth consecutive year, while also receiving the “Best IR Gaming Floor” award. Meanwhile,…",
-      "rank": 4
-    },
-    {
-      "title": "The Parisian Macao Celebrates 10th Anniversary with Exclusive Moët & Chandon Dinners and Stunning Drone Shows",
-      "url": "https://en.sandsresortsmacao.com/sands-lifestyle/press-release/2026-09-15/pm-10th-anniversary.html",
-      "posted": "2026-09-15",
-      "rawDate": "Sep.15 The Parisian Macao Celebrates 10th Anniversary with Exclusive Moët & Chandon Dinners and Stunning Drone Shows",
-      "hotelGroup": "Sands China",
-      "sourceName": "Sands China Press",
-      "sourceDomain": "en.sandsresortsmacao.com",
-      "sourceUrl": "https://en.sandsresortsmacao.com/sands-lifestyle/press-release.html",
-      "kind": "good-news",
-      "summary": "(Macao, Sept. 15, 2026) - To mark the milestone occasion of a decade of French-inspired hospitality, The Parisian ® Macao hosted an elegant, three-night Moët & Chandon dinner event over the past weekend. The dazzling celebration of this iconic Cotai Strip landmark was enjoyed by a distinguished gathering of government officials, VIPs and prominent media representatives.",
-      "rank": 5
-    },
-    {
-      "title": "2026 MSO Sands China Cup – Inclusive Community Basketball Carnival",
-      "url": "https://www.sandschina.com/the-company/company-information/press-release/2026/09-13-mso-basketball-carnival.html",
-      "posted": "2026-09-13",
-      "rawDate": "Sep.13 2026 MSO Sands China Cup – Inclusive Community Basketball Carnival",
-      "hotelGroup": "Sands China",
-      "sourceName": "Sands China Press",
-      "sourceDomain": "en.sandsresortsmacao.com",
-      "sourceUrl": "https://en.sandsresortsmacao.com/sands-lifestyle/press-release.html",
-      "kind": "good-news",
-      "summary": "(Macao, Sept. 13, 2026) – To promote social inclusion, support community sports in Macao, and actively respond to the Macao SAR government’s initiative to promote the integrated development of “sports + tourism,” Sands China held the 2026 MSO Sands China Cup – Inclusive Community Basketball Carnival Sept. 13 at the University of Saint Joseph, attracting over 250 residents from the local community. Representatives…",
-      "rank": 6
-    },
-    {
-      "title": "The Parisian Macao Celebrates 10th Anniversary",
-      "url": "https://www.sandschina.com/the-company/company-information/press-release/2026/09-10-parisian-macao-10th-anniv.html",
-      "posted": "2026-09-10",
-      "rawDate": "Sep.10 The Parisian Macao Celebrates 10th Anniversary",
-      "hotelGroup": "Sands China",
-      "sourceName": "Sands China Press",
-      "sourceDomain": "en.sandsresortsmacao.com",
-      "sourceUrl": "https://en.sandsresortsmacao.com/sands-lifestyle/press-release.html",
-      "kind": "good-news",
-      "summary": "(Macao, Sept. 10, 2026) – The Parisian ® Macao will mark its 10th anniversary on Sept. 13. Over the past decade, the integrated resort has not only evolved into a landmark on the Cotai Strip, but has also demonstrated Sands China’s steadfast confidence in Macao’s long-term growth, as well as its enduring commitment to expanding non-gaming elements, supporting the Macao’s economic diversification and its status as…",
-      "rank": 7
-    },
-    {
-      "title": "Four Wynn Restaurants Recognized in the Trip.Gourmet 2027 Global Fine Dining Awards",
-      "url": "https://www.newsroom.wynnresorts.com/en/wynnmacau/wm-pressreleases/four-wynn-restaurants-recognized-in-the----trip.gourmet-2027-global-fine-dining-awards/s/3a3aef76-93d9-4e00-a0cd-6f64c125f9df",
-      "posted": "2026-09-09",
-      "rawDate": "09 Sep 2026",
+      "title": "Wynn Supports \"Walk for a Million\" with MOP 700,000 Donation",
+      "url": "https://www.newsroom.wynnresorts.com/en/wynnmacau/wm-pressreleases/wynn-supports--walk-for-a-million--with-mop-700-000-donation/s/05be8e80-d576-4765-89bd-42efebdb54ab",
+      "posted": "2026-11-24",
+      "rawDate": "24 Nov 2026",
       "hotelGroup": "Wynn",
       "sourceName": "Wynn Macau Newsroom",
       "sourceDomain": "newsroom.wynnresorts.com",
       "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
+      "kind": "good-news",
+      "summary": "Wynn donated MOP 700,000 to the Charity Fund from the Readers of Macao Daily News for Walk for a Million, and 1,400 team members and their families have registered for the 13 December walk. A cheque presentation was held on 24 November at Wynn Palace as Wynn marks 20 years in Macao.",
+      "rank": 1
+    },
+    {
+      "title": "Sands China Hosts Community Events to Support 73rd Macau Grand Prix",
+      "url": "https://assets.sandsresortsmacao.cn/press-release/2026/scl/1122-macau-gp_en.pdf",
+      "posted": "2026-11-22",
+      "rawDate": "Nov.22 Sands China Hosts Community Events to Support 73rd Macau Grand Prix",
+      "hotelGroup": "Sands China",
+      "sourceName": "Sands China Press",
+      "sourceDomain": "en.sandsresortsmacao.com",
+      "sourceUrl": "https://en.sandsresortsmacao.com/sands-lifestyle/press-release.html",
+      "kind": "good-news",
+      "summary": "Sands China press: Sands China Hosts Community Events to Support 73rd Macau Grand Prix.",
+      "rank": 2
+    },
+    {
+      "title": "SJM Donates MOP700,000 to Support the 43rd Walk for a Million",
+      "url": "https://www.sjmholdings.com/resources/images/uploads/2026-11-25-07-56-28.pdf",
+      "posted": "2026-11-21",
+      "rawDate": "21 Nov 2026",
+      "hotelGroup": "SJM",
+      "sourceName": "SJM Holdings",
+      "sourceDomain": "sjmholdings.com",
+      "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
+      "kind": "good-news",
+      "summary": "SJM press: SJM Donates MOP700,000 to Support the 43rd Walk for a Million.",
+      "rank": 3
+    },
+    {
+      "title": "MGM Wins Gold and Silver at CIHAPB Community Intelligent Housing Award (Greater Bay Area) 2026",
+      "url": "https://en.mgmchinaholdings.com/media-releases?item=880",
+      "posted": "2026-11-17",
+      "rawDate": "Nov 17, 2026",
+      "hotelGroup": "MGM China",
+      "sourceName": "MGM China",
+      "sourceDomain": "en.mgmchinaholdings.com",
+      "sourceUrl": "https://en.mgmchinaholdings.com/media-releases",
       "kind": "award",
-      "summary": "Macao, September 9, 2026 – Four of Wynn's signature restaurants have been honored at the Trip.Gourmet's 10th Anniversary Edition: Global Restaurant Rankings and Fine Dining Awards Ceremony held in Singapore on September 8. Chef Tam's Seasons received the highest honor of \"Black Diamond\" award, while Mizumi, Wing Lei and Drunken Fish were each honored with the prestigious \"Platinum\" award.",
-      "rank": 8
+      "summary": "MGM COTAI and MGM MACAU won Gold and Silver respectively in the Hospitality Category of the CIHAPB Community Intelligent Housing Award (Greater Bay Area) 2026, organised by the Chartered Institute of Housing Asian Pacific Branch. MGM was the only one of Macau’s six integrated resort operators to receive an award.",
+      "rank": 4
+    },
+    {
+      "title": "Sands China’s Community Revitalization Programme Unveils ‘The Hall of Glory – Iec Long Firecracker Factory’",
+      "url": "https://assets.sandsresortsmacao.cn/press-release/2026/scl/1117-the-hall-of-glory-opening_en.pdf",
+      "posted": "2026-11-17",
+      "rawDate": "Nov.17 Sands China’s Community Revitalization Programme Unveils ‘The Hall of Glory – Iec Long Firecracker Factory’",
+      "hotelGroup": "Sands China",
+      "sourceName": "Sands China Press",
+      "sourceDomain": "en.sandsresortsmacao.com",
+      "sourceUrl": "https://en.sandsresortsmacao.com/sands-lifestyle/press-release.html",
+      "kind": "good-news",
+      "summary": "Sands China press: Sands China’s Community Revitalization Programme Unveils ‘The Hall of Glory – Iec Long Firecracker Factory’.",
+      "rank": 5
     }
   ]
 }

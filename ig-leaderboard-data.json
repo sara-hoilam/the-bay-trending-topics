@@ -1,7 +1,7 @@
 {
   "generatedFrom": "references/ig-leaderboard-accounts.json",
-  "updatedAt": "2026-09-23",
-  "refreshedAt": "2026-09-23T13:11:30+08:00",
+  "updatedAt": "2026-11-30",
+  "refreshedAt": "2026-11-30T12:36:47+08:00",
   "refreshedAtLabel": "Follower snapshot as of update date · 7d growth from Google Sheet history",
   "captureMethod": "agent-snapshot",
   "accounts": [
@@ -10,8 +10,8 @@
       "displayName": "South China Morning Post",
       "url": "https://www.instagram.com/scmpnews/",
       "highlight": false,
-      "followers": 701422,
-      "followersGrowthPct7d": 0.75,
+      "followers": 733003,
+      "followersGrowthPct7d": 0.85,
       "history": [
         {
           "date": "2026-06-15",
@@ -376,6 +376,242 @@
         {
           "date": "2026-09-23",
           "followers": 701422
+        },
+        {
+          "date": "2026-09-24",
+          "followers": 702441
+        },
+        {
+          "date": "2026-09-25",
+          "followers": 703015
+        },
+        {
+          "date": "2026-09-26",
+          "followers": 704231
+        },
+        {
+          "date": "2026-09-27",
+          "followers": 704832
+        },
+        {
+          "date": "2026-09-28",
+          "followers": 705203
+        },
+        {
+          "date": "2026-09-29",
+          "followers": 705449
+        },
+        {
+          "date": "2026-09-30",
+          "followers": 705744
+        },
+        {
+          "date": "2026-10-02",
+          "followers": 706526
+        },
+        {
+          "date": "2026-10-03",
+          "followers": 706877
+        },
+        {
+          "date": "2026-10-04",
+          "followers": 707160
+        },
+        {
+          "date": "2026-10-05",
+          "followers": 707298
+        },
+        {
+          "date": "2026-10-06",
+          "followers": 707468
+        },
+        {
+          "date": "2026-10-07",
+          "followers": 707724
+        },
+        {
+          "date": "2026-10-08",
+          "followers": 708000
+        },
+        {
+          "date": "2026-10-09",
+          "followers": 708373
+        },
+        {
+          "date": "2026-10-11",
+          "followers": 708785
+        },
+        {
+          "date": "2026-10-12",
+          "followers": 708928
+        },
+        {
+          "date": "2026-10-13",
+          "followers": 709019
+        },
+        {
+          "date": "2026-10-14",
+          "followers": 709226
+        },
+        {
+          "date": "2026-10-15",
+          "followers": 709962
+        },
+        {
+          "date": "2026-10-16",
+          "followers": 710329
+        },
+        {
+          "date": "2026-10-17",
+          "followers": 710774
+        },
+        {
+          "date": "2026-10-18",
+          "followers": 711136
+        },
+        {
+          "date": "2026-10-19",
+          "followers": 711280
+        },
+        {
+          "date": "2026-10-20",
+          "followers": 711438
+        },
+        {
+          "date": "2026-10-21",
+          "followers": 712257
+        },
+        {
+          "date": "2026-10-22",
+          "followers": 714884
+        },
+        {
+          "date": "2026-10-23",
+          "followers": 715326
+        },
+        {
+          "date": "2026-10-24",
+          "followers": 715636
+        },
+        {
+          "date": "2026-10-25",
+          "followers": 715782
+        },
+        {
+          "date": "2026-10-26",
+          "followers": 715977
+        },
+        {
+          "date": "2026-10-27",
+          "followers": 716278
+        },
+        {
+          "date": "2026-10-29",
+          "followers": 716502
+        },
+        {
+          "date": "2026-10-31",
+          "followers": 717599
+        },
+        {
+          "date": "2026-11-01",
+          "followers": 717759
+        },
+        {
+          "date": "2026-11-03",
+          "followers": 718298
+        },
+        {
+          "date": "2026-11-04",
+          "followers": 718280
+        },
+        {
+          "date": "2026-11-05",
+          "followers": 718689
+        },
+        {
+          "date": "2026-11-07",
+          "followers": 719224
+        },
+        {
+          "date": "2026-11-08",
+          "followers": 719484
+        },
+        {
+          "date": "2026-11-09",
+          "followers": 719674
+        },
+        {
+          "date": "2026-11-10",
+          "followers": 719848
+        },
+        {
+          "date": "2026-11-12",
+          "followers": 720761
+        },
+        {
+          "date": "2026-11-13",
+          "followers": 721459
+        },
+        {
+          "date": "2026-11-14",
+          "followers": 722021
+        },
+        {
+          "date": "2026-11-15",
+          "followers": 722331
+        },
+        {
+          "date": "2026-11-16",
+          "followers": 722646
+        },
+        {
+          "date": "2026-11-17",
+          "followers": 722918
+        },
+        {
+          "date": "2026-11-18",
+          "followers": 723421
+        },
+        {
+          "date": "2026-11-19",
+          "followers": 724097
+        },
+        {
+          "date": "2026-11-21",
+          "followers": 725950
+        },
+        {
+          "date": "2026-11-22",
+          "followers": 726363
+        },
+        {
+          "date": "2026-11-23",
+          "followers": 726861
+        },
+        {
+          "date": "2026-11-24",
+          "followers": 727221
+        },
+        {
+          "date": "2026-11-25",
+          "followers": 727522
+        },
+        {
+          "date": "2026-11-26",
+          "followers": 728031
+        },
+        {
+          "date": "2026-11-27",
+          "followers": 729048
+        },
+        {
+          "date": "2026-11-28",
+          "followers": 732037
+        },
+        {
+          "date": "2026-11-30",
+          "followers": 733003
         }
       ],
       "followersSource": "snapshot"
@@ -385,8 +621,8 @@
       "displayName": "Tatler HK",
       "url": "https://www.instagram.com/tatlerhongkong/",
       "highlight": false,
-      "followers": 280165,
-      "followersGrowthPct7d": 0.36,
+      "followers": 295512,
+      "followersGrowthPct7d": 0.3,
       "history": [
         {
           "date": "2026-06-15",
@@ -751,6 +987,242 @@
         {
           "date": "2026-09-23",
           "followers": 280165
+        },
+        {
+          "date": "2026-09-24",
+          "followers": 280439
+        },
+        {
+          "date": "2026-09-25",
+          "followers": 280667
+        },
+        {
+          "date": "2026-09-26",
+          "followers": 280876
+        },
+        {
+          "date": "2026-09-27",
+          "followers": 281017
+        },
+        {
+          "date": "2026-09-28",
+          "followers": 281264
+        },
+        {
+          "date": "2026-09-29",
+          "followers": 281396
+        },
+        {
+          "date": "2026-09-30",
+          "followers": 281572
+        },
+        {
+          "date": "2026-10-02",
+          "followers": 282087
+        },
+        {
+          "date": "2026-10-03",
+          "followers": 282318
+        },
+        {
+          "date": "2026-10-04",
+          "followers": 282514
+        },
+        {
+          "date": "2026-10-05",
+          "followers": 282714
+        },
+        {
+          "date": "2026-10-06",
+          "followers": 282867
+        },
+        {
+          "date": "2026-10-07",
+          "followers": 282995
+        },
+        {
+          "date": "2026-10-08",
+          "followers": 283125
+        },
+        {
+          "date": "2026-10-09",
+          "followers": 283308
+        },
+        {
+          "date": "2026-10-11",
+          "followers": 283675
+        },
+        {
+          "date": "2026-10-12",
+          "followers": 283870
+        },
+        {
+          "date": "2026-10-13",
+          "followers": 284030
+        },
+        {
+          "date": "2026-10-14",
+          "followers": 284240
+        },
+        {
+          "date": "2026-10-15",
+          "followers": 284330
+        },
+        {
+          "date": "2026-10-16",
+          "followers": 284440
+        },
+        {
+          "date": "2026-10-17",
+          "followers": 284603
+        },
+        {
+          "date": "2026-10-18",
+          "followers": 284795
+        },
+        {
+          "date": "2026-10-19",
+          "followers": 284961
+        },
+        {
+          "date": "2026-10-20",
+          "followers": 285095
+        },
+        {
+          "date": "2026-10-21",
+          "followers": 285192
+        },
+        {
+          "date": "2026-10-22",
+          "followers": 285357
+        },
+        {
+          "date": "2026-10-23",
+          "followers": 285492
+        },
+        {
+          "date": "2026-10-24",
+          "followers": 285678
+        },
+        {
+          "date": "2026-10-25",
+          "followers": 285843
+        },
+        {
+          "date": "2026-10-26",
+          "followers": 285995
+        },
+        {
+          "date": "2026-10-27",
+          "followers": 286492
+        },
+        {
+          "date": "2026-10-29",
+          "followers": 286927
+        },
+        {
+          "date": "2026-10-31",
+          "followers": 287249
+        },
+        {
+          "date": "2026-11-01",
+          "followers": 287649
+        },
+        {
+          "date": "2026-11-03",
+          "followers": 289036
+        },
+        {
+          "date": "2026-11-04",
+          "followers": 289073
+        },
+        {
+          "date": "2026-11-05",
+          "followers": 289381
+        },
+        {
+          "date": "2026-11-07",
+          "followers": 289912
+        },
+        {
+          "date": "2026-11-08",
+          "followers": 290154
+        },
+        {
+          "date": "2026-11-09",
+          "followers": 290448
+        },
+        {
+          "date": "2026-11-10",
+          "followers": 290719
+        },
+        {
+          "date": "2026-11-12",
+          "followers": 291342
+        },
+        {
+          "date": "2026-11-13",
+          "followers": 291769
+        },
+        {
+          "date": "2026-11-14",
+          "followers": 292190
+        },
+        {
+          "date": "2026-11-15",
+          "followers": 292764
+        },
+        {
+          "date": "2026-11-16",
+          "followers": 293201
+        },
+        {
+          "date": "2026-11-17",
+          "followers": 293505
+        },
+        {
+          "date": "2026-11-18",
+          "followers": 293678
+        },
+        {
+          "date": "2026-11-19",
+          "followers": 293797
+        },
+        {
+          "date": "2026-11-21",
+          "followers": 294177
+        },
+        {
+          "date": "2026-11-22",
+          "followers": 294369
+        },
+        {
+          "date": "2026-11-23",
+          "followers": 294642
+        },
+        {
+          "date": "2026-11-24",
+          "followers": 294862
+        },
+        {
+          "date": "2026-11-25",
+          "followers": 294929
+        },
+        {
+          "date": "2026-11-26",
+          "followers": 295016
+        },
+        {
+          "date": "2026-11-27",
+          "followers": 295107
+        },
+        {
+          "date": "2026-11-28",
+          "followers": 295135
+        },
+        {
+          "date": "2026-11-30",
+          "followers": 295512
         }
       ],
       "followersSource": "snapshot"
@@ -760,8 +1232,8 @@
       "displayName": "Time Out Hong Kong",
       "url": "https://www.instagram.com/timeouthk/",
       "highlight": false,
-      "followers": 205466,
-      "followersGrowthPct7d": 0.14,
+      "followers": 207550,
+      "followersGrowthPct7d": 0.06,
       "history": [
         {
           "date": "2026-07-13",
@@ -1026,6 +1498,242 @@
         {
           "date": "2026-09-23",
           "followers": 205466
+        },
+        {
+          "date": "2026-09-24",
+          "followers": 205467
+        },
+        {
+          "date": "2026-09-25",
+          "followers": 205501
+        },
+        {
+          "date": "2026-09-26",
+          "followers": 205562
+        },
+        {
+          "date": "2026-09-27",
+          "followers": 205590
+        },
+        {
+          "date": "2026-09-28",
+          "followers": 205615
+        },
+        {
+          "date": "2026-09-29",
+          "followers": 205637
+        },
+        {
+          "date": "2026-09-30",
+          "followers": 205685
+        },
+        {
+          "date": "2026-10-02",
+          "followers": 205777
+        },
+        {
+          "date": "2026-10-03",
+          "followers": 205805
+        },
+        {
+          "date": "2026-10-04",
+          "followers": 205828
+        },
+        {
+          "date": "2026-10-05",
+          "followers": 205856
+        },
+        {
+          "date": "2026-10-06",
+          "followers": 205847
+        },
+        {
+          "date": "2026-10-07",
+          "followers": 205851
+        },
+        {
+          "date": "2026-10-08",
+          "followers": 205853
+        },
+        {
+          "date": "2026-10-09",
+          "followers": 205863
+        },
+        {
+          "date": "2026-10-11",
+          "followers": 205928
+        },
+        {
+          "date": "2026-10-12",
+          "followers": 205949
+        },
+        {
+          "date": "2026-10-13",
+          "followers": 205968
+        },
+        {
+          "date": "2026-10-14",
+          "followers": 205987
+        },
+        {
+          "date": "2026-10-15",
+          "followers": 206027
+        },
+        {
+          "date": "2026-10-16",
+          "followers": 206135
+        },
+        {
+          "date": "2026-10-17",
+          "followers": 206189
+        },
+        {
+          "date": "2026-10-18",
+          "followers": 206227
+        },
+        {
+          "date": "2026-10-19",
+          "followers": 206277
+        },
+        {
+          "date": "2026-10-20",
+          "followers": 206349
+        },
+        {
+          "date": "2026-10-21",
+          "followers": 206341
+        },
+        {
+          "date": "2026-10-22",
+          "followers": 206368
+        },
+        {
+          "date": "2026-10-23",
+          "followers": 206402
+        },
+        {
+          "date": "2026-10-24",
+          "followers": 206446
+        },
+        {
+          "date": "2026-10-25",
+          "followers": 206469
+        },
+        {
+          "date": "2026-10-26",
+          "followers": 206483
+        },
+        {
+          "date": "2026-10-27",
+          "followers": 206473
+        },
+        {
+          "date": "2026-10-29",
+          "followers": 206515
+        },
+        {
+          "date": "2026-10-31",
+          "followers": 206572
+        },
+        {
+          "date": "2026-11-01",
+          "followers": 206617
+        },
+        {
+          "date": "2026-11-03",
+          "followers": 206662
+        },
+        {
+          "date": "2026-11-04",
+          "followers": 206655
+        },
+        {
+          "date": "2026-11-05",
+          "followers": 206672
+        },
+        {
+          "date": "2026-11-07",
+          "followers": 206812
+        },
+        {
+          "date": "2026-11-08",
+          "followers": 206890
+        },
+        {
+          "date": "2026-11-09",
+          "followers": 206917
+        },
+        {
+          "date": "2026-11-10",
+          "followers": 206943
+        },
+        {
+          "date": "2026-11-12",
+          "followers": 207024
+        },
+        {
+          "date": "2026-11-13",
+          "followers": 207036
+        },
+        {
+          "date": "2026-11-14",
+          "followers": 207054
+        },
+        {
+          "date": "2026-11-15",
+          "followers": 207083
+        },
+        {
+          "date": "2026-11-16",
+          "followers": 207191
+        },
+        {
+          "date": "2026-11-17",
+          "followers": 207246
+        },
+        {
+          "date": "2026-11-18",
+          "followers": 207284
+        },
+        {
+          "date": "2026-11-19",
+          "followers": 207330
+        },
+        {
+          "date": "2026-11-21",
+          "followers": 207417
+        },
+        {
+          "date": "2026-11-22",
+          "followers": 207379
+        },
+        {
+          "date": "2026-11-23",
+          "followers": 207423
+        },
+        {
+          "date": "2026-11-24",
+          "followers": 207423
+        },
+        {
+          "date": "2026-11-25",
+          "followers": 207379
+        },
+        {
+          "date": "2026-11-26",
+          "followers": 207369
+        },
+        {
+          "date": "2026-11-27",
+          "followers": 207387
+        },
+        {
+          "date": "2026-11-28",
+          "followers": 207464
+        },
+        {
+          "date": "2026-11-30",
+          "followers": 207550
         }
       ],
       "followersSource": "snapshot"
@@ -1035,8 +1743,8 @@
       "displayName": "Lifestyle Asia HK",
       "url": "https://www.instagram.com/lifestyleasiahk/",
       "highlight": false,
-      "followers": 133234,
-      "followersGrowthPct7d": 0.11,
+      "followers": 135257,
+      "followersGrowthPct7d": 0.08,
       "history": [
         {
           "date": "2026-06-17",
@@ -1393,6 +2101,242 @@
         {
           "date": "2026-09-23",
           "followers": 133234
+        },
+        {
+          "date": "2026-09-24",
+          "followers": 133285
+        },
+        {
+          "date": "2026-09-25",
+          "followers": 133286
+        },
+        {
+          "date": "2026-09-26",
+          "followers": 133244
+        },
+        {
+          "date": "2026-09-27",
+          "followers": 133224
+        },
+        {
+          "date": "2026-09-28",
+          "followers": 133247
+        },
+        {
+          "date": "2026-09-29",
+          "followers": 133178
+        },
+        {
+          "date": "2026-09-30",
+          "followers": 133269
+        },
+        {
+          "date": "2026-10-02",
+          "followers": 133462
+        },
+        {
+          "date": "2026-10-03",
+          "followers": 133516
+        },
+        {
+          "date": "2026-10-04",
+          "followers": 133517
+        },
+        {
+          "date": "2026-10-05",
+          "followers": 133515
+        },
+        {
+          "date": "2026-10-06",
+          "followers": 133599
+        },
+        {
+          "date": "2026-10-07",
+          "followers": 133661
+        },
+        {
+          "date": "2026-10-08",
+          "followers": 133737
+        },
+        {
+          "date": "2026-10-09",
+          "followers": 133814
+        },
+        {
+          "date": "2026-10-11",
+          "followers": 133938
+        },
+        {
+          "date": "2026-10-12",
+          "followers": 133978
+        },
+        {
+          "date": "2026-10-13",
+          "followers": 134014
+        },
+        {
+          "date": "2026-10-14",
+          "followers": 134036
+        },
+        {
+          "date": "2026-10-15",
+          "followers": 134056
+        },
+        {
+          "date": "2026-10-16",
+          "followers": 134081
+        },
+        {
+          "date": "2026-10-17",
+          "followers": 134140
+        },
+        {
+          "date": "2026-10-18",
+          "followers": 134185
+        },
+        {
+          "date": "2026-10-19",
+          "followers": 134217
+        },
+        {
+          "date": "2026-10-20",
+          "followers": 134231
+        },
+        {
+          "date": "2026-10-21",
+          "followers": 134283
+        },
+        {
+          "date": "2026-10-22",
+          "followers": 134314
+        },
+        {
+          "date": "2026-10-23",
+          "followers": 134320
+        },
+        {
+          "date": "2026-10-24",
+          "followers": 134333
+        },
+        {
+          "date": "2026-10-25",
+          "followers": 134391
+        },
+        {
+          "date": "2026-10-26",
+          "followers": 134432
+        },
+        {
+          "date": "2026-10-27",
+          "followers": 134480
+        },
+        {
+          "date": "2026-10-29",
+          "followers": 134533
+        },
+        {
+          "date": "2026-10-31",
+          "followers": 134576
+        },
+        {
+          "date": "2026-11-01",
+          "followers": 134738
+        },
+        {
+          "date": "2026-11-03",
+          "followers": 134625
+        },
+        {
+          "date": "2026-11-04",
+          "followers": 134603
+        },
+        {
+          "date": "2026-11-05",
+          "followers": 134633
+        },
+        {
+          "date": "2026-11-07",
+          "followers": 134719
+        },
+        {
+          "date": "2026-11-08",
+          "followers": 134773
+        },
+        {
+          "date": "2026-11-09",
+          "followers": 134811
+        },
+        {
+          "date": "2026-11-10",
+          "followers": 134858
+        },
+        {
+          "date": "2026-11-12",
+          "followers": 134889
+        },
+        {
+          "date": "2026-11-13",
+          "followers": 134914
+        },
+        {
+          "date": "2026-11-14",
+          "followers": 134993
+        },
+        {
+          "date": "2026-11-15",
+          "followers": 135046
+        },
+        {
+          "date": "2026-11-16",
+          "followers": 135093
+        },
+        {
+          "date": "2026-11-17",
+          "followers": 135129
+        },
+        {
+          "date": "2026-11-18",
+          "followers": 135141
+        },
+        {
+          "date": "2026-11-19",
+          "followers": 135179
+        },
+        {
+          "date": "2026-11-21",
+          "followers": 135183
+        },
+        {
+          "date": "2026-11-22",
+          "followers": 135148
+        },
+        {
+          "date": "2026-11-23",
+          "followers": 135147
+        },
+        {
+          "date": "2026-11-24",
+          "followers": 135153
+        },
+        {
+          "date": "2026-11-25",
+          "followers": 135119
+        },
+        {
+          "date": "2026-11-26",
+          "followers": 135157
+        },
+        {
+          "date": "2026-11-27",
+          "followers": 135171
+        },
+        {
+          "date": "2026-11-28",
+          "followers": 135176
+        },
+        {
+          "date": "2026-11-30",
+          "followers": 135257
         }
       ],
       "followersSource": "snapshot"
@@ -1402,8 +2346,8 @@
       "displayName": "The Trip Addict",
       "url": "https://www.instagram.com/the_trip_addict/",
       "highlight": false,
-      "followers": 98375,
-      "followersGrowthPct7d": 0.22,
+      "followers": 99074,
+      "followersGrowthPct7d": 0.03,
       "history": [
         {
           "date": "2026-06-15",
@@ -1768,6 +2712,242 @@
         {
           "date": "2026-09-23",
           "followers": 98375
+        },
+        {
+          "date": "2026-09-24",
+          "followers": 98399
+        },
+        {
+          "date": "2026-09-25",
+          "followers": 98417
+        },
+        {
+          "date": "2026-09-26",
+          "followers": 98436
+        },
+        {
+          "date": "2026-09-27",
+          "followers": 98462
+        },
+        {
+          "date": "2026-09-28",
+          "followers": 98483
+        },
+        {
+          "date": "2026-09-29",
+          "followers": 98509
+        },
+        {
+          "date": "2026-09-30",
+          "followers": 98524
+        },
+        {
+          "date": "2026-10-02",
+          "followers": 98551
+        },
+        {
+          "date": "2026-10-03",
+          "followers": 98560
+        },
+        {
+          "date": "2026-10-04",
+          "followers": 98559
+        },
+        {
+          "date": "2026-10-05",
+          "followers": 98561
+        },
+        {
+          "date": "2026-10-06",
+          "followers": 98580
+        },
+        {
+          "date": "2026-10-07",
+          "followers": 98579
+        },
+        {
+          "date": "2026-10-08",
+          "followers": 98587
+        },
+        {
+          "date": "2026-10-09",
+          "followers": 98596
+        },
+        {
+          "date": "2026-10-11",
+          "followers": 98600
+        },
+        {
+          "date": "2026-10-12",
+          "followers": 98585
+        },
+        {
+          "date": "2026-10-13",
+          "followers": 98593
+        },
+        {
+          "date": "2026-10-14",
+          "followers": 98609
+        },
+        {
+          "date": "2026-10-15",
+          "followers": 98601
+        },
+        {
+          "date": "2026-10-16",
+          "followers": 98613
+        },
+        {
+          "date": "2026-10-17",
+          "followers": 98619
+        },
+        {
+          "date": "2026-10-18",
+          "followers": 98615
+        },
+        {
+          "date": "2026-10-19",
+          "followers": 98629
+        },
+        {
+          "date": "2026-10-20",
+          "followers": 98646
+        },
+        {
+          "date": "2026-10-21",
+          "followers": 98647
+        },
+        {
+          "date": "2026-10-22",
+          "followers": 98656
+        },
+        {
+          "date": "2026-10-23",
+          "followers": 98659
+        },
+        {
+          "date": "2026-10-24",
+          "followers": 98653
+        },
+        {
+          "date": "2026-10-25",
+          "followers": 98657
+        },
+        {
+          "date": "2026-10-26",
+          "followers": 98668
+        },
+        {
+          "date": "2026-10-27",
+          "followers": 98661
+        },
+        {
+          "date": "2026-10-29",
+          "followers": 98676
+        },
+        {
+          "date": "2026-10-31",
+          "followers": 98692
+        },
+        {
+          "date": "2026-11-01",
+          "followers": 98715
+        },
+        {
+          "date": "2026-11-03",
+          "followers": 98738
+        },
+        {
+          "date": "2026-11-04",
+          "followers": 98722
+        },
+        {
+          "date": "2026-11-05",
+          "followers": 98728
+        },
+        {
+          "date": "2026-11-07",
+          "followers": 98736
+        },
+        {
+          "date": "2026-11-08",
+          "followers": 98731
+        },
+        {
+          "date": "2026-11-09",
+          "followers": 98736
+        },
+        {
+          "date": "2026-11-10",
+          "followers": 98734
+        },
+        {
+          "date": "2026-11-12",
+          "followers": 98797
+        },
+        {
+          "date": "2026-11-13",
+          "followers": 98823
+        },
+        {
+          "date": "2026-11-14",
+          "followers": 98875
+        },
+        {
+          "date": "2026-11-15",
+          "followers": 98976
+        },
+        {
+          "date": "2026-11-16",
+          "followers": 98996
+        },
+        {
+          "date": "2026-11-17",
+          "followers": 99006
+        },
+        {
+          "date": "2026-11-18",
+          "followers": 99019
+        },
+        {
+          "date": "2026-11-19",
+          "followers": 99045
+        },
+        {
+          "date": "2026-11-21",
+          "followers": 99061
+        },
+        {
+          "date": "2026-11-22",
+          "followers": 99044
+        },
+        {
+          "date": "2026-11-23",
+          "followers": 99045
+        },
+        {
+          "date": "2026-11-24",
+          "followers": 99041
+        },
+        {
+          "date": "2026-11-25",
+          "followers": 99042
+        },
+        {
+          "date": "2026-11-26",
+          "followers": 99053
+        },
+        {
+          "date": "2026-11-27",
+          "followers": 99057
+        },
+        {
+          "date": "2026-11-28",
+          "followers": 99065
+        },
+        {
+          "date": "2026-11-30",
+          "followers": 99074
         }
       ],
       "followersSource": "snapshot"
@@ -1777,8 +2957,8 @@
       "displayName": "Sassy HK",
       "url": "https://www.instagram.com/sassyhongkong/",
       "highlight": false,
-      "followers": 92629,
-      "followersGrowthPct7d": 0.38,
+      "followers": 93679,
+      "followersGrowthPct7d": 0.09,
       "history": [
         {
           "date": "2026-06-15",
@@ -2143,17 +3323,253 @@
         {
           "date": "2026-09-23",
           "followers": 92629
+        },
+        {
+          "date": "2026-09-24",
+          "followers": 92652
+        },
+        {
+          "date": "2026-09-25",
+          "followers": 92681
+        },
+        {
+          "date": "2026-09-26",
+          "followers": 92716
+        },
+        {
+          "date": "2026-09-27",
+          "followers": 92736
+        },
+        {
+          "date": "2026-09-28",
+          "followers": 92736
+        },
+        {
+          "date": "2026-09-29",
+          "followers": 92751
+        },
+        {
+          "date": "2026-09-30",
+          "followers": 92780
+        },
+        {
+          "date": "2026-10-02",
+          "followers": 92827
+        },
+        {
+          "date": "2026-10-03",
+          "followers": 92844
+        },
+        {
+          "date": "2026-10-04",
+          "followers": 92860
+        },
+        {
+          "date": "2026-10-05",
+          "followers": 92882
+        },
+        {
+          "date": "2026-10-06",
+          "followers": 92881
+        },
+        {
+          "date": "2026-10-07",
+          "followers": 92905
+        },
+        {
+          "date": "2026-10-08",
+          "followers": 92950
+        },
+        {
+          "date": "2026-10-09",
+          "followers": 92991
+        },
+        {
+          "date": "2026-10-11",
+          "followers": 93082
+        },
+        {
+          "date": "2026-10-12",
+          "followers": 93092
+        },
+        {
+          "date": "2026-10-13",
+          "followers": 93110
+        },
+        {
+          "date": "2026-10-14",
+          "followers": 93129
+        },
+        {
+          "date": "2026-10-15",
+          "followers": 93123
+        },
+        {
+          "date": "2026-10-16",
+          "followers": 93153
+        },
+        {
+          "date": "2026-10-17",
+          "followers": 93158
+        },
+        {
+          "date": "2026-10-18",
+          "followers": 93160
+        },
+        {
+          "date": "2026-10-19",
+          "followers": 93170
+        },
+        {
+          "date": "2026-10-20",
+          "followers": 93170
+        },
+        {
+          "date": "2026-10-21",
+          "followers": 93172
+        },
+        {
+          "date": "2026-10-22",
+          "followers": 93170
+        },
+        {
+          "date": "2026-10-23",
+          "followers": 93182
+        },
+        {
+          "date": "2026-10-24",
+          "followers": 93204
+        },
+        {
+          "date": "2026-10-25",
+          "followers": 93221
+        },
+        {
+          "date": "2026-10-26",
+          "followers": 93256
+        },
+        {
+          "date": "2026-10-27",
+          "followers": 93273
+        },
+        {
+          "date": "2026-10-29",
+          "followers": 93330
+        },
+        {
+          "date": "2026-10-31",
+          "followers": 93409
+        },
+        {
+          "date": "2026-11-01",
+          "followers": 93420
+        },
+        {
+          "date": "2026-11-03",
+          "followers": 93466
+        },
+        {
+          "date": "2026-11-04",
+          "followers": 93454
+        },
+        {
+          "date": "2026-11-05",
+          "followers": 93484
+        },
+        {
+          "date": "2026-11-07",
+          "followers": 93506
+        },
+        {
+          "date": "2026-11-08",
+          "followers": 93527
+        },
+        {
+          "date": "2026-11-09",
+          "followers": 93532
+        },
+        {
+          "date": "2026-11-10",
+          "followers": 93539
+        },
+        {
+          "date": "2026-11-12",
+          "followers": 93558
+        },
+        {
+          "date": "2026-11-13",
+          "followers": 93572
+        },
+        {
+          "date": "2026-11-14",
+          "followers": 93570
+        },
+        {
+          "date": "2026-11-15",
+          "followers": 93583
+        },
+        {
+          "date": "2026-11-16",
+          "followers": 93593
+        },
+        {
+          "date": "2026-11-17",
+          "followers": 93597
+        },
+        {
+          "date": "2026-11-18",
+          "followers": 93599
+        },
+        {
+          "date": "2026-11-19",
+          "followers": 93617
+        },
+        {
+          "date": "2026-11-21",
+          "followers": 93649
+        },
+        {
+          "date": "2026-11-22",
+          "followers": 93595
+        },
+        {
+          "date": "2026-11-23",
+          "followers": 93598
+        },
+        {
+          "date": "2026-11-24",
+          "followers": 93591
+        },
+        {
+          "date": "2026-11-25",
+          "followers": 93555
+        },
+        {
+          "date": "2026-11-26",
+          "followers": 93584
+        },
+        {
+          "date": "2026-11-27",
+          "followers": 93636
+        },
+        {
+          "date": "2026-11-28",
+          "followers": 93665
+        },
+        {
+          "date": "2026-11-30",
+          "followers": 93679
         }
       ],
-      "followersSource": "carried-forward"
+      "followersSource": "snapshot"
     },
     {
       "handle": "o.cultmag",
       "displayName": "O! Cult",
       "url": "https://www.instagram.com/o.cultmag/",
       "highlight": false,
-      "followers": 53521,
-      "followersGrowthPct7d": 0.68,
+      "followers": 55203,
+      "followersGrowthPct7d": 0.06,
       "history": [
         {
           "date": "2026-06-17",
@@ -2510,6 +3926,242 @@
         {
           "date": "2026-09-23",
           "followers": 53521
+        },
+        {
+          "date": "2026-09-24",
+          "followers": 53569
+        },
+        {
+          "date": "2026-09-25",
+          "followers": 53639
+        },
+        {
+          "date": "2026-09-26",
+          "followers": 53706
+        },
+        {
+          "date": "2026-09-27",
+          "followers": 53743
+        },
+        {
+          "date": "2026-09-28",
+          "followers": 53803
+        },
+        {
+          "date": "2026-09-29",
+          "followers": 53858
+        },
+        {
+          "date": "2026-09-30",
+          "followers": 53891
+        },
+        {
+          "date": "2026-10-02",
+          "followers": 53986
+        },
+        {
+          "date": "2026-10-03",
+          "followers": 54007
+        },
+        {
+          "date": "2026-10-04",
+          "followers": 54023
+        },
+        {
+          "date": "2026-10-05",
+          "followers": 54037
+        },
+        {
+          "date": "2026-10-06",
+          "followers": 54052
+        },
+        {
+          "date": "2026-10-07",
+          "followers": 54077
+        },
+        {
+          "date": "2026-10-08",
+          "followers": 54112
+        },
+        {
+          "date": "2026-10-09",
+          "followers": 54165
+        },
+        {
+          "date": "2026-10-11",
+          "followers": 54194
+        },
+        {
+          "date": "2026-10-12",
+          "followers": 54229
+        },
+        {
+          "date": "2026-10-13",
+          "followers": 54284
+        },
+        {
+          "date": "2026-10-14",
+          "followers": 54295
+        },
+        {
+          "date": "2026-10-15",
+          "followers": 54294
+        },
+        {
+          "date": "2026-10-16",
+          "followers": 54394
+        },
+        {
+          "date": "2026-10-17",
+          "followers": 54473
+        },
+        {
+          "date": "2026-10-18",
+          "followers": 54502
+        },
+        {
+          "date": "2026-10-19",
+          "followers": 54511
+        },
+        {
+          "date": "2026-10-20",
+          "followers": 54515
+        },
+        {
+          "date": "2026-10-21",
+          "followers": 54526
+        },
+        {
+          "date": "2026-10-22",
+          "followers": 54540
+        },
+        {
+          "date": "2026-10-23",
+          "followers": 54554
+        },
+        {
+          "date": "2026-10-24",
+          "followers": 54554
+        },
+        {
+          "date": "2026-10-25",
+          "followers": 54552
+        },
+        {
+          "date": "2026-10-26",
+          "followers": 54560
+        },
+        {
+          "date": "2026-10-27",
+          "followers": 54585
+        },
+        {
+          "date": "2026-10-29",
+          "followers": 54858
+        },
+        {
+          "date": "2026-10-31",
+          "followers": 54923
+        },
+        {
+          "date": "2026-11-01",
+          "followers": 54936
+        },
+        {
+          "date": "2026-11-03",
+          "followers": 54954
+        },
+        {
+          "date": "2026-11-04",
+          "followers": 54945
+        },
+        {
+          "date": "2026-11-05",
+          "followers": 54962
+        },
+        {
+          "date": "2026-11-07",
+          "followers": 55037
+        },
+        {
+          "date": "2026-11-08",
+          "followers": 55062
+        },
+        {
+          "date": "2026-11-09",
+          "followers": 55062
+        },
+        {
+          "date": "2026-11-10",
+          "followers": 55067
+        },
+        {
+          "date": "2026-11-12",
+          "followers": 55067
+        },
+        {
+          "date": "2026-11-13",
+          "followers": 55086
+        },
+        {
+          "date": "2026-11-14",
+          "followers": 55101
+        },
+        {
+          "date": "2026-11-15",
+          "followers": 55102
+        },
+        {
+          "date": "2026-11-16",
+          "followers": 55099
+        },
+        {
+          "date": "2026-11-17",
+          "followers": 55095
+        },
+        {
+          "date": "2026-11-18",
+          "followers": 55092
+        },
+        {
+          "date": "2026-11-19",
+          "followers": 55104
+        },
+        {
+          "date": "2026-11-21",
+          "followers": 55143
+        },
+        {
+          "date": "2026-11-22",
+          "followers": 55161
+        },
+        {
+          "date": "2026-11-23",
+          "followers": 55171
+        },
+        {
+          "date": "2026-11-24",
+          "followers": 55190
+        },
+        {
+          "date": "2026-11-25",
+          "followers": 55184
+        },
+        {
+          "date": "2026-11-26",
+          "followers": 55190
+        },
+        {
+          "date": "2026-11-27",
+          "followers": 55186
+        },
+        {
+          "date": "2026-11-28",
+          "followers": 55200
+        },
+        {
+          "date": "2026-11-30",
+          "followers": 55203
         }
       ],
       "followersSource": "snapshot"
@@ -2519,8 +4171,8 @@
       "displayName": "The Bay",
       "url": "https://www.instagram.com/thebayasia/",
       "highlight": true,
-      "followers": 49547,
-      "followersGrowthPct7d": 5.35,
+      "followers": 53499,
+      "followersGrowthPct7d": 0.79,
       "history": [
         {
           "date": "2026-06-15",
@@ -2885,6 +4537,242 @@
         {
           "date": "2026-09-23",
           "followers": 49547
+        },
+        {
+          "date": "2026-09-24",
+          "followers": 49697
+        },
+        {
+          "date": "2026-09-25",
+          "followers": 49782
+        },
+        {
+          "date": "2026-09-26",
+          "followers": 49884
+        },
+        {
+          "date": "2026-09-27",
+          "followers": 49973
+        },
+        {
+          "date": "2026-09-28",
+          "followers": 50055
+        },
+        {
+          "date": "2026-09-29",
+          "followers": 50142
+        },
+        {
+          "date": "2026-09-30",
+          "followers": 50203
+        },
+        {
+          "date": "2026-10-02",
+          "followers": 50313
+        },
+        {
+          "date": "2026-10-03",
+          "followers": 50365
+        },
+        {
+          "date": "2026-10-04",
+          "followers": 50455
+        },
+        {
+          "date": "2026-10-05",
+          "followers": 50540
+        },
+        {
+          "date": "2026-10-06",
+          "followers": 50624
+        },
+        {
+          "date": "2026-10-07",
+          "followers": 50804
+        },
+        {
+          "date": "2026-10-08",
+          "followers": 50981
+        },
+        {
+          "date": "2026-10-09",
+          "followers": 51128
+        },
+        {
+          "date": "2026-10-11",
+          "followers": 51279
+        },
+        {
+          "date": "2026-10-12",
+          "followers": 51338
+        },
+        {
+          "date": "2026-10-13",
+          "followers": 51415
+        },
+        {
+          "date": "2026-10-14",
+          "followers": 51468
+        },
+        {
+          "date": "2026-10-15",
+          "followers": 51503
+        },
+        {
+          "date": "2026-10-16",
+          "followers": 51544
+        },
+        {
+          "date": "2026-10-17",
+          "followers": 51587
+        },
+        {
+          "date": "2026-10-18",
+          "followers": 51630
+        },
+        {
+          "date": "2026-10-19",
+          "followers": 51668
+        },
+        {
+          "date": "2026-10-20",
+          "followers": 51712
+        },
+        {
+          "date": "2026-10-21",
+          "followers": 51756
+        },
+        {
+          "date": "2026-10-22",
+          "followers": 51848
+        },
+        {
+          "date": "2026-10-23",
+          "followers": 51934
+        },
+        {
+          "date": "2026-10-24",
+          "followers": 52017
+        },
+        {
+          "date": "2026-10-25",
+          "followers": 52087
+        },
+        {
+          "date": "2026-10-26",
+          "followers": 52135
+        },
+        {
+          "date": "2026-10-27",
+          "followers": 52164
+        },
+        {
+          "date": "2026-10-29",
+          "followers": 52242
+        },
+        {
+          "date": "2026-10-31",
+          "followers": 52302
+        },
+        {
+          "date": "2026-11-01",
+          "followers": 52337
+        },
+        {
+          "date": "2026-11-03",
+          "followers": 52367
+        },
+        {
+          "date": "2026-11-04",
+          "followers": 52378
+        },
+        {
+          "date": "2026-11-05",
+          "followers": 52436
+        },
+        {
+          "date": "2026-11-07",
+          "followers": 52549
+        },
+        {
+          "date": "2026-11-08",
+          "followers": 52568
+        },
+        {
+          "date": "2026-11-09",
+          "followers": 52610
+        },
+        {
+          "date": "2026-11-10",
+          "followers": 52649
+        },
+        {
+          "date": "2026-11-12",
+          "followers": 52772
+        },
+        {
+          "date": "2026-11-13",
+          "followers": 52814
+        },
+        {
+          "date": "2026-11-14",
+          "followers": 52844
+        },
+        {
+          "date": "2026-11-15",
+          "followers": 52867
+        },
+        {
+          "date": "2026-11-16",
+          "followers": 52899
+        },
+        {
+          "date": "2026-11-17",
+          "followers": 52906
+        },
+        {
+          "date": "2026-11-18",
+          "followers": 52927
+        },
+        {
+          "date": "2026-11-19",
+          "followers": 52965
+        },
+        {
+          "date": "2026-11-21",
+          "followers": 53053
+        },
+        {
+          "date": "2026-11-22",
+          "followers": 53062
+        },
+        {
+          "date": "2026-11-23",
+          "followers": 53080
+        },
+        {
+          "date": "2026-11-24",
+          "followers": 53094
+        },
+        {
+          "date": "2026-11-25",
+          "followers": 53239
+        },
+        {
+          "date": "2026-11-26",
+          "followers": 53328
+        },
+        {
+          "date": "2026-11-27",
+          "followers": 53371
+        },
+        {
+          "date": "2026-11-28",
+          "followers": 53406
+        },
+        {
+          "date": "2026-11-30",
+          "followers": 53499
         }
       ],
       "followersSource": "snapshot"
@@ -2894,8 +4782,8 @@
       "displayName": "Greater Bay Vibes",
       "url": "https://www.instagram.com/greaterbayvibes/",
       "highlight": false,
-      "followers": 19838,
-      "followersGrowthPct7d": 0.43,
+      "followers": 20907,
+      "followersGrowthPct7d": 0.62,
       "history": [
         {
           "date": "2026-06-15",
@@ -3260,6 +5148,242 @@
         {
           "date": "2026-09-23",
           "followers": 19838
+        },
+        {
+          "date": "2026-09-24",
+          "followers": 19863
+        },
+        {
+          "date": "2026-09-25",
+          "followers": 19874
+        },
+        {
+          "date": "2026-09-26",
+          "followers": 19887
+        },
+        {
+          "date": "2026-09-27",
+          "followers": 19895
+        },
+        {
+          "date": "2026-09-28",
+          "followers": 19897
+        },
+        {
+          "date": "2026-09-29",
+          "followers": 19912
+        },
+        {
+          "date": "2026-09-30",
+          "followers": 19939
+        },
+        {
+          "date": "2026-10-02",
+          "followers": 20006
+        },
+        {
+          "date": "2026-10-03",
+          "followers": 20062
+        },
+        {
+          "date": "2026-10-04",
+          "followers": 20115
+        },
+        {
+          "date": "2026-10-05",
+          "followers": 20142
+        },
+        {
+          "date": "2026-10-06",
+          "followers": 20160
+        },
+        {
+          "date": "2026-10-07",
+          "followers": 20168
+        },
+        {
+          "date": "2026-10-08",
+          "followers": 20178
+        },
+        {
+          "date": "2026-10-09",
+          "followers": 20193
+        },
+        {
+          "date": "2026-10-11",
+          "followers": 20208
+        },
+        {
+          "date": "2026-10-12",
+          "followers": 20215
+        },
+        {
+          "date": "2026-10-13",
+          "followers": 20214
+        },
+        {
+          "date": "2026-10-14",
+          "followers": 20209
+        },
+        {
+          "date": "2026-10-15",
+          "followers": 20210
+        },
+        {
+          "date": "2026-10-16",
+          "followers": 20222
+        },
+        {
+          "date": "2026-10-17",
+          "followers": 20244
+        },
+        {
+          "date": "2026-10-18",
+          "followers": 20253
+        },
+        {
+          "date": "2026-10-19",
+          "followers": 20265
+        },
+        {
+          "date": "2026-10-20",
+          "followers": 20268
+        },
+        {
+          "date": "2026-10-21",
+          "followers": 20287
+        },
+        {
+          "date": "2026-10-22",
+          "followers": 20299
+        },
+        {
+          "date": "2026-10-23",
+          "followers": 20312
+        },
+        {
+          "date": "2026-10-24",
+          "followers": 20314
+        },
+        {
+          "date": "2026-10-25",
+          "followers": 20324
+        },
+        {
+          "date": "2026-10-26",
+          "followers": 20329
+        },
+        {
+          "date": "2026-10-27",
+          "followers": 20324
+        },
+        {
+          "date": "2026-10-29",
+          "followers": 20341
+        },
+        {
+          "date": "2026-10-31",
+          "followers": 20388
+        },
+        {
+          "date": "2026-11-01",
+          "followers": 20397
+        },
+        {
+          "date": "2026-11-03",
+          "followers": 20412
+        },
+        {
+          "date": "2026-11-04",
+          "followers": 20412
+        },
+        {
+          "date": "2026-11-05",
+          "followers": 20445
+        },
+        {
+          "date": "2026-11-07",
+          "followers": 20469
+        },
+        {
+          "date": "2026-11-08",
+          "followers": 20474
+        },
+        {
+          "date": "2026-11-09",
+          "followers": 20477
+        },
+        {
+          "date": "2026-11-10",
+          "followers": 20473
+        },
+        {
+          "date": "2026-11-12",
+          "followers": 20495
+        },
+        {
+          "date": "2026-11-13",
+          "followers": 20554
+        },
+        {
+          "date": "2026-11-14",
+          "followers": 20575
+        },
+        {
+          "date": "2026-11-15",
+          "followers": 20583
+        },
+        {
+          "date": "2026-11-16",
+          "followers": 20586
+        },
+        {
+          "date": "2026-11-17",
+          "followers": 20598
+        },
+        {
+          "date": "2026-11-18",
+          "followers": 20695
+        },
+        {
+          "date": "2026-11-19",
+          "followers": 20726
+        },
+        {
+          "date": "2026-11-21",
+          "followers": 20749
+        },
+        {
+          "date": "2026-11-22",
+          "followers": 20767
+        },
+        {
+          "date": "2026-11-23",
+          "followers": 20778
+        },
+        {
+          "date": "2026-11-24",
+          "followers": 20798
+        },
+        {
+          "date": "2026-11-25",
+          "followers": 20804
+        },
+        {
+          "date": "2026-11-26",
+          "followers": 20821
+        },
+        {
+          "date": "2026-11-27",
+          "followers": 20842
+        },
+        {
+          "date": "2026-11-28",
+          "followers": 20870
+        },
+        {
+          "date": "2026-11-30",
+          "followers": 20907
         }
       ],
       "followersSource": "snapshot"
@@ -3269,8 +5393,8 @@
       "displayName": "The Beat Asia",
       "url": "https://www.instagram.com/thebeatasia/",
       "highlight": false,
-      "followers": 2005,
-      "followersGrowthPct7d": 0.2,
+      "followers": 1991,
+      "followersGrowthPct7d": -0.05,
       "history": [
         {
           "date": "2026-06-17",
@@ -3627,6 +5751,242 @@
         {
           "date": "2026-09-23",
           "followers": 2005
+        },
+        {
+          "date": "2026-09-24",
+          "followers": 2005
+        },
+        {
+          "date": "2026-09-25",
+          "followers": 2004
+        },
+        {
+          "date": "2026-09-26",
+          "followers": 2004
+        },
+        {
+          "date": "2026-09-27",
+          "followers": 2003
+        },
+        {
+          "date": "2026-09-28",
+          "followers": 2003
+        },
+        {
+          "date": "2026-09-29",
+          "followers": 2003
+        },
+        {
+          "date": "2026-09-30",
+          "followers": 2005
+        },
+        {
+          "date": "2026-10-02",
+          "followers": 2005
+        },
+        {
+          "date": "2026-10-03",
+          "followers": 2005
+        },
+        {
+          "date": "2026-10-04",
+          "followers": 2005
+        },
+        {
+          "date": "2026-10-05",
+          "followers": 2003
+        },
+        {
+          "date": "2026-10-06",
+          "followers": 2001
+        },
+        {
+          "date": "2026-10-07",
+          "followers": 2003
+        },
+        {
+          "date": "2026-10-08",
+          "followers": 2003
+        },
+        {
+          "date": "2026-10-09",
+          "followers": 2001
+        },
+        {
+          "date": "2026-10-11",
+          "followers": 2001
+        },
+        {
+          "date": "2026-10-12",
+          "followers": 2000
+        },
+        {
+          "date": "2026-10-13",
+          "followers": 1999
+        },
+        {
+          "date": "2026-10-14",
+          "followers": 1998
+        },
+        {
+          "date": "2026-10-15",
+          "followers": 1999
+        },
+        {
+          "date": "2026-10-16",
+          "followers": 1999
+        },
+        {
+          "date": "2026-10-17",
+          "followers": 1997
+        },
+        {
+          "date": "2026-10-18",
+          "followers": 1997
+        },
+        {
+          "date": "2026-10-19",
+          "followers": 1997
+        },
+        {
+          "date": "2026-10-20",
+          "followers": 1994
+        },
+        {
+          "date": "2026-10-21",
+          "followers": 1993
+        },
+        {
+          "date": "2026-10-22",
+          "followers": 1995
+        },
+        {
+          "date": "2026-10-23",
+          "followers": 1995
+        },
+        {
+          "date": "2026-10-24",
+          "followers": 1995
+        },
+        {
+          "date": "2026-10-25",
+          "followers": 1995
+        },
+        {
+          "date": "2026-10-26",
+          "followers": 1995
+        },
+        {
+          "date": "2026-10-27",
+          "followers": 1995
+        },
+        {
+          "date": "2026-10-29",
+          "followers": 1995
+        },
+        {
+          "date": "2026-10-31",
+          "followers": 1995
+        },
+        {
+          "date": "2026-11-01",
+          "followers": 1994
+        },
+        {
+          "date": "2026-11-03",
+          "followers": 1996
+        },
+        {
+          "date": "2026-11-04",
+          "followers": 1996
+        },
+        {
+          "date": "2026-11-05",
+          "followers": 1995
+        },
+        {
+          "date": "2026-11-07",
+          "followers": 1994
+        },
+        {
+          "date": "2026-11-08",
+          "followers": 1993
+        },
+        {
+          "date": "2026-11-09",
+          "followers": 1991
+        },
+        {
+          "date": "2026-11-10",
+          "followers": 1989
+        },
+        {
+          "date": "2026-11-12",
+          "followers": 1990
+        },
+        {
+          "date": "2026-11-13",
+          "followers": 1988
+        },
+        {
+          "date": "2026-11-14",
+          "followers": 1990
+        },
+        {
+          "date": "2026-11-15",
+          "followers": 1991
+        },
+        {
+          "date": "2026-11-16",
+          "followers": 1991
+        },
+        {
+          "date": "2026-11-17",
+          "followers": 1988
+        },
+        {
+          "date": "2026-11-18",
+          "followers": 1990
+        },
+        {
+          "date": "2026-11-19",
+          "followers": 1990
+        },
+        {
+          "date": "2026-11-21",
+          "followers": 1991
+        },
+        {
+          "date": "2026-11-22",
+          "followers": 1992
+        },
+        {
+          "date": "2026-11-23",
+          "followers": 1992
+        },
+        {
+          "date": "2026-11-24",
+          "followers": 1992
+        },
+        {
+          "date": "2026-11-25",
+          "followers": 1992
+        },
+        {
+          "date": "2026-11-26",
+          "followers": 1994
+        },
+        {
+          "date": "2026-11-27",
+          "followers": 1995
+        },
+        {
+          "date": "2026-11-28",
+          "followers": 1994
+        },
+        {
+          "date": "2026-11-30",
+          "followers": 1991
         }
       ],
       "followersSource": "snapshot"

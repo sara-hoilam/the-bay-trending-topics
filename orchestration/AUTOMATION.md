@@ -12,7 +12,7 @@ This automation **does not use PRs** — agents **push directly to `main`**, and
 | Step | Script / agent | Output |
 |------|----------------|--------|
 | 1 | `prompts/gba-pulse-cloud-run1-trendwatch.md` | `orchestration/fragments/trendwatch.html` |
-| 2 | `prompts/gba-pulse-cloud-run2-daily-brief.md` | Daily Brief markdown + `overall.html` |
+| 2 | `prompts/gba-pulse-cloud-run2-daily-brief.md` | Daily Brief markdown + `overall.html`. Selection follows `references/Sep2026-training-data.md`: pool of 100, publish at most 40 (HK 9, Shenzhen 8, Macao 8, Nation 4, World 4, GBA 3, Guangzhou 2, Zhuhai 2; 34 hard / 5 lifestyle / 1 award). |
 | 3 | `prompts/gba-pulse-cloud-run3-happenings.md` (optional) | Happenings events (script also refreshes in post-pipeline) |
 | 4 | `prompts/gba-pulse-cloud-run4-ig-leaderboard.md` (optional) | IG Leaderboard |
 | 5 | `prompts/gba-pulse-cloud-run5-hotel-press.md` (optional) | Hotel Press (script also refreshes in post-pipeline) |
@@ -112,6 +112,7 @@ This happens **before** the agent runs. Almost always:
 | **Cloud Run 3/4 `exit code 2`** (~5–10s) | Cursor cloud agent returned `status: error` early — often transient after prior runs, or a premature SDK poll while the agent is still setting up. **Not** a Happenings/Instagram script failure. Check run id in [Cursor dashboard](https://cursor.com/dashboard). Runs 3–4 are optional so post-pipeline still runs. |
 | **Workflow red but Happenings commit on `main`** | Same premature `status: error`: the SDK reported failure in ~7s while the cloud agent continued and pushed. Confirm with `git log` / Cursor agent URL; re-run workflow or post-pipeline for IG + merge if those steps were skipped. |
 | **`[resource_exhausted]` / HTTP 429 on Cloud Run 1** | Rate/quota limit on `POST /v1/agents` — **not** an expired API key (preflight already passed). Check [Usage](https://cursor.com/dashboard): Composer can show headroom while agent create is blocked (Other Models 100%, on-demand spend off/capped, or short-window capacity). Re-run after spend is enabled or the window resets. |
+| **Cloud Run 2 `NetworkError` / `fetch failed` after Run 1 succeeds** | Transient HTTPS failure on `POST /v1/agents` (`isRetryable: true`). **Not** a bad API key, GitHub unlink, or a Daily Brief prompt bug — preflight and Run 1 already passed. The runner now retries this the same way as 429s. If it still dies, re-run the workflow or `node scripts/run-daily-cloud.mjs --run=2`. |
 | **IG sheet sync cancelled at ~10 min** | The dedicated workflow used to re-fetch Instagram from GitHub Actions IPs, which return HTTP 401 (`Please wait a few minutes`). Retries hit the old 10-minute job timeout. It now only writes the committed JSON to the Google Sheet. Live counts come from Cloud Run 4. |
 | **IG follower counts unchanged / `STALE` in logs** | Instagram blocked the GitHub Actions refetch after Cloud Run 4. Post-pipeline now reuses a same-day `orchestration/ig-leaderboard-snapshot.json` instead of fetching again. |
 
