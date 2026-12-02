@@ -15,10 +15,11 @@ Sands China (1):
 
 3. **Sands China Hosts Community Events to Support 73rd Macau Grand Prix** — Sands China Press
 https://assets.sandsresortsmacao.cn/press-release/2026/scl/1122-macau-gp_en.pdf
-Sands China was a major sponsor of the 73rd Macau Grand Prix (19–22 November) and, through Sands Cares, invited families from a Caritas Macau centre to the Grand Prix Museum, a Street Steel bike-gallery preview and race day at the Guia Circuit.
+Sands China press: Sands China Hosts Community Events to Support 73rd Macau Grand Prix.
 
 SJM (1):
 
 4. **SJM Donates MOP700,000 to Support the 43rd Walk for a Million** — SJM Holdings
 https://www.sjmholdings.com/resources/images/uploads/2026-11-25-07-56-28.pdf
-SJM donated MOP700,000 to the Charity Fund from the Readers of Macao Daily News for the 43rd Walk for a Million, including proceeds from the Macau satellite of the 2026 World Alba White Truffle Charity Auction, and will assemble 3,000 staff, families and friends for the 13 December walk.
+SJM press: SJM Donates MOP700,000 to Support the 43rd Walk for a Million.
+

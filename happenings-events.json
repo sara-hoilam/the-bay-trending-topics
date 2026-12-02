@@ -2662,18 +2662,6 @@
       "highlighted": false
     },
     {
-      "title": "HKTDC Hong Kong International Wine & Spirits Fair 2027 (HKCEC)",
-      "start": "2027-08-12",
-      "end": "2027-08-14",
-      "region": "hk",
-      "location": "Hong Kong",
-      "url": "https://www.hktdc.com/event/hkwinefair",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 36,
-      "highlighted": true
-    },
-    {
       "title": "HKTDC Beauty & Wellness Expo 2027 (HKCEC)",
       "start": "2027-08-12",
       "end": "2027-08-16",
@@ -2695,6 +2683,18 @@
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
       "highlightScore": 28,
+      "highlighted": true
+    },
+    {
+      "title": "HKTDC Hong Kong International Wine & Spirits Fair 2027 (HKCEC)",
+      "start": "2027-08-12",
+      "end": "2027-08-14",
+      "region": "hk",
+      "location": "Hong Kong",
+      "url": "https://www.hktdc.com/event/hkwinefair",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 36,
       "highlighted": true
     },
     {
