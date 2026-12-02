@@ -1,8 +1,8 @@
 {
   "generatedFrom": "Lifestyle (8) + Entrepreneur (1) source links · source-links-data.json happeningsFetch",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-03",
   "highlightScoreThreshold": 24,
-  "highlightedCount": 72,
+  "highlightedCount": 71,
   "events": [
     {
       "title": "Conserving Neon Culture at M+",
@@ -478,18 +478,6 @@
       "sourceCategory": "Lifestyle",
       "highlightScore": 12,
       "highlighted": false
-    },
-    {
-      "title": "PLAS Expo 2026 — Shenzhen Plastics & Rubber",
-      "start": "2026-11-16",
-      "end": "2026-11-18",
-      "region": "shenzhen",
-      "location": "Shenzhen Convention & Exhibition Center",
-      "url": "https://10times.com/e12r-gd5x-r4g4",
-      "sourceDomain": "10times.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 26,
-      "highlighted": true
     },
     {
       "title": "LACRIMA at Xiqu Centre",
@@ -1851,19 +1839,6 @@
       "highlighted": false
     },
     {
-      "title": "LUKA ŠULIĆ 《LIFE》 WORLD TOUR MACAO",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "region": "macao",
-      "location": "The Londoner Theatre",
-      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
-      "sourceDomain": "macaotourism.gov.mo",
-      "featured": false,
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 28,
-      "highlighted": true
-    },
-    {
       "title": "FIF Charity Concert 《The EverPresent LIVE》",
       "start": "2026-12-12",
       "end": "2026-12-12",
@@ -2250,24 +2225,24 @@
       "highlighted": false
     },
     {
-      "title": "HKTDC Hong Kong Baby Products Fair 2027 (HKCEC)",
-      "start": "2027-01-11",
-      "end": "2027-01-14",
-      "region": "hk",
-      "location": "Hong Kong",
-      "url": "https://www.hktdc.com/event/hkbabyfair",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 26,
-      "highlighted": true
-    },
-    {
       "title": "HKTDC Hong Kong Toys & Games Fair 2027 (HKCEC)",
       "start": "2027-01-11",
       "end": "2027-01-14",
       "region": "hk",
       "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Other Mainland cities,Hengqin New Area",
       "url": "https://www.hktdc.com/event/hktoyfair",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 26,
+      "highlighted": true
+    },
+    {
+      "title": "HKTDC Hong Kong Baby Products Fair 2027 (HKCEC)",
+      "start": "2027-01-11",
+      "end": "2027-01-14",
+      "region": "hk",
+      "location": "Hong Kong",
+      "url": "https://www.hktdc.com/event/hkbabyfair",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
       "highlightScore": 26,
@@ -2311,6 +2286,18 @@
       "highlighted": false
     },
     {
+      "title": "Digital Printing China 2027",
+      "start": "2027-02-21",
+      "end": "2027-02-23",
+      "region": "shenzhen",
+      "location": "Shenzhen Convention & Exhibition Center",
+      "url": "https://10times.com/e1hk-f015-8sfg-h-digital-printing-china",
+      "sourceDomain": "10times.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 10,
+      "highlighted": false
+    },
+    {
       "title": "LED CHINA Shenzhen 2027",
       "start": "2027-02-21",
       "end": "2027-02-23",
@@ -2321,6 +2308,42 @@
       "sourceCategory": "Lifestyle",
       "highlightScore": 10,
       "highlighted": false
+    },
+    {
+      "title": "Pro Audio, Lighting & Systems Asia 2027",
+      "start": "2027-02-21",
+      "end": "2027-02-23",
+      "region": "shenzhen",
+      "location": "Shenzhen Convention & Exhibition Center",
+      "url": "https://10times.com/e1kk-2xh9-p0g8",
+      "sourceDomain": "10times.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 10,
+      "highlighted": false
+    },
+    {
+      "title": "SIGN CHINA Shenzhen 2027",
+      "start": "2027-02-21",
+      "end": "2027-02-23",
+      "region": "shenzhen",
+      "location": "Shenzhen Convention & Exhibition Center",
+      "url": "https://10times.com/shenzhen-international-advertising-exhibition",
+      "sourceDomain": "10times.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 10,
+      "highlighted": false
+    },
+    {
+      "title": "All Food Expo 2027 — Shenzhen",
+      "start": "2027-02-23",
+      "end": "2027-02-25",
+      "region": "shenzhen",
+      "location": "Shenzhen World Exhibition & Convention Center",
+      "url": "https://10times.com/e1d4-6d3s-0zgx-p",
+      "sourceDomain": "10times.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 34,
+      "highlighted": true
     },
     {
       "title": "LuYang: DOKU—Māyā Field at M+",
@@ -2639,15 +2662,15 @@
       "highlighted": false
     },
     {
-      "title": "HKTDC Home Delights Expo 2027 (HKCEC)",
+      "title": "HKTDC Hong Kong International Wine & Spirits Fair 2027 (HKCEC)",
       "start": "2027-08-12",
-      "end": "2027-08-16",
+      "end": "2027-08-14",
       "region": "hk",
-      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
-      "url": "https://www.hktdc.com/event/homedelights/en",
+      "location": "Hong Kong",
+      "url": "https://www.hktdc.com/event/hkwinefair",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 28,
+      "highlightScore": 36,
       "highlighted": true
     },
     {
@@ -2663,15 +2686,15 @@
       "highlighted": true
     },
     {
-      "title": "HKTDC Hong Kong International Wine & Spirits Fair 2027 (HKCEC)",
+      "title": "HKTDC Home Delights Expo 2027 (HKCEC)",
       "start": "2027-08-12",
-      "end": "2027-08-14",
+      "end": "2027-08-16",
       "region": "hk",
-      "location": "Hong Kong",
-      "url": "https://www.hktdc.com/event/hkwinefair",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
+      "url": "https://www.hktdc.com/event/homedelights/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 36,
+      "highlightScore": 28,
       "highlighted": true
     },
     {
@@ -2797,18 +2820,6 @@
       "highlighted": false
     },
     {
-      "title": "HKTDC Hong Kong International Lighting Fair (Autumn Edition) 2027 (HKCEC)",
-      "start": "2027-10-27",
-      "end": "2027-10-30",
-      "region": "hk",
-      "location": "Other Mainland cities,Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
-      "url": "https://www.hktdc.com/event/hklightingfairae/en",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 36,
-      "highlighted": true
-    },
-    {
       "title": "HKTDC Hong Kong International Outdoor and Tech Light Expo 2027 (HKCEC)",
       "start": "2027-10-27",
       "end": "2027-10-30",
@@ -2818,6 +2829,18 @@
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
       "highlightScore": 38,
+      "highlighted": true
+    },
+    {
+      "title": "HKTDC Hong Kong International Lighting Fair (Autumn Edition) 2027 (HKCEC)",
+      "start": "2027-10-27",
+      "end": "2027-10-30",
+      "region": "hk",
+      "location": "Other Mainland cities,Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
+      "url": "https://www.hktdc.com/event/hklightingfairae/en",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 36,
       "highlighted": true
     },
     {
