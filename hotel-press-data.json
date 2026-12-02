@@ -1,11 +1,11 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
-  "updatedAt": "2026-12-01",
-  "refreshedAt": "2026-12-01T20:00:55+08:00",
+  "updatedAt": "2026-12-03",
+  "refreshedAt": "2026-12-03T02:27:24+08:00",
   "windowDays": 14,
-  "windowStart": "2026-11-17",
-  "windowEnd": "2026-12-01",
-  "count": 6,
+  "windowStart": "2026-11-19",
+  "windowEnd": "2026-12-03",
+  "count": 4,
   "sourceErrors": [
     {
       "domain": "ir.melco-resorts.com",
@@ -60,7 +60,7 @@
       "sourceDomain": "en.sandsresortsmacao.com",
       "sourceUrl": "https://en.sandsresortsmacao.com/sands-lifestyle/press-release.html",
       "kind": "good-news",
-      "summary": "Sands China press: Sands China Hosts Community Events to Support 73rd Macau Grand Prix.",
+      "summary": "Sands China was a major sponsor of the 73rd Macau Grand Prix (19–22 November) and, through Sands Cares, invited families from a Caritas Macau centre to the Grand Prix Museum, a Street Steel bike-gallery preview and race day at the Guia Circuit.",
       "rank": 3
     },
     {
@@ -73,34 +73,8 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM press: SJM Donates MOP700,000 to Support the 43rd Walk for a Million.",
+      "summary": "SJM donated MOP700,000 to the Charity Fund from the Readers of Macao Daily News for the 43rd Walk for a Million, including proceeds from the Macau satellite of the 2026 World Alba White Truffle Charity Auction, and will assemble 3,000 staff, families and friends for the 13 December walk.",
       "rank": 4
-    },
-    {
-      "title": "MGM Wins Gold and Silver at CIHAPB Community Intelligent Housing Award (Greater Bay Area) 2026",
-      "url": "https://en.mgmchinaholdings.com/media-releases?item=880",
-      "posted": "2026-11-17",
-      "rawDate": "Nov 17, 2026",
-      "hotelGroup": "MGM China",
-      "sourceName": "MGM China",
-      "sourceDomain": "en.mgmchinaholdings.com",
-      "sourceUrl": "https://en.mgmchinaholdings.com/media-releases",
-      "kind": "award",
-      "summary": "MGM COTAI and MGM MACAU won Gold and Silver respectively in the Hospitality Category of the CIHAPB Community Intelligent Housing Award (Greater Bay Area) 2026, organised by the Chartered Institute of Housing Asian Pacific Branch. MGM was the only one of Macau’s six integrated resort operators to receive an award.",
-      "rank": 5
-    },
-    {
-      "title": "Sands China’s Community Revitalization Programme Unveils ‘The Hall of Glory – Iec Long Firecracker Factory’",
-      "url": "https://assets.sandsresortsmacao.cn/press-release/2026/scl/1117-the-hall-of-glory-opening_en.pdf",
-      "posted": "2026-11-17",
-      "rawDate": "Nov.17 Sands China’s Community Revitalization Programme Unveils ‘The Hall of Glory – Iec Long Firecracker Factory’",
-      "hotelGroup": "Sands China",
-      "sourceName": "Sands China Press",
-      "sourceDomain": "en.sandsresortsmacao.com",
-      "sourceUrl": "https://en.sandsresortsmacao.com/sands-lifestyle/press-release.html",
-      "kind": "good-news",
-      "summary": "Sands China press: Sands China’s Community Revitalization Programme Unveils ‘The Hall of Glory – Iec Long Firecracker Factory’.",
-      "rank": 6
     }
   ]
 }
