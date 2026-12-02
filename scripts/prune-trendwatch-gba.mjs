@@ -117,6 +117,41 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (/巴菲特|warren buffett|沃伦·巴菲特|華倫·巴菲特/.test(t))
+      return "cluster:buffett-death-dec2";
+    if (
+      /华为超?6\.?1?万名?员工工资升一等|华为6万员工工资升一等|华为给9356名od|鸿蒙破局|余承东晒鸿蒙|鸿蒙终端设备突破|华为鸿蒙涨薪|鸿蒙生态|鸿蒙最新成绩单/.test(
+        t,
+      )
+    )
+      return "cluster:huawei-harmony-bonus-dec2";
+    if (/沈晓明/.test(t)) return "cluster:shen-xiaoming-dec2";
+    if (/读懂中国/.test(t)) return "cluster:understanding-china-gz-dec2";
+    if (
+      /珠海航展|中国航展|机器狼群|航母.?三件套|俄罗斯勇士飞行|运-20|运—20|歼-11bs|空军战机珠海|运-20旁神秘/.test(
+        t,
+      )
+    )
+      return "cluster:zhuhai-airshow-dec2";
+    if (/轉數快|转数快|骇客|駭客/.test(t)) return "cluster:octopus-fps-dec2";
+    if (
+      /曝腾讯阿里字节转国产芯片|曝腾讯等转投国产芯片|腾讯一半英伟达预算转国产|国产算力.?芯片管制|deepseek交出国产芯片|deepseek昇腾推理|徐直军称昇腾|英伟达 摩尔线程/.test(
+        t,
+      )
+    )
+      return "cluster:domestic-chips-dec2";
+    if (/比亚迪国内首款皮卡|方程豹鲨鱼/.test(t))
+      return "cluster:byd-shark-pickup-dec2";
+    if (/黄仁勋/.test(t)) return "cluster:huang-hearing-dec2";
+    if (/中小学生每天一节体育课/.test(t)) return "cluster:daily-pe-class-dec2";
+    if (/50亿.?诈骗.?金龙鱼|金龙鱼：坚决不认/.test(t))
+      return "cluster:jinlongyu-fraud-dec2";
+    if (/何小鹏称人形机器人/.test(t)) return "cluster:xpeng-robot-dec2";
+    if (/广东推动延长婚假/.test(t)) return "cluster:gd-marriage-leave-dec2";
+    if (/广州南沙/.test(t)) return "cluster:nansha-forum-dec2";
+    if (/袁旭健|東張西望食環署/.test(t)) return "cluster:fehd-yuanyuxian-dec2";
+    if (/熱帶.?氣旋|热带气旋/.test(t)) return "cluster:hk-tropical-cyclone-dec2";
+    if (/补貼|補貼/.test(t)) return "cluster:hk-subsidy-dec2";
     if (
       /金正恩|朝方代表团|习近平举行仪式欢迎|习近平在京同金正恩|促成朝美领导人/.test(
         t,
