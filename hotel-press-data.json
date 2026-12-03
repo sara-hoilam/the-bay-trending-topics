@@ -1,11 +1,11 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
-  "updatedAt": "2026-12-03",
-  "refreshedAt": "2026-12-03T02:32:27+08:00",
+  "updatedAt": "2026-12-04",
+  "refreshedAt": "2026-12-04T06:26:37+08:00",
   "windowDays": 14,
-  "windowStart": "2026-11-19",
-  "windowEnd": "2026-12-03",
-  "count": 4,
+  "windowStart": "2026-11-20",
+  "windowEnd": "2026-12-04",
+  "count": 5,
   "sourceErrors": [
     {
       "domain": "ir.melco-resorts.com",
@@ -25,6 +25,19 @@
   ],
   "articles": [
     {
+      "title": "SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”",
+      "url": "https://www.sjmholdings.com/resources/images/uploads/2026-12-03-08-51-33.pdf",
+      "posted": "2026-12-01",
+      "rawDate": "01 Dec 2026",
+      "hotelGroup": "SJM",
+      "sourceName": "SJM Holdings",
+      "sourceDomain": "sjmholdings.com",
+      "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
+      "kind": "good-news",
+      "summary": "SJM launched the 2026 Occupational Safety · Health · Care Carnival with the Labour Affairs Bureau, running 23 November to 15 December across staff areas at Grand Lisboa Palace, Grand Lisboa, L’Arc and Oceanus. Departments at Grand Lisboa Palace completed Stage 2 ISO 45001 certification, and SJM presented annual safety awards to team members.",
+      "rank": 1
+    },
+    {
       "title": "Wynn Wins Major Industry Awards in Mainland China",
       "url": "https://www.newsroom.wynnresorts.com/en/wynnmacau/wm-pressreleases/wynn-wins-major-industry-awards-in-mainland-china/s/1050ad44-8a5c-4387-8c82-f53619974d1c",
       "posted": "2026-11-30",
@@ -35,7 +48,7 @@
       "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
       "kind": "award",
       "summary": "Wynn earned a series of Mainland China accolades spanning dining, luxury hospitality, wellness and brand communications, including the Best Restaurant Awards for China 2026, the 2027 GO TRAVEL Hotel and Travel Awards, the World's Travel & Hotel Awards 2026 and the 2026 Golden Flag Award. Five Wynn restaurants were honoured, Wynn Palace was named Luxury Resort of the Year and Best Luxury Hotel, and the 2025 Wynn Signature Hypercar Exhibition won Gold for Marketing PR Campaign.",
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "Wynn Supports \"Walk for a Million\" with MOP 700,000 Donation",
@@ -48,7 +61,7 @@
       "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
       "kind": "good-news",
       "summary": "Wynn donated MOP 700,000 to the Charity Fund from the Readers of Macao Daily News for Walk for a Million, and 1,400 team members and their families have registered for the 13 December walk. A cheque presentation was held on 24 November at Wynn Palace as Wynn marks 20 years in Macao.",
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "Sands China Hosts Community Events to Support 73rd Macau Grand Prix",
@@ -60,8 +73,8 @@
       "sourceDomain": "en.sandsresortsmacao.com",
       "sourceUrl": "https://en.sandsresortsmacao.com/sands-lifestyle/press-release.html",
       "kind": "good-news",
-      "summary": "Sands China press: Sands China Hosts Community Events to Support 73rd Macau Grand Prix.",
-      "rank": 3
+      "summary": "Sands China was a major sponsor of the 73rd Macau Grand Prix (19–22 November) and, through Sands Cares, hosted community activities for families from Caritas Macau, including a Grand Prix Museum visit, a Street Steel bike-gallery preview and a Guia Circuit race day.",
+      "rank": 4
     },
     {
       "title": "SJM Donates MOP700,000 to Support the 43rd Walk for a Million",
@@ -73,8 +86,8 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM press: SJM Donates MOP700,000 to Support the 43rd Walk for a Million.",
-      "rank": 4
+      "summary": "SJM donated MOP 700,000 to the 43rd Walk for a Million, including proceeds from the Macau satellite of the 2026 World Alba White Truffle Charity Auction, and will field 3,000 staff, families and friends for the 13 December walk.",
+      "rank": 5
     }
   ]
 }
