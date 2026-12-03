@@ -117,10 +117,31 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (/bitcoin|比特币|加密货币全网爆仓|加密货币暴跌|休眠17年比特币|马斯克称比特币/i.test(t))
+      return "cluster:bitcoin-crash-dec3";
+    if (/任正非感谢特朗普|任正非 特朗普/i.test(t))
+      return "cluster:ren-trump-dec3";
+    if (/那威/i.test(t)) return "cluster:nawei-obit-dec3";
+    if (/张展硕|唐钱婷|世界泳联回应|于子迪获铜牌/i.test(t))
+      return "cluster:short-course-worlds-dec3";
+    if (/gta6.*涉台|gta6把台湾|《gta6》被曝涉台|gta6被曝涉台|rockstar games/i.test(t))
+      return "cluster:gta6-taiwan-dec3";
+    if (/义务教育年限|技工学校纳入高中/i.test(t))
+      return "cluster:compulsory-education-dec3";
+    if (/五险一金|六险一金|长护险/i.test(t)) return "cluster:gd-ltci-dec3";
+    if (/日右翼去中国使馆|日右翼/i.test(t)) return "cluster:japan-embassy-dec3";
+    if (
+      /微信都适配了|微信已全面适配iphone duo|iphone\s*duo已全面适配微信|微信iphone\s*duo适配|iphone\s*duo微信适配|qq完成iphone\s*duo|苹果称iphone duo/i.test(
+        t,
+      )
+    )
+      return "cluster:wechat-iphone-duo-dec3";
+    if (/黄仁勋|英伟达市值一夜蒸发|英伟达低价卖芯片能废华为/i.test(t))
+      return "cluster:huang-hearing-dec2";
     if (/巴菲特|warren buffett|沃伦·巴菲特|華倫·巴菲特/.test(t))
       return "cluster:buffett-death-dec2";
     if (
-      /华为超?6\.?1?万名?员工工资升一等|华为6万员工工资升一等|华为给9356名od|鸿蒙破局|余承东晒鸿蒙|鸿蒙终端设备突破|华为鸿蒙涨薪|鸿蒙生态|鸿蒙最新成绩单/.test(
+      /华为超?6\.?1?万名?员工工资升一等|华为6万员工工资升一等|华为给9356名od|鸿蒙破局|余承东晒鸿蒙|鸿蒙终端设备突破|华为鸿蒙涨薪|鸿蒙生态|鸿蒙最新成绩单|一起见证鸿蒙生态|华为昇腾950|昇腾推理性价比|华为正式员工月薪/.test(
         t,
       )
     )
@@ -128,7 +149,7 @@ function pruneData(data) {
     if (/沈晓明/.test(t)) return "cluster:shen-xiaoming-dec2";
     if (/读懂中国/.test(t)) return "cluster:understanding-china-gz-dec2";
     if (
-      /珠海航展|中国航展|机器狼群|航母.?三件套|俄罗斯勇士飞行|运-20|运—20|歼-11bs|空军战机珠海|运-20旁神秘/.test(
+      /珠海航展|中国航展|机器狼群|航母.?三件套|俄罗斯勇士飞行|运-20|运—20|歼-11bs|空军战机珠海|运-20旁神秘|全球最轻大口径机枪|战斗机的硬核|九三阅兵中的神秘无人机|人民海军火力全开/.test(
         t,
       )
     )
