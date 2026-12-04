@@ -1,11 +1,11 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
   "updatedAt": "2026-12-04",
-  "refreshedAt": "2026-12-04T19:56:28+08:00",
+  "refreshedAt": "2026-12-04T19:59:48+08:00",
   "windowDays": 14,
   "windowStart": "2026-11-20",
   "windowEnd": "2026-12-04",
-  "count": 6,
+  "count": 5,
   "sourceErrors": [
     {
       "domain": "ir.melco-resorts.com",
@@ -25,19 +25,6 @@
   ],
   "articles": [
     {
-      "title": "Wynn Supports Tung Sin Tong's Annual Fundraising Campaign for the 21st Consecutive Year",
-      "url": "https://www.newsroom.wynnresorts.com/en/wynnmacau/wm-pressreleases/wynn-supports-tung-sin-tong-s-annual-fundraising-campaign-for-the-21st-consecutive-year/s/2fbe9123-9663-40a1-b319-8e798c46febe",
-      "posted": "2026-12-04",
-      "rawDate": "04 Dec 2026",
-      "hotelGroup": "Wynn",
-      "sourceName": "Wynn Macau Newsroom",
-      "sourceDomain": "newsroom.wynnresorts.com",
-      "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
-      "kind": "good-news",
-      "summary": "Wynn donated MOP 600,000 plus MOP 180,000 in proceeds from the charity dish Prosperity Marinated Chicken to Tung Sin Tong’s annual fundraising campaign, marking 21 consecutive years of support. A cheque presentation was held on 4 December at Wynn Palace; the dish is offered at Red 8 at Wynn Palace and at Red 8 and Wing Lei at Wynn Macau.",
-      "rank": 1
-    },
-    {
       "title": "SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”",
       "url": "https://www.sjmholdings.com/resources/images/uploads/2026-12-03-08-51-33.pdf",
       "posted": "2026-12-01",
@@ -47,8 +34,8 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM and the Labour Affairs Bureau jointly launched the 2026 Occupational Safety · Health · Care Carnival at Grand Lisboa Palace, with the Social Welfare Bureau and Health Bureau supporting, attended by about 150 guests and team members. Running 23 November to 15 December across SJM staff areas under the theme “Health Upgrade, Co-creating Value”, it aims to raise awareness of physical well-being, mental wellness and workplace safety.",
-      "rank": 2
+      "summary": "SJM press: SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”.",
+      "rank": 1
     },
     {
       "title": "Wynn Wins Major Industry Awards in Mainland China",
@@ -61,7 +48,7 @@
       "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
       "kind": "award",
       "summary": "Wynn earned a series of Mainland China accolades spanning dining, luxury hospitality, wellness and brand communications, including the Best Restaurant Awards for China 2026, the 2027 GO TRAVEL Hotel and Travel Awards, the World's Travel & Hotel Awards 2026 and the 2026 Golden Flag Award. Five Wynn restaurants were honoured, Wynn Palace was named Luxury Resort of the Year and Best Luxury Hotel, and the 2025 Wynn Signature Hypercar Exhibition won Gold for Marketing PR Campaign.",
-      "rank": 3
+      "rank": 2
     },
     {
       "title": "Wynn Supports \"Walk for a Million\" with MOP 700,000 Donation",
@@ -74,7 +61,7 @@
       "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
       "kind": "good-news",
       "summary": "Wynn donated MOP 700,000 to the Charity Fund from the Readers of Macao Daily News for Walk for a Million, and 1,400 team members and their families have registered for the 13 December walk. A cheque presentation was held on 24 November at Wynn Palace as Wynn marks 20 years in Macao.",
-      "rank": 4
+      "rank": 3
     },
     {
       "title": "Sands China Hosts Community Events to Support 73rd Macau Grand Prix",
@@ -86,8 +73,8 @@
       "sourceDomain": "en.sandsresortsmacao.com",
       "sourceUrl": "https://en.sandsresortsmacao.com/sands-lifestyle/press-release.html",
       "kind": "good-news",
-      "summary": "Sands China was a major sponsor of the 73rd Macau Grand Prix (19–22 November) and, through Sands Cares, organised community activities for local social-service groups during race week. Forty parents and children from a Caritas Macau family centre joined Sands Cares Ambassadors at the Macao Grand Prix Museum, a preview of the Street Steel bike gallery at Sands Macao, and a visit to the Guia Circuit.",
-      "rank": 5
+      "summary": "Sands China press: Sands China Hosts Community Events to Support 73rd Macau Grand Prix.",
+      "rank": 4
     },
     {
       "title": "SJM Donates MOP700,000 to Support the 43rd Walk for a Million",
@@ -99,8 +86,8 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM donated MOP 700,000 to the 43rd Walk for a Million, including proceeds from the Macau satellite of the 2026 World Alba White Truffle Charity Auction, and will field a team of 3,000 staff, families and friends for the 13 December walk. The cheque was presented at Grand Lisboa Macau to the Charity Fund from the Readers of Macao Daily News.",
-      "rank": 6
+      "summary": "SJM press: SJM Donates MOP700,000 to Support the 43rd Walk for a Million.",
+      "rank": 5
     }
   ]
 }
