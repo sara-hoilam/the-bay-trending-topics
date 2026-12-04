@@ -117,6 +117,50 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (/蔡天凤|蔡天鳳|abby choi|鄺球|郭莎樂|蔡天鳳案|蔡天凤案/i.test(t))
+      return "cluster:choi-tin-fung-dec4";
+    if (
+      /黄仁勋|黄仁勳|英伟达|nvidia|听证会.*黄|离职概率|无语表情包|压力大.*黄仁勋|可别说你压力大了看看黄仁勋|脱钩将失去中国市场|特朗普声援|美议员无视黄仁勋|美网民：好多议员连nvidia/i.test(
+        t,
+      )
+    )
+      return "cluster:huang-hearing-dec4";
+    if (/宪法日|誓言铮铮|良法善治|宪法宣誓/i.test(t))
+      return "cluster:constitution-day-dec4";
+    if (/降温可超20|气温大跳水|冷空气已经发货/i.test(t))
+      return "cluster:cold-wave-dec4";
+    if (/身份牌|超级买家/i.test(t)) return "cluster:china-identity-cards-dec4";
+    if (
+      /珠海航展|中国航展|南天门|歼-20|歼-10旱地|咱家飞机|航展筹备|国产隐形战机|运油-20|运油－20|新装备\+1|轻型双模态|ldmf|中国军人骑小摩托/i.test(
+        t,
+      )
+    )
+      return "cluster:zhuhai-airshow-dec4";
+    if (/许家印|許家印/i.test(t)) return "cluster:hui-ka-yan-dec4";
+    if (/生日.?組合|生日组合/i.test(t)) return "cluster:marksix-birthday-dec4";
+    if (/林過雲|雨夜之徒/i.test(t)) return "cluster:rainy-night-film-dec4";
+    if (/clockenflap/i.test(t)) return "cluster:clockenflap-dec4";
+    if (/fsd|特斯拉中国官网辅助驾驶/i.test(t)) return "cluster:tesla-fsd-dec4";
+    if (/闲鱼回应|卖个人闲置品要交税|官方回应卖个人闲置/i.test(t))
+      return "cluster:xianyu-tax-dec4";
+    if (/九阳.*腾讯阿里|九阳股份否认/i.test(t)) return "cluster:joyoung-rumour-dec4";
+    if (/openai也融不到钱/i.test(t)) return "cluster:openai-funding-dec4";
+    if (/马斯克要烧毁1000颗卫星|烧毁1000颗卫星/i.test(t))
+      return "cluster:starlink-deorbit-dec4";
+    if (/商务座有了/i.test(t)) return "cluster:rail-business-class-dec4";
+    if (/a股调整原因/i.test(t)) return "cluster:ashares-friday-dec4";
+    if (/黄金这是咋了/i.test(t)) return "cluster:gold-price-dec4";
+    if (/俄.*核中心|俄核研究所/i.test(t)) return "cluster:russia-nuclear-accident-dec4";
+    if (/欧洲人排队买中国热泵/i.test(t)) return "cluster:heatpump-export-dec4";
+    if (/别克请2000万/i.test(t)) return "cluster:buick-mpv-dec4";
+    if (/微信读书回应/i.test(t)) return "cluster:weixin-read-ban-dec4";
+    if (/金融监管部门要求提前退保/i.test(t)) return "cluster:surrender-scam-dec4";
+    if (/颜宁nature|颜宁Nature/i.test(t)) return "cluster:yan-ning-nature-dec4";
+    if (/淘宝双12/i.test(t)) return "cluster:taobao-double12-dec4";
+    if (/未来10年.*孩子/i.test(t)) return "cluster:edu-directions-dec4";
+    if (/中小学幼儿园教师1577/i.test(t)) return "cluster:teacher-headcount-dec4";
+    if (/轉數快|转数快/i.test(t)) return "cluster:fps-dec4";
+    if (/收入.?中.?位.?數|收入中位数/i.test(t)) return "cluster:hk-median-income-dec4";
     if (/bitcoin|比特币|加密货币全网爆仓|加密货币暴跌|休眠17年比特币|马斯克称比特币/i.test(t))
       return "cluster:bitcoin-crash-dec3";
     if (/任正非感谢特朗普|任正非 特朗普/i.test(t))
