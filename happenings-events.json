@@ -1217,6 +1217,58 @@
       "highlighted": false
     },
     {
+      "title": "Dreams of Splendor",
+      "start": "2026-12-01",
+      "end": "2027-01-01",
+      "region": "macao",
+      "location": "City of Dreams",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
+    },
+    {
+      "title": "Xiang Sun: Muse and Camera Obscura",
+      "start": "2026-12-01",
+      "end": "2027-01-31",
+      "region": "macao",
+      "location": "Galaxy Macau™ Integrated Resort",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
+    },
+    {
+      "title": "Luminescent Night at Travessa do Armazém Velho",
+      "start": "2026-12-01",
+      "end": "2027-01-10",
+      "region": "macao",
+      "location": "Rua de Nossa Senhora do Amparo",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
+    },
+    {
+      "title": "Funtastic Winter",
+      "start": "2026-12-01",
+      "end": "2027-01-03",
+      "region": "macao",
+      "location": "Studio City Macau",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
+    },
+    {
       "title": "CILF 2026 — Shenzhen Logistics & Supply Chain Fair",
       "start": "2026-12-02",
       "end": "2026-12-04",
@@ -1610,6 +1662,19 @@
       "highlighted": false
     },
     {
+      "title": "Open House Macau 2026",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "region": "macao",
+      "location": "Macao",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 0,
+      "highlighted": false
+    },
+    {
       "title": "The Londoner Macao Proudly Presents: Karen Mok The MastersPiece",
       "start": "2026-12-05",
       "end": "2026-12-05",
@@ -1633,6 +1698,19 @@
       "featured": false,
       "sourceCategory": "Lifestyle",
       "highlightScore": 0,
+      "highlighted": false
+    },
+    {
+      "title": "Thailand Cultural Festival 2026",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "region": "macao",
+      "location": "Rua de Abreu Nunes",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
       "highlighted": false
     },
     {
@@ -1750,6 +1828,19 @@
       "highlighted": false
     },
     {
+      "title": "AFA New Members Solo Exhibitions Series II: “Voyage d’Orient: julialam_art”",
+      "start": "2026-12-10",
+      "end": "2027-01-17",
+      "region": "macao",
+      "location": "Orient Foundation",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
+    },
+    {
       "title": "Universal Tourism Exhibition Shenzhen",
       "start": "2026-12-11",
       "end": "2026-12-11",
@@ -1767,7 +1858,7 @@
       "end": "2027-05-05",
       "region": "hk",
       "location": "Gallery 8, Hong Kong Palace Museum, West Kowloon",
-      "url": "https://www.hkpm.org.hk/en/about/press-release/hong-kong-palace-museum-unveils-new-special-exhibition-gs-charity-foundation-presents-cultural-exchange-and-buddhist-art-along-the-silk-roads-in-december-2026",
+      "url": "https://www.hkpm.org.hk/en/exhibition/gs-charity-foundation-presents-cultural-exchange-and-buddhist-art-along-the-silk-roads",
       "sourceDomain": "westk.hk",
       "sourceCategory": "Lifestyle",
       "highlightScore": 28,
@@ -1797,6 +1888,19 @@
       "featured": false,
       "sourceCategory": "Lifestyle",
       "highlightScore": 0,
+      "highlighted": false
+    },
+    {
+      "title": "Macao CDE Springboard 2026",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "region": "macao",
+      "location": "Macao Cultural Centre",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
       "highlighted": false
     },
     {
@@ -2662,6 +2766,18 @@
       "highlighted": false
     },
     {
+      "title": "HKTDC Hong Kong International Wine & Spirits Fair 2027 (HKCEC)",
+      "start": "2027-08-12",
+      "end": "2027-08-14",
+      "region": "hk",
+      "location": "Hong Kong",
+      "url": "https://www.hktdc.com/event/hkwinefair",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 36,
+      "highlighted": true
+    },
+    {
       "title": "HKTDC Beauty & Wellness Expo 2027 (HKCEC)",
       "start": "2027-08-12",
       "end": "2027-08-16",
@@ -2683,18 +2799,6 @@
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
       "highlightScore": 28,
-      "highlighted": true
-    },
-    {
-      "title": "HKTDC Hong Kong International Wine & Spirits Fair 2027 (HKCEC)",
-      "start": "2027-08-12",
-      "end": "2027-08-14",
-      "region": "hk",
-      "location": "Hong Kong",
-      "url": "https://www.hktdc.com/event/hkwinefair",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 36,
       "highlighted": true
     },
     {
@@ -2796,6 +2900,18 @@
       "highlighted": false
     },
     {
+      "title": "HKTDC Entrepreneur Day 2027",
+      "start": "2027-10-13",
+      "end": "2027-10-16",
+      "region": "hk",
+      "location": "Hong Kong Convention and Exhibition Centre",
+      "url": "https://www.hktdc.com/event/eday/en",
+      "sourceDomain": "hkstartupsociety.hktdc.com",
+      "sourceCategory": "Entrepreneur",
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
       "title": "HKTDC Hong Kong Electronics Fair (Autumn Edition) 2027 (HKCEC)",
       "start": "2027-10-13",
       "end": "2027-10-16",
@@ -2820,18 +2936,6 @@
       "highlighted": false
     },
     {
-      "title": "HKTDC Hong Kong International Lighting Fair (Autumn Edition) 2027 (HKCEC)",
-      "start": "2027-10-27",
-      "end": "2027-10-30",
-      "region": "hk",
-      "location": "Other Mainland cities,Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
-      "url": "https://www.hktdc.com/event/hklightingfairae/en",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 36,
-      "highlighted": true
-    },
-    {
       "title": "HKTDC Hong Kong International Outdoor and Tech Light Expo 2027 (HKCEC)",
       "start": "2027-10-27",
       "end": "2027-10-30",
@@ -2841,6 +2945,18 @@
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
       "highlightScore": 38,
+      "highlighted": true
+    },
+    {
+      "title": "HKTDC Hong Kong International Lighting Fair (Autumn Edition) 2027 (HKCEC)",
+      "start": "2027-10-27",
+      "end": "2027-10-30",
+      "region": "hk",
+      "location": "Other Mainland cities,Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
+      "url": "https://www.hktdc.com/event/hklightingfairae/en",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 36,
       "highlighted": true
     },
     {
