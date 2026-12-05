@@ -1,11 +1,11 @@
 {
   "generatedFrom": "source-links-data.json (New Hotels)",
   "scope": "Asia and Portugal only",
-  "updatedAt": "2026-12-04",
-  "refreshedAt": "2026-12-04T19:58:45+08:00",
+  "updatedAt": "2026-12-05",
+  "refreshedAt": "2026-12-05T12:36:17+08:00",
   "windowMonths": 6,
-  "windowStart": "2026-06-04",
-  "windowEnd": "2027-06-05",
+  "windowStart": "2026-06-05",
+  "windowEnd": "2027-06-06",
   "count": 144,
   "countries": [
     "Bangladesh",
@@ -24,12 +24,6 @@
     "Sri Lanka",
     "Thailand",
     "Vietnam"
-  ],
-  "sourceErrors": [
-    {
-      "domain": "ihg.com",
-      "error": "IHG page unreachable (bot protection)"
-    }
   ],
   "hotels": [
     {

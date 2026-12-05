@@ -19,15 +19,15 @@ SJM (2):
 
 4. **SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”** — SJM Holdings
 https://www.sjmholdings.com/resources/images/uploads/2026-12-03-08-51-33.pdf
-SJM and the Labour Affairs Bureau launched the 2026 Occupational Safety · Health · Care Carnival, with activities running 23 November to 15 December across SJM staff areas including Grand Lisboa Palace, Grand Lisboa, L’Arc and Oceanus. The programme is designed to raise team-member awareness of physical well-being, mental wellness and workplace safety.
+SJM press: SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”.
 
 5. **SJM Donates MOP700,000 to Support the 43rd Walk for a Million** — SJM Holdings
 https://www.sjmholdings.com/resources/images/uploads/2026-11-25-07-56-28.pdf
-SJM donated MOP 700,000 to the 43rd Walk for a Million, including proceeds from the Macau satellite of the 2026 World Alba White Truffle Charity Auction, and will field 3,000 staff, families and friends on 13 December. A cheque presentation was held at Grand Lisboa Macau.
+SJM press: SJM Donates MOP700,000 to Support the 43rd Walk for a Million.
 
 Sands China (1):
 
 6. **Sands China Hosts Community Events to Support 73rd Macau Grand Prix** — Sands China Press
 https://assets.sandsresortsmacao.cn/press-release/2026/scl/1122-macau-gp_en.pdf
-Sands China was a major sponsor of the 73rd Macau Grand Prix (19–22 November) and organised Sands Cares community activities, inviting families from Caritas Macau to the Grand Prix Museum, a Street Steel bike-gallery preview and the Guia Circuit. The events support Macao’s “tourism + sport” development and social inclusion.
+Sands China press: Sands China Hosts Community Events to Support 73rd Macau Grand Prix.
 
