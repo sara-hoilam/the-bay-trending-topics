@@ -75,6 +75,12 @@ test("classifyHeadline keeps awards and drops earnings", () => {
     ),
     "good-news",
   );
+  assert.equal(
+    classifyHeadline(
+      "Wynn Supports Tung Sin Tong's Annual Fundraising Campaign for the 21st Consecutive Year",
+    ),
+    "good-news",
+  );
 });
 
 test("parseWynnNewsroomHtml extracts title, url, date", () => {
