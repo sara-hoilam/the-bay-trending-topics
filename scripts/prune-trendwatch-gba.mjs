@@ -120,18 +120,34 @@ function pruneData(data) {
     if (/蔡天凤|蔡天鳳|abby choi|鄺球|郭莎樂|蔡天鳳案|蔡天凤案/i.test(t))
       return "cluster:choi-tin-fung-dec4";
     if (
-      /黄仁勋|黄仁勳|英伟达|nvidia|听证会.*黄|离职概率|无语表情包|压力大.*黄仁勋|可别说你压力大了看看黄仁勋|脱钩将失去中国市场|特朗普声援|美议员无视黄仁勋|美网民：好多议员连nvidia/i.test(
+      /黄仁勋|黄仁勳|英伟达|nvidia|听证会.*黄|离职概率|无语表情包|压力大.*黄仁勋|可别说你压力大了看看黄仁勋|脱钩将失去中国市场|特朗普声援|美议员无视黄仁勋|美网民：好多议员连nvidia|黄仁勋又危了|逼黄仁勋|指鹿为马|黄仁勋事件|anthropic 黄仁勋|甲骨文暴跌/i.test(
         t,
       )
     )
       return "cluster:huang-hearing-dec4";
+    if (/宁德|福鼎隧道|吉坑隧道|沈海高速|福建隧道/i.test(t))
+      return "cluster:ningde-tunnel-dec5";
+    if (/华人厨师|梁杰才|12岁少年踩断/i.test(t))
+      return "cluster:nyc-chef-dec5";
+    if (/腾讯向员工致歉|腾讯叫停token/i.test(t))
+      return "cluster:tencent-token-dec5";
+    if (/3岁男童|甲流去世|甲流病逝/i.test(t))
+      return "cluster:hk-flu-child-dec5";
+    if (/从党性入手|党性党风党纪/i.test(t))
+      return "cluster:party-conduct-dec5";
+    if (/霍启山/i.test(t)) return "cluster:stanley-ho-wedding-dec5";
+    if (/全球首艘|6g卫星|力箭一号/i.test(t))
+      return "cluster:china-tech-breakthroughs-dec5";
+    if (/vogue|刘冲就/i.test(t)) return "cluster:vogue-editor-dec5";
+    if (/^天氣$|^weather$|hong kong december temperature record|weather hk/i.test(t))
+      return "cluster:hk-weather-dec5";
     if (/宪法日|誓言铮铮|良法善治|宪法宣誓/i.test(t))
       return "cluster:constitution-day-dec4";
     if (/降温可超20|气温大跳水|冷空气已经发货/i.test(t))
       return "cluster:cold-wave-dec4";
     if (/身份牌|超级买家/i.test(t)) return "cluster:china-identity-cards-dec4";
     if (
-      /珠海航展|中国航展|南天门|歼-20|歼-10旱地|咱家飞机|航展筹备|国产隐形战机|运油-20|运油－20|新装备\+1|轻型双模态|ldmf|中国军人骑小摩托/i.test(
+      /珠海航展|中国航展|南天门|歼-20|歼-10旱地|咱家飞机|咱家战机|航展筹备|国产隐形战机|运油-20|运油－20|新装备\+1|轻型双模态|ldmf|中国军人骑小摩托|歼-35a|歼35a|金乌|183舰|055型|海军三型主战舰艇|航母三件套|找航母神器|彩虹-7|珠海高栏港/i.test(
         t,
       )
     )
@@ -161,7 +177,7 @@ function pruneData(data) {
     if (/中小学幼儿园教师1577/i.test(t)) return "cluster:teacher-headcount-dec4";
     if (/轉數快|转数快/i.test(t)) return "cluster:fps-dec4";
     if (/收入.?中.?位.?數|收入中位数/i.test(t)) return "cluster:hk-median-income-dec4";
-    if (/bitcoin|比特币|加密货币全网爆仓|加密货币暴跌|休眠17年比特币|马斯克称比特币/i.test(t))
+    if (/bitcoin|比特币|加密货币全网爆仓|加密货币暴跌|休眠17年比特币|马斯克称比特币|\bbtc\b/i.test(t))
       return "cluster:bitcoin-crash-dec3";
     if (/任正非感谢特朗普|任正非 特朗普/i.test(t))
       return "cluster:ren-trump-dec3";
@@ -216,7 +232,7 @@ function pruneData(data) {
     if (/广州南沙/.test(t)) return "cluster:nansha-forum-dec2";
     if (/袁旭健|東張西望食環署/.test(t)) return "cluster:fehd-yuanyuxian-dec2";
     if (/熱帶.?氣旋|热带气旋/.test(t)) return "cluster:hk-tropical-cyclone-dec2";
-    if (/补貼|補貼/.test(t)) return "cluster:hk-subsidy-dec2";
+    if (/补貼|補貼|^补贴$/.test(t)) return "cluster:hk-subsidy-dec2";
     if (
       /金正恩|朝方代表团|习近平举行仪式欢迎|习近平在京同金正恩|促成朝美领导人/.test(
         t,
