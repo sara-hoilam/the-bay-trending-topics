@@ -1,11 +1,11 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
-  "updatedAt": "2026-12-05",
-  "refreshedAt": "2026-12-05T12:37:22+08:00",
+  "updatedAt": "2026-12-07",
+  "refreshedAt": "2026-12-07T12:22:29+08:00",
   "windowDays": 14,
-  "windowStart": "2026-11-21",
-  "windowEnd": "2026-12-05",
-  "count": 6,
+  "windowStart": "2026-11-23",
+  "windowEnd": "2026-12-07",
+  "count": 4,
   "sourceErrors": [
     {
       "domain": "ir.melco-resorts.com",
@@ -47,7 +47,7 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM press: SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”.",
+      "summary": "Jointly organised with DSAL, SJM launched the 2026 Occupational Safety · Health · Care Carnival at Grand Lisboa Palace, running 23 November to 15 December across staff areas at four properties. Several Grand Lisboa Palace departments completed Stage 2 ISO 45001 certification, making SJM the first integrated-resort operator to extend occupational safety and health principles to guests as well as team members.",
       "rank": 2
     },
     {
@@ -75,32 +75,6 @@
       "kind": "good-news",
       "summary": "Wynn donated MOP 700,000 to the Charity Fund from the Readers of Macao Daily News for Walk for a Million, and 1,400 team members and their families have registered for the 13 December walk. A cheque presentation was held on 24 November at Wynn Palace as Wynn marks 20 years in Macao.",
       "rank": 4
-    },
-    {
-      "title": "Sands China Hosts Community Events to Support 73rd Macau Grand Prix",
-      "url": "https://assets.sandsresortsmacao.cn/press-release/2026/scl/1122-macau-gp_en.pdf",
-      "posted": "2026-11-22",
-      "rawDate": "Nov.22 Sands China Hosts Community Events to Support 73rd Macau Grand Prix",
-      "hotelGroup": "Sands China",
-      "sourceName": "Sands China Press",
-      "sourceDomain": "en.sandsresortsmacao.com",
-      "sourceUrl": "https://en.sandsresortsmacao.com/sands-lifestyle/press-release.html",
-      "kind": "good-news",
-      "summary": "Sands China press: Sands China Hosts Community Events to Support 73rd Macau Grand Prix.",
-      "rank": 5
-    },
-    {
-      "title": "SJM Donates MOP700,000 to Support the 43rd Walk for a Million",
-      "url": "https://www.sjmholdings.com/resources/images/uploads/2026-11-25-07-56-28.pdf",
-      "posted": "2026-11-21",
-      "rawDate": "21 Nov 2026",
-      "hotelGroup": "SJM",
-      "sourceName": "SJM Holdings",
-      "sourceDomain": "sjmholdings.com",
-      "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
-      "kind": "good-news",
-      "summary": "SJM press: SJM Donates MOP700,000 to Support the 43rd Walk for a Million.",
-      "rank": 6
     }
   ]
 }
