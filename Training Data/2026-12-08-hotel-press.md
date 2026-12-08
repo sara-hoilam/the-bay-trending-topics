@@ -19,9 +19,9 @@ SJM (2):
 
 4. **SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”** — SJM Holdings
 https://www.sjmholdings.com/resources/images/uploads/2026-12-03-08-51-33.pdf
-Jointly organised with the Labour Affairs Bureau, SJM's Occupational Safety · Health · Care Carnival opened at Grand Lisboa Palace and runs 23 November to 15 December across staff areas at four properties. Several Grand Lisboa Palace departments completed Stage 2 ISO 45001 certification, and SJM presented annual safety awards to team members.
+SJM press: SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”.
 
-5. **Three SJM Restaurants Shine Again in La Liste’s Top 1,000 World’s Best Restaurants 2027** — SJM Holdings
-https://www.sjmholdings.com/resources/images/uploads/press-release_three-sjm-restaurants-shine-again-in-la-listes-top-1000.pdf
-Robuchon au Dôme, The Eight and Palace Garden placed again in La Liste’s Top 1,000 World’s Best Restaurants 2027. Robuchon au Dôme retained a 99.5 score, among 13 restaurants worldwide at that top mark and Macau’s highest-scoring restaurant; The Eight scored 95 and Palace Garden 82.5.
+5. **SJM Welcomes MasterChef Asia Winner Khanh Ong to Bamboo Hut** — SJM Holdings
+https://www.sjmholdings.com/resources/images/uploads/press-release_sjm-welcomes-masterchef-asia-winner-khanh-ong-to-bamboo-hut.pdf
+SJM press: SJM Welcomes MasterChef Asia Winner Khanh Ong to Bamboo Hut.
 

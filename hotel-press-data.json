@@ -1,7 +1,7 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
   "updatedAt": "2026-12-08",
-  "refreshedAt": "2026-12-08T16:38:27+08:00",
+  "refreshedAt": "2026-12-08T16:44:08+08:00",
   "windowDays": 14,
   "windowStart": "2026-11-24",
   "windowEnd": "2026-12-08",
@@ -47,7 +47,7 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "Jointly organised with the Labour Affairs Bureau, SJM's Occupational Safety · Health · Care Carnival opened at Grand Lisboa Palace and runs 23 November to 15 December across staff areas at four properties. Several Grand Lisboa Palace departments completed Stage 2 ISO 45001 certification, and SJM presented annual safety awards to team members.",
+      "summary": "SJM press: SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”.",
       "rank": 2
     },
     {
@@ -64,16 +64,16 @@
       "rank": 3
     },
     {
-      "title": "Three SJM Restaurants Shine Again in La Liste’s Top 1,000 World’s Best Restaurants 2027",
-      "url": "https://www.sjmholdings.com/resources/images/uploads/press-release_three-sjm-restaurants-shine-again-in-la-listes-top-1000.pdf",
-      "posted": "2026-11-24",
-      "rawDate": "24 Nov 2026",
+      "title": "SJM Welcomes MasterChef Asia Winner Khanh Ong to Bamboo Hut",
+      "url": "https://www.sjmholdings.com/resources/images/uploads/press-release_sjm-welcomes-masterchef-asia-winner-khanh-ong-to-bamboo-hut.pdf",
+      "posted": "2026-11-26",
+      "rawDate": "26 Nov 2026",
       "hotelGroup": "SJM",
       "sourceName": "SJM Holdings",
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "award",
-      "summary": "Robuchon au Dôme, The Eight and Palace Garden placed again in La Liste’s Top 1,000 World’s Best Restaurants 2027. Robuchon au Dôme retained a 99.5 score, among 13 restaurants worldwide at that top mark and Macau’s highest-scoring restaurant; The Eight scored 95 and Palace Garden 82.5.",
+      "summary": "SJM press: SJM Welcomes MasterChef Asia Winner Khanh Ong to Bamboo Hut.",
       "rank": 4
     },
     {
