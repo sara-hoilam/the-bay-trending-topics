@@ -2,7 +2,7 @@
   "generatedFrom": "Lifestyle (8) + Entrepreneur (1) source links · source-links-data.json happeningsFetch",
   "updatedAt": "2026-12-09",
   "highlightScoreThreshold": 24,
-  "highlightedCount": 70,
+  "highlightedCount": 69,
   "events": [
     {
       "title": "Conserving Neon Culture at M+",
@@ -2333,11 +2333,11 @@
       "start": "2027-01-11",
       "end": "2027-01-14",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Other Mainland cities,Hengqin New Area",
       "url": "https://www.hktdc.com/event/hktoyfair",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 32,
+      "highlightScore": 26,
       "highlighted": true
     },
     {
@@ -2345,11 +2345,11 @@
       "start": "2027-01-11",
       "end": "2027-01-14",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/hkstationeryfair",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 42,
+      "highlightScore": 36,
       "highlighted": true
     },
     {
@@ -2357,11 +2357,11 @@
       "start": "2027-01-11",
       "end": "2027-01-14",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Hong Kong",
       "url": "https://www.hktdc.com/event/hkbabyfair",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 32,
+      "highlightScore": 26,
       "highlighted": true
     },
     {
@@ -2393,11 +2393,11 @@
       "start": "2027-01-21",
       "end": "2027-01-24",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area,Other Mainland cities",
       "url": "https://www.hktdc.com/event/hkeducationexpo",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 34,
+      "highlightScore": 28,
       "highlighted": true
     },
     {
@@ -2491,7 +2491,7 @@
       "start": "2027-03-02",
       "end": "2027-03-06",
       "region": "hk",
-      "location": "AsiaWorld-Expo",
+      "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area,Other Mainland cities",
       "url": "https://www.hktdc.com/event/hkdgp/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
@@ -2515,12 +2515,12 @@
       "start": "2027-03-04",
       "end": "2027-03-08",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area,Other Mainland cities",
       "url": "https://www.hktdc.com/event/hkjewellery/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 28,
-      "highlighted": true
+      "highlightScore": 22,
+      "highlighted": false
     },
     {
       "title": "Hong Kong: Here and Beyond 2027 at M+",
@@ -2563,11 +2563,11 @@
       "start": "2027-04-13",
       "end": "2027-04-16",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area,Other Mainland cities",
       "url": "https://www.hktdc.com/event/hkelectronicsfairse",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 32,
+      "highlightScore": 26,
       "highlighted": true
     },
     {
@@ -2575,11 +2575,11 @@
       "start": "2027-04-13",
       "end": "2027-04-16",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Nansha New Area,Other Mainland cities,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/innoex",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
+      "highlightScore": 12,
       "highlighted": false
     },
     {
@@ -2587,11 +2587,11 @@
       "start": "2027-04-20",
       "end": "2027-04-23",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/hklightingfairse/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 42,
+      "highlightScore": 36,
       "highlighted": true
     },
     {
@@ -2599,11 +2599,11 @@
       "start": "2027-04-20",
       "end": "2027-04-23",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
       "url": "https://smartlightingexpo.hktdc.com/",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 34,
+      "highlightScore": 28,
       "highlighted": true
     },
     {
@@ -2635,11 +2635,11 @@
       "start": "2027-04-27",
       "end": "2027-04-30",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area,Other Mainland cities",
       "url": "https://www.hktdc.com/event/homeinstyle/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
+      "highlightScore": 12,
       "highlighted": false
     },
     {
@@ -2647,11 +2647,11 @@
       "start": "2027-04-27",
       "end": "2027-04-30",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/fashioninstyle/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
+      "highlightScore": 12,
       "highlighted": false
     },
     {
@@ -2659,11 +2659,11 @@
       "start": "2027-04-27",
       "end": "2027-04-30",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Hong Kong",
       "url": "https://www.hktdc.com/event/hkgiftspremiumfair",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 32,
+      "highlightScore": 26,
       "highlighted": true
     },
     {
@@ -2671,11 +2671,11 @@
       "start": "2027-04-27",
       "end": "2027-04-30",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Nansha New Area,Other Mainland cities,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/deluxeprintpackhk",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
+      "highlightScore": 12,
       "highlighted": false
     },
     {
@@ -2683,11 +2683,11 @@
       "start": "2027-04-27",
       "end": "2027-04-30",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area,Other Mainland cities",
       "url": "https://www.hktdc.com/event/hkprintpackfair",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 42,
+      "highlightScore": 36,
       "highlighted": true
     },
     {
@@ -2695,11 +2695,11 @@
       "start": "2027-05-17",
       "end": "2027-05-19",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Hong Kong",
       "url": "https://www.hktdc.com/event/hkmedicalfair",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 42,
+      "highlightScore": 36,
       "highlighted": true
     },
     {
@@ -2745,11 +2745,11 @@
       "start": "2027-07-14",
       "end": "2027-07-20",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area,Other Mainland cities",
       "url": "https://www.hktdc.com/event/worldofsnacks/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 22,
+      "highlightScore": 16,
       "highlighted": false
     },
     {
@@ -2757,23 +2757,23 @@
       "start": "2027-07-14",
       "end": "2027-07-20",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/hkbookfair/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 64,
+      "highlightScore": 58,
       "highlighted": true
     },
     {
-      "title": "HKTDC Hong Kong Sports and Leisure Expo 2027 (HKCEC)",
+      "title": "HKTDC Hong Kong Sports and Leisure Expo 2026 (HKCEC)",
       "start": "2027-07-14",
       "end": "2027-07-20",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Other Mainland cities,Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/hksportsleisureexpo/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 38,
+      "highlightScore": 32,
       "highlighted": true
     },
     {
@@ -2794,11 +2794,11 @@
       "start": "2027-08-12",
       "end": "2027-08-14",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/hkteafair",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 42,
+      "highlightScore": 36,
       "highlighted": true
     },
     {
@@ -2806,11 +2806,11 @@
       "start": "2027-08-12",
       "end": "2027-08-14",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Hong Kong",
       "url": "https://www.hktdc.com/event/hkwinefair",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 42,
+      "highlightScore": 36,
       "highlighted": true
     },
     {
@@ -2818,11 +2818,11 @@
       "start": "2027-08-12",
       "end": "2027-08-14",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/foodexpopro/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 34,
+      "highlightScore": 28,
       "highlighted": true
     },
     {
@@ -2830,11 +2830,11 @@
       "start": "2027-08-12",
       "end": "2027-08-16",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/hkbeautyexpo/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 34,
+      "highlightScore": 28,
       "highlighted": true
     },
     {
@@ -2842,11 +2842,11 @@
       "start": "2027-08-12",
       "end": "2027-08-16",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/homedelights/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 34,
+      "highlightScore": 28,
       "highlighted": true
     },
     {
@@ -2854,11 +2854,11 @@
       "start": "2027-08-12",
       "end": "2027-08-16",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/hkfoodexpo/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 34,
+      "highlightScore": 28,
       "highlighted": true
     },
     {
@@ -2879,11 +2879,11 @@
       "start": "2027-09-07",
       "end": "2027-09-11",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Other Mainland cities,Qianhai Shekou,Nansha New Area,Hengqin New Area",
       "url": "https://www.hktdc.com/event/te",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
+      "highlightScore": 12,
       "highlighted": false
     },
     {
@@ -2891,23 +2891,23 @@
       "start": "2027-09-07",
       "end": "2027-09-11",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Other Mainland cities,Guangdong 9 cities,Nansha New Area,Hengqin New Area,Qianhai Shekou",
       "url": "https://www.hktdc.com/event/hkwatchfair",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 32,
+      "highlightScore": 26,
       "highlighted": true
     },
     {
-      "title": "CENTRESTAGE 2027 (HKCEC)",
+      "title": "CENTRESTAGE 2027 (HKCEC) ",
       "start": "2027-09-08",
       "end": "2027-09-11",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Hong Kong",
       "url": "https://centrestage.com.hk/",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
+      "highlightScore": 12,
       "highlighted": false
     },
     {
@@ -2940,11 +2940,11 @@
       "start": "2027-10-13",
       "end": "2027-10-16",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/hkelectronicsfairae",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 32,
+      "highlightScore": 26,
       "highlighted": true
     },
     {
@@ -2952,11 +2952,11 @@
       "start": "2027-10-13",
       "end": "2027-10-16",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/electronicasia",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
+      "highlightScore": 12,
       "highlighted": false
     },
     {
@@ -2964,11 +2964,11 @@
       "start": "2027-10-27",
       "end": "2027-10-30",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Hong Kong",
       "url": "https://www.hktdc.com/event/hkotlexpo/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 44,
+      "highlightScore": 38,
       "highlighted": true
     },
     {
@@ -2976,11 +2976,11 @@
       "start": "2027-10-27",
       "end": "2027-10-30",
       "region": "hk",
-      "location": "Hong Kong Convention and Exhibition Centre",
+      "location": "Other Mainland cities,Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/hklightingfairae/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 42,
+      "highlightScore": 36,
       "highlighted": true
     },
     {
@@ -3001,7 +3001,7 @@
       "start": "2027-11-03",
       "end": "2027-11-05",
       "region": "hk",
-      "location": "Hong Kong",
+      "location": "Other Mainland cities,Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
       "url": "https://www.hktdc.com/event/hkopticalfair/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
