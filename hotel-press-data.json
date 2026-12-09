@@ -1,12 +1,17 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
-  "updatedAt": "2026-12-08",
-  "refreshedAt": "2026-12-08T16:44:08+08:00",
+  "updatedAt": "2026-12-09",
+  "refreshedAt": "2026-12-09T16:00:24+08:00",
   "windowDays": 14,
-  "windowStart": "2026-11-24",
-  "windowEnd": "2026-12-08",
-  "count": 5,
+  "windowStart": "2026-11-25",
+  "windowEnd": "2026-12-09",
+  "count": 3,
   "sourceErrors": [
+    {
+      "domain": "press.fourseasons.com",
+      "listingUrl": "https://press.fourseasons.com/hongkong/hotel-news/",
+      "error": "The operation was aborted due to timeout"
+    },
     {
       "domain": "ir.melco-resorts.com",
       "listingUrl": "https://ir.melco-resorts.com/press-releases",
@@ -47,7 +52,7 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM press: SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”.",
+      "summary": "SJM and Macao's Labour Affairs Bureau jointly kicked off the 2026 Occupational Safety · Health · Care Carnival at Grand Lisboa Palace, running 23 November to 15 December across SJM staff areas. About 150 guests attended the launch; SJM presented annual safety awards and has run nearly 150 occupational safety, health and care activities this year with over 33,000 participants.",
       "rank": 2
     },
     {
@@ -62,32 +67,6 @@
       "kind": "award",
       "summary": "Wynn earned a series of Mainland China accolades spanning dining, luxury hospitality, wellness and brand communications, including the Best Restaurant Awards for China 2026, the 2027 GO TRAVEL Hotel and Travel Awards, the World's Travel & Hotel Awards 2026 and the 2026 Golden Flag Award. Five Wynn restaurants were honoured, Wynn Palace was named Luxury Resort of the Year and Best Luxury Hotel, and the 2025 Wynn Signature Hypercar Exhibition won Gold for Marketing PR Campaign.",
       "rank": 3
-    },
-    {
-      "title": "SJM Welcomes MasterChef Asia Winner Khanh Ong to Bamboo Hut",
-      "url": "https://www.sjmholdings.com/resources/images/uploads/press-release_sjm-welcomes-masterchef-asia-winner-khanh-ong-to-bamboo-hut.pdf",
-      "posted": "2026-11-26",
-      "rawDate": "26 Nov 2026",
-      "hotelGroup": "SJM",
-      "sourceName": "SJM Holdings",
-      "sourceDomain": "sjmholdings.com",
-      "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
-      "kind": "award",
-      "summary": "SJM press: SJM Welcomes MasterChef Asia Winner Khanh Ong to Bamboo Hut.",
-      "rank": 4
-    },
-    {
-      "title": "Wynn Supports \"Walk for a Million\" with MOP 700,000 Donation",
-      "url": "https://www.newsroom.wynnresorts.com/en/wynnmacau/wm-pressreleases/wynn-supports--walk-for-a-million--with-mop-700-000-donation/s/05be8e80-d576-4765-89bd-42efebdb54ab",
-      "posted": "2026-11-24",
-      "rawDate": "24 Nov 2026",
-      "hotelGroup": "Wynn",
-      "sourceName": "Wynn Macau Newsroom",
-      "sourceDomain": "newsroom.wynnresorts.com",
-      "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
-      "kind": "good-news",
-      "summary": "Wynn donated MOP 700,000 to the Charity Fund from the Readers of Macao Daily News for Walk for a Million, and 1,400 team members and their families have registered for the 13 December walk. A cheque presentation was held on 24 November at Wynn Palace as Wynn marks 20 years in Macao.",
-      "rank": 5
     }
   ]
 }
