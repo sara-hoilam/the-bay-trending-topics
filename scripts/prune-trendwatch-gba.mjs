@@ -117,6 +117,26 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (/冷鋒|冷锋|^hko$|hk observatory|^weather$|^天氣$|天文台/i.test(t))
+      return "cluster:hk-cold-front-dec9";
+    if (/梁傑財|梁杰财|梁杰才|特朗普称梁杰财|旧金山市议会悼念梁杰财|宁艺卓ins为梁杰财|黄多多声援梁杰财|韩国网友称更该尊敬梁杰财|梁杰财案|马斯克第二次为梁杰才/i.test(t))
+      return "cluster:nyc-chef-liang-dec9";
+    if (/国台办：决不允许把台湾变成|国台办：沈伯洋|国防部回应解放军2027年攻台|2027年攻台/i.test(t))
+      return "cluster:taiwan-tao-mnd-dec9";
+    if (/卖导弹的小姐姐|海军战士为受伤观众抬轮椅看航展|台湾同胞“亲密接触”大国重器|中国航展观众齐唱/i.test(t))
+      return "cluster:zhuhai-airshow-dec9";
+    if (/字节内部全员信|字节宣布组织架构调整|字节办公椅|梁汝波兼任|梁汝波亲自抓AI|韩尚佑负责字节AI/i.test(t))
+      return "cluster:bytedance-reorg-dec9";
+    if (/马斯克称AI奇点|马斯克：AI奇点|马斯克谈AI奇点|马斯克坦言面对AI进展/i.test(t))
+      return "cluster:musk-ai-singularity-dec9";
+    if (/微软总裁称AI正在失控|微软称AI已出现隐瞒/i.test(t))
+      return "cluster:msft-ai-control-dec9";
+    if (/美财长怼记者：我们为什么要制裁中国/i.test(t))
+      return "cluster:bessent-china-sanctions-dec9";
+    if (/黄金饰品价格四年多首次转降/i.test(t))
+      return "cluster:gold-jewelry-cpi-dec9";
+    if (/苹果App Store崩了/i.test(t))
+      return "cluster:appstore-outage-dec9";
     if (/长 者 咭|長者咭|乐悠咭|樂悠咭|长者咭计划|長者咭計劃/i.test(t))
       return "cluster:joyyou-elderly-card-dec7";
     if (/特朗普回应华人厨师|华人厨师|梁杰才|梁杰财|遇害华人厨师|苏醒为纽约遇害/i.test(t))
