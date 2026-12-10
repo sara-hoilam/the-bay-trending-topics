@@ -1,17 +1,12 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
   "updatedAt": "2026-12-10",
-  "refreshedAt": "2026-12-10T19:29:35+08:00",
+  "refreshedAt": "2026-12-10T19:33:48+08:00",
   "windowDays": 14,
   "windowStart": "2026-11-26",
   "windowEnd": "2026-12-10",
   "count": 4,
   "sourceErrors": [
-    {
-      "domain": "ir.melco-resorts.com",
-      "listingUrl": "https://ir.melco-resorts.com/press-releases",
-      "error": "The operation was aborted due to timeout"
-    },
     {
       "domain": "en.mgmchinaholdings.com",
       "listingUrl": "https://en.mgmchinaholdings.com/media-releases",
@@ -34,7 +29,7 @@
       "sourceDomain": "newsroom.wynnresorts.com",
       "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
       "kind": "good-news",
-      "summary": "Wynn donated MOP 600,000 plus MOP 180,000 in proceeds from the \"Prosperity Marinated Chicken\" charity dish to Tung Sin Tong's annual fundraising campaign, marking 21 consecutive years of support. A cheque presentation was held on 4 December at Wynn Palace.",
+      "summary": "Macao, December 4, 2026 – Wynn is committed to supporting the community through close partnerships with local charitable organizations. This year, to support Tung Sin Tong's annual fundraising...",
       "rank": 1
     },
     {
@@ -47,7 +42,7 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM and the Labour Affairs Bureau opened the 2026 Occupational Safety · Health · Care Carnival at Grand Lisboa Palace, with staff-area activities from 23 November to 15 December. Themed “Health Upgrade, Co-creating Value”, the programme aims to raise awareness of physical well-being, mental wellness and workplace safety among team members.",
+      "summary": "SJM press: SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”.",
       "rank": 2
     },
     {
@@ -60,7 +55,7 @@
       "sourceDomain": "newsroom.wynnresorts.com",
       "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
       "kind": "award",
-      "summary": "Wynn earned a series of Mainland China accolades spanning dining, luxury hospitality, wellness and brand communications, including the Best Restaurant Awards for China 2026, the 2027 GO TRAVEL Hotel and Travel Awards, the World's Travel & Hotel Awards 2026 and the 2026 Golden Flag Award. Five Wynn restaurants were honoured, Wynn Palace was named Luxury Resort of the Year and Best Luxury Hotel, and the 2025 Wynn Signature Hypercar Exhibition won Gold for Marketing PR Campaign.",
+      "summary": "Macao, November 30, 2026 — Wynn recently earned a series of prestigious accolades across Mainland China, demonstrating multifaceted excellence that spans dining, luxury hospitality, wellness and brand communications. These accolades include the Best Restaurant Awards for China 2026 , the 2027 GO TRAVEL Hotel and Travel Awards , the World's Travel & Hotel Awards 2026 and the 2026 Golden Flag Award . Together,…",
       "rank": 3
     },
     {
@@ -73,7 +68,7 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "award",
-      "summary": "SJM will host MasterChef Asia 2026 winner Chef Khanh Ong at Bamboo Hut, Grand Lisboa Palace, from 16 to 19 December for a four-day Vietnamese à la carte menu. SJM was the Official Supporting Partner of MasterChef Asia, filmed in Macau with the Macao Government Tourism Office.",
+      "summary": "SJM press: SJM Welcomes MasterChef Asia Winner Khanh Ong to Bamboo Hut.",
       "rank": 4
     }
   ]
