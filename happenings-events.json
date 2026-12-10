@@ -1,6 +1,6 @@
 {
   "generatedFrom": "Lifestyle (8) + Entrepreneur (1) source links · source-links-data.json happeningsFetch",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "highlightScoreThreshold": 24,
   "highlightedCount": 69,
   "events": [
@@ -401,18 +401,6 @@
       "region": "shenzhen",
       "location": "Shenzhen",
       "url": "https://www.amazingshenzhen.com.cn/content/2026-11/12/content_32214367.htm",
-      "sourceDomain": "eyeshenzhen.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
-      "highlighted": false
-    },
-    {
-      "title": "2 new exhibitions at SZ Art Museum",
-      "start": "2026-11-14",
-      "end": "2027-01-13",
-      "region": "shenzhen",
-      "location": "Shenzhen",
-      "url": "https://www.amazingshenzhen.com.cn/content/2026-11/14/content_32214412.htm",
       "sourceDomain": "eyeshenzhen.com",
       "sourceCategory": "Lifestyle",
       "highlightScore": 12,
@@ -1233,6 +1221,19 @@
       "highlighted": false
     },
     {
+      "title": "La La Lights",
+      "start": "2026-12-01",
+      "end": "2027-01-17",
+      "region": "macao",
+      "location": "MGM Cotai",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
+    },
+    {
       "title": "CILF 2026 — Shenzhen Logistics & Supply Chain Fair",
       "start": "2026-12-02",
       "end": "2026-12-04",
@@ -1803,16 +1804,16 @@
       "highlighted": true
     },
     {
-      "title": "Shenzhen International Medical Equipment Exhibition",
+      "title": "Exhibition reveals Qing court life through the seasons",
       "start": "2026-12-09",
-      "end": "2026-12-11",
-      "region": "shenzhen",
-      "location": "Shenzhen World Exhibition & Convention Center",
-      "url": "https://10times.com/shenzhen-cn/tradeshows",
-      "sourceDomain": "10times.com",
+      "end": "2027-02-07",
+      "region": "hk",
+      "location": "Hong Kong",
+      "url": "https://www.amazingshenzhen.com.cn/content/2026-12/09/content_32233368.htm",
+      "sourceDomain": "eyeshenzhen.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 28,
-      "highlighted": true
+      "highlightScore": 18,
+      "highlighted": false
     },
     {
       "title": "Chaparral – Landscape Photography Exhibition by Hugo Teixeira",
@@ -1904,6 +1905,19 @@
       "highlighted": false
     },
     {
+      "title": "Move Macao – Macao International Music and Cultural Carnival",
+      "start": "2026-12-11",
+      "end": "2026-12-12",
+      "region": "macao",
+      "location": "Macao Outdoor Performance Venue",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 22,
+      "highlighted": false
+    },
+    {
       "title": "H853 Little Boss Pet Loving Market",
       "start": "2026-12-12",
       "end": "2026-12-13",
@@ -1982,6 +1996,19 @@
       "highlighted": false
     },
     {
+      "title": "“Temple in More Places” Culture at Your Doorstop 2026",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "region": "macao",
+      "location": "Largo do Pagode do Bazar",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 0,
+      "highlighted": false
+    },
+    {
       "title": "2026 Drone Racing World Cup (Macao, China) X Macao Drone Tech & Innovation Elite Open",
       "start": "2026-12-14",
       "end": "2026-12-18",
@@ -2055,6 +2082,19 @@
       "featured": false,
       "sourceCategory": "Lifestyle",
       "highlightScore": 20,
+      "highlighted": false
+    },
+    {
+      "title": "Starry Winter at Rua da Felicidade",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "region": "macao",
+      "location": "Rua de Felicidade",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 4,
       "highlighted": false
     },
     {
@@ -2474,6 +2514,18 @@
       "highlighted": true
     },
     {
+      "title": "China (Shenzhen) International Pet Expo 2027",
+      "start": "2027-02-25",
+      "end": "2027-02-28",
+      "region": "shenzhen",
+      "location": "Shenzhen Convention & Exhibition Center",
+      "url": "https://10times.com/e1hk-z20k-z5pd-4-china-shenzhen-international-pet-expo",
+      "sourceDomain": "10times.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 36,
+      "highlighted": true
+    },
+    {
       "title": "LuYang: DOKU—Māyā Field at M+",
       "start": "2027-02-27",
       "end": "2027-08-29",
@@ -2765,7 +2817,7 @@
       "highlighted": true
     },
     {
-      "title": "HKTDC Hong Kong Sports and Leisure Expo 2026 (HKCEC)",
+      "title": "HKTDC Hong Kong Sports and Leisure Expo 2027 (HKCEC)",
       "start": "2027-07-14",
       "end": "2027-07-20",
       "region": "hk",
