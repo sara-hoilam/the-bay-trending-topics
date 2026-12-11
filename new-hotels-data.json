@@ -1,12 +1,12 @@
 {
   "generatedFrom": "source-links-data.json (New Hotels)",
   "scope": "Asia and Portugal only",
-  "updatedAt": "2026-12-10",
-  "refreshedAt": "2026-12-10T19:33:31+08:00",
+  "updatedAt": "2026-12-11",
+  "refreshedAt": "2026-12-11T20:21:20+08:00",
   "windowMonths": 6,
-  "windowStart": "2026-06-10",
-  "windowEnd": "2027-06-11",
-  "count": 145,
+  "windowStart": "2026-06-11",
+  "windowEnd": "2027-06-12",
+  "count": 147,
   "countries": [
     "Bangladesh",
     "China",
@@ -795,6 +795,23 @@
       "status": "opened",
       "sourceDomain": "theopeninglist.com",
       "sourceUrl": "https://theopeninglist.com/hotels/banyan-tree-guangzhou-jiulong-lake",
+      "sourceName": "The Opening List"
+    },
+    {
+      "name": "Kamai Pousada Boutique",
+      "location": "Porto de Pedras, Portugal",
+      "country": "Portugal",
+      "region": "portugal",
+      "hotelGroup": "Independent",
+      "stars": 4,
+      "websiteUrl": null,
+      "openDate": null,
+      "openDateLabel": "Q3 2026",
+      "openDatePrecision": "month",
+      "openDateSort": "2026-09-15",
+      "status": "opened",
+      "sourceDomain": "theopeninglist.com",
+      "sourceUrl": "https://theopeninglist.com/hotels/kamai-pousada-boutique",
       "sourceName": "The Opening List"
     },
     {
@@ -1781,6 +1798,23 @@
       "status": "upcoming",
       "sourceDomain": "theopeninglist.com",
       "sourceUrl": "https://theopeninglist.com/hotels/lux-on-the-bund-shanghai",
+      "sourceName": "The Opening List"
+    },
+    {
+      "name": "Marghot Hotel Spa",
+      "location": "Porto de Pedras, Portugal",
+      "country": "Portugal",
+      "region": "portugal",
+      "hotelGroup": "Independent",
+      "stars": 4,
+      "websiteUrl": null,
+      "openDate": null,
+      "openDateLabel": "Q1 2027",
+      "openDatePrecision": "month",
+      "openDateSort": "2027-01-15",
+      "status": "upcoming",
+      "sourceDomain": "theopeninglist.com",
+      "sourceUrl": "https://theopeninglist.com/hotels/marghot-hotel-spa",
       "sourceName": "The Opening List"
     },
     {

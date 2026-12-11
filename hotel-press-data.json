@@ -1,12 +1,17 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
   "updatedAt": "2026-12-11",
-  "refreshedAt": "2026-12-11T20:17:50+08:00",
+  "refreshedAt": "2026-12-11T20:22:47+08:00",
   "windowDays": 14,
   "windowStart": "2026-11-27",
   "windowEnd": "2026-12-11",
   "count": 4,
   "sourceErrors": [
+    {
+      "domain": "ir.melco-resorts.com",
+      "listingUrl": "https://ir.melco-resorts.com/press-releases",
+      "error": "The operation was aborted due to timeout"
+    },
     {
       "domain": "en.mgmchinaholdings.com",
       "listingUrl": "https://en.mgmchinaholdings.com/media-releases",
@@ -55,7 +60,7 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "Jointly organised with Macao’s Labour Affairs Bureau, SJM’s Occupational Safety ‧ Health ‧ Care Carnival opened at Grand Lisboa Palace with about 150 guests and team members, and runs 23 November to 15 December across staff areas at Grand Lisboa Palace, Grand Lisboa, L’Arc Macau and Oceanus. Several Grand Lisboa Palace departments have completed Stage 2 ISO 45001 certification, which SJM says makes it the first integrated-resort operator to extend occupational safety and health principles to guests.",
+      "summary": "SJM press: SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”.",
       "rank": 3
     },
     {
