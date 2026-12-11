@@ -1,10 +1,10 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
-  "updatedAt": "2026-12-10",
-  "refreshedAt": "2026-12-10T19:33:48+08:00",
+  "updatedAt": "2026-12-11",
+  "refreshedAt": "2026-12-11T20:17:50+08:00",
   "windowDays": 14,
-  "windowStart": "2026-11-26",
-  "windowEnd": "2026-12-10",
+  "windowStart": "2026-11-27",
+  "windowEnd": "2026-12-11",
   "count": 4,
   "sourceErrors": [
     {
@@ -20,6 +20,19 @@
   ],
   "articles": [
     {
+      "title": "Melco’s Nüwa Macau recognized among Forbes Travel Guide’s 2026 Hotel Icons",
+      "url": "https://ir.melco-resorts.com/news-releases/news-release-details/melcos-nuwa-macau-recognized-among-forbes-travel-guides-2026",
+      "posted": "2026-12-10",
+      "rawDate": "Dec 10, 2026",
+      "hotelGroup": "Melco",
+      "sourceName": "Melco Resorts",
+      "sourceDomain": "ir.melco-resorts.com",
+      "sourceUrl": "https://ir.melco-resorts.com/press-releases",
+      "kind": "award",
+      "summary": "Nüwa at City of Dreams, Macau has been named among Forbes Travel Guide’s 2026 Hotel Icons, honouring more than a decade of Five-Star excellence across accommodation, dining and spa. Melco says the listing reflects the culture of service excellence that defines the group.",
+      "rank": 1
+    },
+    {
       "title": "Wynn Supports Tung Sin Tong's Annual Fundraising Campaign for the 21st Consecutive Year",
       "url": "https://www.newsroom.wynnresorts.com/en/wynnmacau/wm-pressreleases/wynn-supports-tung-sin-tong-s-annual-fundraising-campaign-for-the-21st-consecutive-year/s/2fbe9123-9663-40a1-b319-8e798c46febe",
       "posted": "2026-12-04",
@@ -29,8 +42,8 @@
       "sourceDomain": "newsroom.wynnresorts.com",
       "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
       "kind": "good-news",
-      "summary": "Macao, December 4, 2026 – Wynn is committed to supporting the community through close partnerships with local charitable organizations. This year, to support Tung Sin Tong's annual fundraising...",
-      "rank": 1
+      "summary": "Wynn donated MOP 600,000 plus MOP 180,000 in proceeds from the “Prosperity Marinated Chicken” charity dish to Tung Sin Tong’s annual fundraising campaign, marking 21 consecutive years of support. A cheque presentation was held on 4 December at Wynn Palace.",
+      "rank": 2
     },
     {
       "title": "SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”",
@@ -42,8 +55,8 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM press: SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”.",
-      "rank": 2
+      "summary": "Jointly organised with Macao’s Labour Affairs Bureau, SJM’s Occupational Safety ‧ Health ‧ Care Carnival opened at Grand Lisboa Palace with about 150 guests and team members, and runs 23 November to 15 December across staff areas at Grand Lisboa Palace, Grand Lisboa, L’Arc Macau and Oceanus. Several Grand Lisboa Palace departments have completed Stage 2 ISO 45001 certification, which SJM says makes it the first integrated-resort operator to extend occupational safety and health principles to guests.",
+      "rank": 3
     },
     {
       "title": "Wynn Wins Major Industry Awards in Mainland China",
@@ -55,20 +68,7 @@
       "sourceDomain": "newsroom.wynnresorts.com",
       "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
       "kind": "award",
-      "summary": "Macao, November 30, 2026 — Wynn recently earned a series of prestigious accolades across Mainland China, demonstrating multifaceted excellence that spans dining, luxury hospitality, wellness and brand communications. These accolades include the Best Restaurant Awards for China 2026 , the 2027 GO TRAVEL Hotel and Travel Awards , the World's Travel & Hotel Awards 2026 and the 2026 Golden Flag Award . Together,…",
-      "rank": 3
-    },
-    {
-      "title": "SJM Welcomes MasterChef Asia Winner Khanh Ong to Bamboo Hut",
-      "url": "https://www.sjmholdings.com/resources/images/uploads/press-release_sjm-welcomes-masterchef-asia-winner-khanh-ong-to-bamboo-hut.pdf",
-      "posted": "2026-11-26",
-      "rawDate": "26 Nov 2026",
-      "hotelGroup": "SJM",
-      "sourceName": "SJM Holdings",
-      "sourceDomain": "sjmholdings.com",
-      "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
-      "kind": "award",
-      "summary": "SJM press: SJM Welcomes MasterChef Asia Winner Khanh Ong to Bamboo Hut.",
+      "summary": "Wynn earned a series of Mainland China accolades spanning dining, luxury hospitality, wellness and brand communications, including the Best Restaurant Awards for China 2026, the 2027 GO TRAVEL Hotel and Travel Awards, the World’s Travel & Hotel Awards 2026 and the 2026 Golden Flag Award. Five Wynn restaurants were honoured, Wynn Palace was named Luxury Resort of the Year and Best Luxury Hotel, and the 2025 Wynn Signature Hypercar Exhibition won Gold for Marketing PR Campaign.",
       "rank": 4
     }
   ]
