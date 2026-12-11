@@ -117,6 +117,38 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (/习近平将赴美国出席G20|特朗普谈中方将出席G20|#习近平将赴美国出席G20峰会#/i.test(t))
+      return "cluster:xi-g20-miami-dec11";
+    if (/王晓东被|中纪委连打两.?虎/i.test(t))
+      return "cluster:ccdi-wang-xiaodong-dec11";
+    if (/哔哩哔哩被约谈|B站因电诈|B站反诈主体/i.test(t))
+      return "cluster:bilibili-fraud-talk-dec11";
+    if (/国常会：靠前发力|数读中央经济工作会议|中央明确明年继续提高养老金|中央定调生育政策|适当提高退休人员基本养老金/i.test(t))
+      return "cluster:cewc-state-council-dec11";
+    if (/OpenAI在华成立首家子公司/i.test(t))
+      return "cluster:openai-china-sub-dec11";
+    if (/英伟达芯片改售为租|黄仁勋认错英伟达调整芯片|英伟达将保留芯片所有权|曝英伟达AI商业模式|黄仁勋本月第三次|美议员称黄仁勋|黄仁勋被指不懂AI/i.test(t))
+      return "cluster:nvidia-lease-model-dec11";
+    if (/panchi君|^punch$|小猴Punch去世|punch the monkey|punch 猴子/i.test(t))
+      return "cluster:punch-monkey-dec11";
+    if (/特別天氣提示|^weather$|^hko$|^天气$|林超英|cold front|^rain$|observatory/i.test(t))
+      return "cluster:hk-special-weather-dec11";
+    if (/消费券/i.test(t)) return "cluster:hk-consumption-voucher-dec11";
+    if (/拟禁止在飞机上使用充电宝/i.test(t)) return "cluster:cabin-powerbank-dec11";
+    if (/杨利伟：2030/i.test(t)) return "cluster:yang-liwei-moon-dec11";
+    if (/央行：坚定维护股票/i.test(t)) return "cluster:pboc-markets-dec11";
+    if (/中国汽车如何|托马斯不必为西方汽车|德国博主试驾中国车|前TopGear主持人称中国汽车|英国车评人称中国汽车|多位海外博主试驾理想/i.test(t))
+      return "cluster:china-auto-global-dec11";
+    if (/两名女兵雨中下直升机|雨再大我都要来|雨后神图|歼10舱内视角/i.test(t))
+      return "cluster:zhuhai-airshow-public-dec11";
+    if (/幼儿园要招2岁娃/i.test(t)) return "cluster:kinder-2yo-sz-dec11";
+    if (/12306突现0.5元高铁票/i.test(t)) return "cluster:gz-rail-half-yuan-dec11";
+    if (/手机还是便宜不了|手机内存成本暴涨|卢伟冰：每个手机厂商|卢伟冰 手机厂商/i.test(t))
+      return "cluster:phone-memory-cost-dec11";
+    if (/wtt 香港/i.test(t)) return "cluster:wtt-hk-finals-dec11";
+    if (/^muse$|muse ai/i.test(t)) return "cluster:meta-muse-hk-dec11";
+    if (/波司登撤下谷爱凌|波司登下架谷爱凌/i.test(t))
+      return "cluster:bosideng-gu-dec11";
     if (/^雨$|^hko$|^weather$|^天空$|^紅雨$|^红雨$|^天气$|^rain$|cold front|林超英|冷鋒|冷锋|hk observatory|天文台|^天氣$/i.test(t))
       return "cluster:hk-rain-cold-front-dec10";
     if (/加息|美國加息|最優惠利率|香港加息/i.test(t))
