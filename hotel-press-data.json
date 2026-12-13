@@ -1,12 +1,17 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
   "updatedAt": "2026-12-13",
-  "refreshedAt": "2026-12-13T18:11:12+08:00",
+  "refreshedAt": "2026-12-13T18:14:47+08:00",
   "windowDays": 14,
   "windowStart": "2026-11-29",
   "windowEnd": "2026-12-13",
   "count": 5,
   "sourceErrors": [
+    {
+      "domain": "ir.melco-resorts.com",
+      "listingUrl": "https://ir.melco-resorts.com/press-releases",
+      "error": "The operation was aborted due to timeout"
+    },
     {
       "domain": "en.mgmchinaholdings.com",
       "listingUrl": "https://en.mgmchinaholdings.com/media-releases",
@@ -68,7 +73,7 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM and the Labour Affairs Bureau opened the 2026 Occupational Safety · Health · Care Carnival at Grand Lisboa Palace, running 23 November to 15 December across SJM staff areas with the theme “Health Upgrade, Co-creating Value”. SJM also launched a first mental-health care programme for team members, and several Grand Lisboa Palace departments completed Stage 2 ISO 45001 certification.",
+      "summary": "SJM press: SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”.",
       "rank": 4
     },
     {

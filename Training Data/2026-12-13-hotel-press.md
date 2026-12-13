@@ -27,5 +27,5 @@ SJM (1):
 
 5. **SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”** — SJM Holdings
 https://www.sjmholdings.com/resources/images/uploads/2026-12-03-08-51-33.pdf
-SJM and the Labour Affairs Bureau opened the 2026 Occupational Safety · Health · Care Carnival at Grand Lisboa Palace, running 23 November to 15 December across SJM staff areas with the theme “Health Upgrade, Co-creating Value”. SJM also launched a first mental-health care programme for team members, and several Grand Lisboa Palace departments completed Stage 2 ISO 45001 certification.
+SJM press: SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”.
 
