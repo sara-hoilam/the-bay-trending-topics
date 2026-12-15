@@ -117,7 +117,34 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
-    if (/会宁|甘肃.*5\.8|甘肃.*地震|习近平对甘肃|救援力量赶赴震区|紧急拨付1\.4亿|地震预警信息|拦停在途列车|拦停列车|会宁未来三天|甘肃6380间/i.test(t))
+    if (/从深圳到迈阿密|习近平出席g20|g20会场|g20晚宴|唐納·川普|唐纳·川普|^g20$|中国农产品进口的g20|g20合影|特朗普要求g20|普京：俄罗斯已准备好实现和平|高市早苗|特朗普没时间与高市|特朗普海湖庄园设g20|一图了解g20|习近平迈阿密/i.test(t))
+      return "cluster:g20-miami-dec15";
+    if (/ios\s*27\.3|你升级ios27\.3|苹果国行ai|国行iphone地震预警|ios27\.3更新包/i.test(t))
+      return "cluster:ios273-apple-intelligence-dec15";
+    if (/icloud 送apple tv|^apple tv$/i.test(t))
+      return "cluster:apple-tv-icloud-promo-dec15";
+    if (/宇树科技/i.test(t)) return "cluster:unitree-idle-cash-dec15";
+    if (/大埔公路/i.test(t)) return "cluster:taipo-road-crash-dec15";
+    if (/長者.?生活.?津貼|长者生活津贴/i.test(t)) return "cluster:hk-oala-dec15";
+    if (/趙.?早.?兒|赵早儿|26岁女演员意外离世/i.test(t)) return "cluster:zhao-zaoer-obit-dec15";
+    if (/^skydive$/i.test(t)) return "cluster:openai-skydive-dec15";
+    if (/deepseek再次出现api/i.test(t)) return "cluster:deepseek-api-outage-dec15";
+    if (/香港将迎历年规模最大跨年烟花/i.test(t)) return "cluster:hk-nye-fireworks-dec15";
+    if (/华强北排队买相机/i.test(t)) return "cluster:sz-huaqiangbei-cameras-dec15";
+    if (/问界新m7/i.test(t)) return "cluster:wenjie-m7-launch-dec15";
+    if (/a股再度上演大奇迹日/i.test(t)) return "cluster:ashares-miracle-day-dec15";
+    if (/暴雪大暴雪冻雨|南方多地为何齐迎暴雪/i.test(t)) return "cluster:china-blizzard-dec15";
+    if (/上海市副市长卢山率团抵台/i.test(t)) return "cluster:shanghai-taipei-forum-dec15";
+    if (/六大行集体发声/i.test(t)) return "cluster:big-six-banks-cewc-dec15";
+    if (/车企智驾收费/i.test(t)) return "cluster:adas-paid-packages-dec15";
+    if (/巴基斯坦防长：肯定会引进歼-35/i.test(t)) return "cluster:pakistan-j35-dec15";
+    if (/ai或让癌症3年内迎来突破/i.test(t)) return "cluster:ai-cancer-3yr-dec15";
+    if (/特斯拉员工工作10年的奖励/i.test(t)) return "cluster:tesla-10yr-gift-dec15";
+    if (/新国标充电宝卖到400|已购合规3c充电宝|充电宝新国标/i.test(t))
+      return "cluster:powerbank-3c-dec15";
+    if (/养老“钱袋子”|养老.?钱袋子|提高养老金|向待遇较低群体倾斜/i.test(t))
+      return "cluster:pension-raise-dec15";
+    if (/会宁|甘肃.*5\.8|甘肃.*地震|习近平对甘肃|救援力量赶赴震区|紧急拨付1\.4亿|地震预警信息|拦停在途列车|拦停列车|会宁未来三天|甘肃6380间|各方物资持续运抵会宁/i.test(t))
       return "cluster:gansu-huining-quake-dec14";
     if (/消费税|应税消费品征收/i.test(t))
       return "cluster:consumption-tax-dec14";
