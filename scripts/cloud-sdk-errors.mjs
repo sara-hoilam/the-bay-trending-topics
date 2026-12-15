@@ -16,12 +16,30 @@ export function isRateLimitError(err) {
   );
 }
 
+const PERMANENT_ERROR_NAMES = new Set([
+  "AuthenticationError",
+  "ConfigurationError",
+  "IntegrationNotConnectedError",
+  "AgentBusyError",
+  "AgentNotFoundError",
+  "FeatureUnavailableError",
+  "RunLimitReachedError",
+]);
+
+/** Bad key, missing GitHub connection, bad model, etc. — retrying cannot help. */
+export function isPermanentCloudError(err) {
+  if (!err) return false;
+  if (PERMANENT_ERROR_NAMES.has(String(err.name ?? ""))) return true;
+  return [400, 401, 403, 404].includes(err.status);
+}
+
 /**
- * Transient Agent.prompt() failures that should be retried.
- * Includes 429s and SDK NetworkError / fetch failed on POST /v1/agents.
+ * Transient Cursor API failures that should be retried.
+ * Includes 429s and SDK NetworkError / fetch failed (POST /v1/agents, GET /v1/repositories, …).
  */
 export function isTransientCloudStartupError(err) {
   if (!err) return false;
+  if (isPermanentCloudError(err)) return false;
   if (isRateLimitError(err)) return true;
   if (err.isRetryable === true) return true;
   const name = String(err.name ?? "");
@@ -32,6 +50,38 @@ export function isTransientCloudStartupError(err) {
       blob,
     )
   );
+}
+
+/**
+ * Run fn(), retrying with exponential backoff only on transient errors.
+ * Permanent errors (bad key, GitHub not connected) are rethrown immediately.
+ */
+export async function withTransientRetry(
+  fn,
+  {
+    label = "Cursor API call",
+    attempts = 4,
+    baseDelayMs = 5000,
+    maxDelayMs = 30000,
+    sleep = (ms) => new Promise((r) => setTimeout(r, ms)),
+    log = console.warn,
+  } = {},
+) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await fn();
+    } catch (err) {
+      if (attempt >= attempts || !isTransientCloudStartupError(err)) throw err;
+      const hinted = Number(err?.retryAfterMs) || 0;
+      const delay = Math.min(maxDelayMs, Math.max(hinted, baseDelayMs * 2 ** (attempt - 1)));
+      log(
+        `  ⚠ ${label} failed (${err?.name ?? "Error"}: ${err?.message ?? err}${
+          err?.cause?.message ? ` — ${err.cause.message}` : ""
+        }); retry ${attempt}/${attempts - 1} in ${Math.round(delay / 1000)}s…`,
+      );
+      await sleep(delay);
+    }
+  }
 }
 
 export function printRateLimitHelp() {
@@ -53,20 +103,20 @@ Check:
 
 export function printNetworkHelp() {
   console.error(`
-This is a transient network failure talking to Cursor (POST /v1/agents) —
-not an expired API key, and not a missing GitHub connection.
+This is a transient network failure talking to Cursor (e.g. POST /v1/agents
+or GET /v1/repositories) — not an expired API key, and not a missing GitHub
+connection.
 
 Typical shape:
   name: NetworkError
   message: Network request failed
-  operation: agent.send
+  operation: agent.send | Cursor.repositories.list
   retryable: true
   cause.message: fetch failed
 
-Preflight and an earlier cloud run can succeed, then the next Agent.prompt()
-fails if GitHub Actions loses the HTTPS connection for a moment.
+Any call can fail if GitHub Actions loses the HTTPS connection for a moment.
 
-The daily runner retries this a few times. If it still fails:
+Preflight and the daily runner retry this with backoff. If it still fails:
   1. Re-run the workflow (Actions → Daily GBA Pulse → Run workflow)
   2. Or run a single step: node scripts/run-daily-cloud.mjs --run=2
 `);

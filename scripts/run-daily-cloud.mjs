@@ -20,6 +20,7 @@ import {
   isRateLimitError,
   isTransientCloudStartupError,
   printIntegrationHelp,
+  withTransientRetry,
 } from "./cloud-sdk-errors.mjs";
 import {
   DEFAULT_CLOUD_MODEL_ID,
@@ -53,7 +54,9 @@ function cloudOptions() {
 
 async function resolveModel(apiKey) {
   try {
-    const models = await Cursor.models.list({ apiKey });
+    const models = await withTransientRetry(() => Cursor.models.list({ apiKey }), {
+      label: "Cursor.models.list",
+    });
     const resolved = resolveCloudModelId(listModelIds(models));
     if (resolved.source === "forced-unlisted" || resolved.source === "default-unlisted") {
       console.warn(
@@ -72,8 +75,10 @@ async function resolveModel(apiKey) {
 async function preflight(apiKey) {
   const target = normalizeRepoUrl(REPO_URL);
   try {
-    await Cursor.me({ apiKey });
-    const repos = await Cursor.repositories.list({ apiKey });
+    await withTransientRetry(() => Cursor.me({ apiKey }), { label: "Cursor.me" });
+    const repos = await withTransientRetry(() => Cursor.repositories.list({ apiKey }), {
+      label: "Cursor.repositories.list",
+    });
     if (!repos.some((r) => normalizeRepoUrl(r.url) === target)) {
       console.error(`Preflight failed: ${REPO_URL} is not in your Cursor-connected repos.`);
       console.error("Connected repos:");

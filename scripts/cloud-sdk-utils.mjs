@@ -3,11 +3,13 @@ import {
   IntegrationNotConnectedError,
 } from "@cursor/sdk";
 export {
+  isPermanentCloudError,
   isRateLimitError,
   isTransientCloudStartupError,
   printIntegrationHelp,
   printNetworkHelp,
   printRateLimitHelp,
+  withTransientRetry,
 } from "./cloud-sdk-errors.mjs";
 
 export const TARGET_REPO =
