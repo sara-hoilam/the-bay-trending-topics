@@ -1,17 +1,12 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
-  "updatedAt": "2026-12-14",
-  "refreshedAt": "2026-12-14T19:03:15+08:00",
+  "updatedAt": "2026-12-16",
+  "refreshedAt": "2026-12-16T00:57:15+08:00",
   "windowDays": 14,
-  "windowStart": "2026-11-30",
-  "windowEnd": "2026-12-14",
-  "count": 5,
+  "windowStart": "2026-12-02",
+  "windowEnd": "2026-12-16",
+  "count": 3,
   "sourceErrors": [
-    {
-      "domain": "ir.melco-resorts.com",
-      "listingUrl": "https://ir.melco-resorts.com/press-releases",
-      "error": "The operation was aborted due to timeout"
-    },
     {
       "domain": "en.mgmchinaholdings.com",
       "listingUrl": "https://en.mgmchinaholdings.com/media-releases",
@@ -62,32 +57,6 @@
       "kind": "good-news",
       "summary": "Wynn donated MOP 600,000 plus MOP 180,000 in proceeds from the “Prosperity Marinated Chicken” charity dish to Tung Sin Tong’s annual fundraising campaign, marking 21 consecutive years of support. A cheque presentation was held on 4 December at Wynn Palace.",
       "rank": 3
-    },
-    {
-      "title": "SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”",
-      "url": "https://www.sjmholdings.com/resources/images/uploads/2026-12-03-08-51-33.pdf",
-      "posted": "2026-12-01",
-      "rawDate": "01 Dec 2026",
-      "hotelGroup": "SJM",
-      "sourceName": "SJM Holdings",
-      "sourceDomain": "sjmholdings.com",
-      "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
-      "kind": "good-news",
-      "summary": "SJM press: SJM Launches “2026 SJM Occupational Safety ‧ Health ‧ Care Carnival”.",
-      "rank": 4
-    },
-    {
-      "title": "Wynn Wins Major Industry Awards in Mainland China",
-      "url": "https://www.newsroom.wynnresorts.com/en/wynnmacau/wm-pressreleases/wynn-wins-major-industry-awards-in-mainland-china/s/1050ad44-8a5c-4387-8c82-f53619974d1c",
-      "posted": "2026-11-30",
-      "rawDate": "30 Nov 2026",
-      "hotelGroup": "Wynn",
-      "sourceName": "Wynn Macau Newsroom",
-      "sourceDomain": "newsroom.wynnresorts.com",
-      "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
-      "kind": "award",
-      "summary": "Wynn earned a series of Mainland China accolades spanning dining, luxury hospitality, wellness and brand communications, including the Best Restaurant Awards for China 2026, the 2027 GO TRAVEL Hotel and Travel Awards, the World’s Travel & Hotel Awards 2026 and the 2026 Golden Flag Award. Five Wynn restaurants were honoured, Wynn Palace was named Luxury Resort of the Year and Best Luxury Hotel, and the 2025 Wynn Signature Hypercar Exhibition won Gold for Marketing PR Campaign.",
-      "rank": 5
     }
   ]
 }
