@@ -1,17 +1,12 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
   "updatedAt": "2026-12-16",
-  "refreshedAt": "2026-12-16T01:01:56+08:00",
+  "refreshedAt": "2026-12-16T18:35:19+08:00",
   "windowDays": 14,
   "windowStart": "2026-12-02",
   "windowEnd": "2026-12-16",
-  "count": 3,
+  "count": 4,
   "sourceErrors": [
-    {
-      "domain": "ir.melco-resorts.com",
-      "listingUrl": "https://ir.melco-resorts.com/press-releases",
-      "error": "The operation was aborted due to timeout"
-    },
     {
       "domain": "en.mgmchinaholdings.com",
       "listingUrl": "https://en.mgmchinaholdings.com/media-releases",
@@ -25,6 +20,19 @@
   ],
   "articles": [
     {
+      "title": "SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign",
+      "url": "https://www.sjmholdings.com/resources/images/uploads/2026-12-16-06-55-25.pdf",
+      "posted": "2026-12-15",
+      "rawDate": "15 Dec 2026",
+      "hotelGroup": "SJM",
+      "sourceName": "SJM Holdings",
+      "sourceDomain": "sjmholdings.com",
+      "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
+      "kind": "good-news",
+      "summary": "SJM donated MOP 700,000 to Tung Sin Tong’s annual fundraising campaign to support the organisation’s charitable and social welfare programmes across Macau. The cheque presentation was held at Grand Lisboa Macau.",
+      "rank": 1
+    },
+    {
       "title": "MGM Wins Eight Gold Pins and Tops MORS Competition for Second Consecutive Year",
       "url": "https://en.mgmchinaholdings.com/media-releases?item=888",
       "posted": "2026-12-11",
@@ -35,7 +43,7 @@
       "sourceUrl": "https://en.mgmchinaholdings.com/media-releases",
       "kind": "award",
       "summary": "MGM secured eight Gold Pins at the 2026 Macao Occupational Skills Recognition System (MORS) Gold Pin Competition, topping all participating organisations for the second consecutive year. Sixty-nine MGM team members competed across all 12 categories, with wins in Pastry Chef, Tea Master, Western Chef, Front Desk Agent / Customer Relations Officer, Room Attendant and Chinese Chef (Cantonese Cuisine).",
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "Melco’s Nüwa Macau recognized among Forbes Travel Guide’s 2026 Hotel Icons",
@@ -48,7 +56,7 @@
       "sourceUrl": "https://ir.melco-resorts.com/press-releases",
       "kind": "award",
       "summary": "Nüwa at City of Dreams, Macau has been named among Forbes Travel Guide’s 2026 Hotel Icons, honouring more than a decade of Five-Star excellence across accommodation, dining and spa. Melco says the listing reflects the culture of service excellence that defines the group.",
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "Wynn Supports Tung Sin Tong's Annual Fundraising Campaign for the 21st Consecutive Year",
@@ -61,7 +69,7 @@
       "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
       "kind": "good-news",
       "summary": "Wynn donated MOP 600,000 plus MOP 180,000 in proceeds from the “Prosperity Marinated Chicken” charity dish to Tung Sin Tong’s annual fundraising campaign, marking 21 consecutive years of support. A cheque presentation was held on 4 December at Wynn Palace.",
-      "rank": 3
+      "rank": 4
     }
   ]
 }
