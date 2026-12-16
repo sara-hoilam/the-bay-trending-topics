@@ -174,6 +174,19 @@
       "highlighted": false
     },
     {
+      "title": "Auspicious Bronzes — Shenzhen Museum Bronze Exhibition",
+      "start": "2025-09-27",
+      "end": "2027-12-31",
+      "region": "shenzhen",
+      "location": "Shenzhen Museum (Ancient Art), Tongxin Road",
+      "url": "https://www.shenzhenmuseum.com/exhlist",
+      "sourceDomain": "shenzhenmuseum.com",
+      "dateNote": "Ongoing",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
       "title": "Heavenly Horses — Hong Kong Palace Museum",
       "start": "2026-03-20",
       "end": "2027-03-17",
@@ -1907,6 +1920,32 @@
       "highlighted": false
     },
     {
+      "title": "Island Exploration: Roaming Coloane",
+      "start": "2026-12-12",
+      "end": "2026-12-27",
+      "region": "macao",
+      "location": "Jardim Ramalho Eanes",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
+    },
+    {
+      "title": "Taste the Streets: Urban Awakening (Winter Special)",
+      "start": "2026-12-12",
+      "end": "2026-12-13",
+      "region": "macao",
+      "location": "Largo do Pagode da Barra",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 0,
+      "highlighted": false
+    },
+    {
       "title": "Ming and Qing masterpieces on view at Sky Museum",
       "start": "2026-12-14",
       "end": "2027-02-12",
@@ -1950,7 +1989,7 @@
       "end": "2026-12-20",
       "region": "hk",
       "location": "The Box, Freespace, West Kowloon",
-      "url": "https://www.westk.hk/en/whats-on",
+      "url": "https://www.westk.hk/en/event/hong-kong-best-dance-crew",
       "sourceDomain": "westk.hk",
       "sourceCategory": "Lifestyle",
       "highlightScore": 12,
@@ -2128,6 +2167,32 @@
       "end": "2026-12-20",
       "region": "macao",
       "location": "Grand Lisboa Palace Resort Macau",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 0,
+      "highlighted": false
+    },
+    {
+      "title": "Marvelous Macao",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "region": "macao",
+      "location": "Dom Pedro V Theatre",
+      "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
+      "sourceDomain": "macaotourism.gov.mo",
+      "featured": false,
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 0,
+      "highlighted": false
+    },
+    {
+      "title": "Following the Sea Breeze – Lai Chi Vun Community Placemaking & Slow Walking Experience",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "region": "macao",
+      "location": "Chapel of St. Francis Xavier",
       "url": "https://www.macaotourism.gov.mo/en/events/whatson?month=202612",
       "sourceDomain": "macaotourism.gov.mo",
       "featured": false,
@@ -2605,18 +2670,6 @@
       "highlighted": false
     },
     {
-      "title": "InnoEX 2027 (HKCEC)",
-      "start": "2027-04-13",
-      "end": "2027-04-16",
-      "region": "hk",
-      "location": "Guangdong 9 cities,Nansha New Area,Other Mainland cities,Qianhai Shekou,Hengqin New Area",
-      "url": "https://www.hktdc.com/event/innoex",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
-      "highlighted": false
-    },
-    {
       "title": "HKTDC Hong Kong Electronics Fair (Spring Edition) 2027 (HKCEC)",
       "start": "2027-04-13",
       "end": "2027-04-16",
@@ -2627,6 +2680,18 @@
       "sourceCategory": "Lifestyle",
       "highlightScore": 26,
       "highlighted": true
+    },
+    {
+      "title": "InnoEX 2027 (HKCEC)",
+      "start": "2027-04-13",
+      "end": "2027-04-16",
+      "region": "hk",
+      "location": "Guangdong 9 cities,Nansha New Area,Other Mainland cities,Qianhai Shekou,Hengqin New Area",
+      "url": "https://www.hktdc.com/event/innoex",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
     },
     {
       "title": "HKTDC Hong Kong International Lighting Fair (Spring Edition) 2027 (HKCEC)",
