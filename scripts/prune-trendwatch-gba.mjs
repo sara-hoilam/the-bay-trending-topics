@@ -117,6 +117,23 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (/习近平出席美国总统特朗普举行的晚宴|王毅：中美元首晚宴|中美元首晚宴|中美元首迈阿密会晤|特朗普突然结束发言|毛宁发布中美元首|中美元首达成重要共识|特朗普：美国愿向中国出口更多芯片|特朗普：不支持台湾|特朗普点名赖清德|特朗普冒雨离开|特朗普g20晚宴语出惊人|美方不支持台湾地区领导人|中方回应巴西拒绝联署g20|g20经贸合作|中方回应中日领导人在g20|多国政要现场边吃|从深圳到迈阿密|习近平出席g20|g20会场|g20晚宴|唐納·川普|唐纳·川普|^g20$|中国农产品进口的g20|g20合影|特朗普要求g20|普京：俄罗斯已准备好实现和平|高市早苗|特朗普没时间与高市|特朗普海湖庄园设g20|一图了解g20|习近平迈阿密/i.test(t))
+      return "cluster:xi-trump-miami-dinner-dec16";
+    if (/微信崩了/i.test(t)) return "cluster:wechat-outage-dec16";
+    if (/民航局回应.?充电宝|新国标充电宝|充电宝新国标/i.test(t))
+      return "cluster:powerbank-3c-dec16";
+    if (/个人养老金/i.test(t)) return "cluster:personal-pension-dec16";
+    if (/seedance/i.test(t)) return "cluster:seedance-26-dec16";
+    if (/梁汝波|字节视频生成token|字节大模型业务arr|字节跳动ceo梁汝波|字节30美元旧芯片|字节预告seedance/i.test(t))
+      return "cluster:bytedance-liang-rabo-dec16";
+    if (/^doomsday$|復仇者聯盟5|复联5|avengers doomsday|^dr doom$/i.test(t))
+      return "cluster:avengers-doomsday-dec16";
+    if (/openai估值/i.test(t)) return "cluster:openai-valuation-dec16";
+    if (/法拍房/i.test(t)) return "cluster:foreclosure-homes-dec16";
+    if (/电脑价格|游戏本涨价|笔记本电脑价格|内存疯涨|明年电脑价格/i.test(t))
+      return "cluster:pc-price-surge-dec16";
+    if (/^司機$|^司机$/i.test(t)) return "cluster:taipo-road-crash-dec15";
+    if (/高市被提醒想想蘑菇云/i.test(t)) return "cluster:takaichi-nuclear-dec16";
     if (/从深圳到迈阿密|习近平出席g20|g20会场|g20晚宴|唐納·川普|唐纳·川普|^g20$|中国农产品进口的g20|g20合影|特朗普要求g20|普京：俄罗斯已准备好实现和平|高市早苗|特朗普没时间与高市|特朗普海湖庄园设g20|一图了解g20|习近平迈阿密/i.test(t))
       return "cluster:g20-miami-dec15";
     if (/ios\s*27\.3|你升级ios27\.3|苹果国行ai|国行iphone地震预警|ios27\.3更新包/i.test(t))
