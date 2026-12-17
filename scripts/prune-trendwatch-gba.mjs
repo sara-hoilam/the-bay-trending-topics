@@ -117,14 +117,39 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
-    if (/习近平出席美国总统特朗普举行的晚宴|王毅：中美元首晚宴|中美元首晚宴|中美元首迈阿密会晤|特朗普突然结束发言|毛宁发布中美元首|中美元首达成重要共识|特朗普：美国愿向中国出口更多芯片|特朗普：不支持台湾|特朗普点名赖清德|特朗普冒雨离开|特朗普g20晚宴语出惊人|美方不支持台湾地区领导人|中方回应巴西拒绝联署g20|g20经贸合作|中方回应中日领导人在g20|多国政要现场边吃|从深圳到迈阿密|习近平出席g20|g20会场|g20晚宴|唐納·川普|唐纳·川普|^g20$|中国农产品进口的g20|g20合影|特朗普要求g20|普京：俄罗斯已准备好实现和平|高市早苗|特朗普没时间与高市|特朗普海湖庄园设g20|一图了解g20|习近平迈阿密/i.test(t))
+    if (/习近平圆满结束出席g20|共享中国机遇|习近平出席美国总统特朗普举行的晚宴|王毅：中美元首晚宴|中美元首晚宴|中美元首迈阿密会晤|特朗普突然结束发言|毛宁发布中美元首|中美元首达成重要共识|特朗普：美国愿向中国出口更多芯片|特朗普：不支持台湾|特朗普点名赖清德|特朗普点名棒打|特朗普冒雨离开|特朗普g20晚宴语出惊人|特朗普g20散场前突然|美方不支持台湾地区领导人|中方回应巴西拒绝联署g20|g20经贸合作|中方回应中日领导人在g20|多国政要现场边吃|从深圳到迈阿密|习近平出席g20|g20会场|g20晚宴|唐納·川普|唐纳·川普|^g20$|中国农产品进口的g20|g20合影|特朗普要求g20|普京：俄罗斯已准备好实现和平|高市早苗|特朗普没时间与高市|特朗普没叫高市|高市热盼的35分钟|特朗普海湖庄园设g20|一图了解g20|习近平迈阿密/i.test(t))
       return "cluster:xi-trump-miami-dinner-dec16";
+    if (/全国统一大市场/i.test(t)) return "cluster:unified-national-market-dec17";
+    if (/羊年春晚|绵绵吉祥|央视春晚主题/i.test(t)) return "cluster:cctv-gala-2027-dec17";
+    if (/算力要吃掉8个三峡|到2030年全国算力/i.test(t)) return "cluster:compute-power-grid-dec17";
+    if (/史上最强厄尔尼诺|雨雪冰冻来袭|全国将进入冷冻期|国家级低温心脑血管/i.test(t))
+      return "cluster:elnino-freeze-dec17";
+    if (/啟德智慧綠色集體運輸|綠色智軌|启德智慧绿色/i.test(t))
+      return "cluster:kai-tak-art-dec17";
+    if (/利物浦對伯恩茅斯|liverpool vs bournemouth/i.test(t))
+      return "cluster:liv-bou-efl-dec17";
+    if (/吴克群、明道|吴克群、明道等遭威胁/i.test(t))
+      return "cluster:tao-taiwan-artists-dec17";
+    if (/AI递归自我改进|预计AI变革性影响科学研究|明年AI带来的冲击感/i.test(t))
+      return "cluster:anthropic-rsi-dec17";
+    if (/中兴通讯拟向长鑫香港/i.test(t)) return "cluster:zte-cxmt-hk-dec17";
+    if (/^honor$/i.test(t)) return "cluster:honor-phones-hk-dec17";
+    if (/^老年$|^老人院$|^心臟$/i.test(t)) return "cluster:hk-elderly-health-dec17";
+    if (/^定期存款$/i.test(t)) return "cluster:hk-time-deposits-dec17";
+    if (/^housing$/i.test(t)) return "cluster:hk-housing-dec17";
+    if (/^赛马$|^潘頓$/i.test(t)) return "cluster:hk-racing-dec17";
+    if (/两只A股提前锁定退市/i.test(t)) return "cluster:ashares-delist-dec17";
+    if (/中央多部门集中增设省部级新闻发言人/i.test(t))
+      return "cluster:ministry-spokespeople-dec17";
+    if (/海底捞奖励一线员工/i.test(t)) return "cluster:haidilao-gold-dec17";
+    if (/特朗普：若美不卖 中国很快能造好芯片/i.test(t))
+      return "cluster:trump-china-chips-dec17";
     if (/微信崩了/i.test(t)) return "cluster:wechat-outage-dec16";
-    if (/民航局回应.?充电宝|新国标充电宝|充电宝新国标/i.test(t))
+    if (/民航局回应.?充电宝|新国标充电宝|充电宝新国标|被机场拦下的充电宝|人民日报评充电宝|充电宝1年半3个新规/i.test(t))
       return "cluster:powerbank-3c-dec16";
     if (/个人养老金/i.test(t)) return "cluster:personal-pension-dec16";
     if (/seedance/i.test(t)) return "cluster:seedance-26-dec16";
-    if (/梁汝波|字节视频生成token|字节大模型业务arr|字节跳动ceo梁汝波|字节30美元旧芯片|字节预告seedance/i.test(t))
+    if (/梁汝波|字节视频生成token|字节大模型业务arr|字节跳动ceo梁汝波|字节30美元旧芯片|字节预告seedance|字节高性能算力/i.test(t))
       return "cluster:bytedance-liang-rabo-dec16";
     if (/^doomsday$|復仇者聯盟5|复联5|avengers doomsday|^dr doom$/i.test(t))
       return "cluster:avengers-doomsday-dec16";
@@ -161,7 +186,7 @@ function pruneData(data) {
       return "cluster:powerbank-3c-dec15";
     if (/养老“钱袋子”|养老.?钱袋子|提高养老金|向待遇较低群体倾斜/i.test(t))
       return "cluster:pension-raise-dec15";
-    if (/会宁|甘肃.*5\.8|甘肃.*地震|习近平对甘肃|救援力量赶赴震区|紧急拨付1\.4亿|地震预警信息|拦停在途列车|拦停列车|会宁未来三天|甘肃6380间|各方物资持续运抵会宁/i.test(t))
+    if (/会宁|甘肃.*5\.8|甘肃.*地震|习近平对甘肃|救援力量赶赴震区|紧急拨付1\.4亿|地震预警信息|拦停在途列车|拦停列车|会宁未来三天|甘肃6380间|各方物资持续运抵会宁|多部门向甘肃调拨1000套救灾板房/i.test(t))
       return "cluster:gansu-huining-quake-dec14";
     if (/消费税|应税消费品征收/i.test(t))
       return "cluster:consumption-tax-dec14";
@@ -181,7 +206,7 @@ function pruneData(data) {
       return "cluster:wtt-rankings-dec14";
     if (/跨界车企退出|贾跃亭|法拉第未来|恒大汽车正式告别港股|恒大汽车/i.test(t))
       return "cluster:ev-crossover-exit-dec14";
-    if (/gpt-?6\.3|gpt6\.3|chatgpt6\.3/i.test(t))
+    if (/gpt-?6\.3|gpt6\.3|chatgpt6\.3|马赛克已经挡不住gpt|astra还原文字马赛克/i.test(t))
       return "cluster:gpt63-dec14";
     if (/甘比|霍啟仁|霍启仁|霍啟山|霍启山|娜然|朱玲玲|郭晶晶霍启刚/i.test(t))
       return "cluster:fok-wedding-dec14";
