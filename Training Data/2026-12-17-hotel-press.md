@@ -5,7 +5,7 @@ SJM (1):
 
 1. **SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign** — SJM Holdings
 https://www.sjmholdings.com/resources/images/uploads/2026-12-16-06-55-25.pdf
-SJM Resorts donated MOP 700,000 to Tung Sin Tong’s annual fundraising campaign to support the organisation’s charitable and social welfare programmes, benefiting people in need across Macau. The cheque presentation ceremony was held at Grand Lisboa Macau.
+SJM press: SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign.
 
 MGM China (1):
 
@@ -23,4 +23,5 @@ Wynn (1):
 
 4. **Wynn Supports Tung Sin Tong's Annual Fundraising Campaign for the 21st Consecutive Year** — Wynn Macau Newsroom
 https://www.newsroom.wynnresorts.com/en/wynnmacau/wm-pressreleases/wynn-supports-tung-sin-tong-s-annual-fundraising-campaign-for-the-21st-consecutive-year/s/2fbe9123-9663-40a1-b319-8e798c46febe
-Wynn donated MOP 600,000 along with MOP 180,000 in proceeds from the “Prosperity Marinated Chicken” charity dish to Tung Sin Tong’s annual fundraising campaign, marking 21 consecutive years of support. The cheque presentation ceremony was held at Wynn Palace on 4 December.
+Macao, December 4, 2026 – Wynn is committed to supporting the community through close partnerships with local charitable organizations. This year, to support Tung Sin Tong's annual fundraising...
+
