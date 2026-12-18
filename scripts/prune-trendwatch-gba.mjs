@@ -117,6 +117,64 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (/习近平主席的g20峰会时间|为世界经济开辟更广阔的发展空间|日本最害怕的事还是来了|卢拉解释巴西拒签g20|习近平圆满结束出席g20/i.test(t))
+      return "cluster:xi-g20-miami-dec18";
+    if (/霍启刚|霍震霆.*港奥委会|霍震霆卸任港奥委会|接棒霍震霆/i.test(t))
+      return "cluster:fok-hkoc-dec18";
+    if (/英伟达暴涨|英伟达新商业模式|英伟达市值大增/i.test(t))
+      return "cluster:nvidia-rally-dec18";
+    if (/苹果收紧apple账户|苹果大陆账号换区/i.test(t))
+      return "cluster:apple-account-cn-dec18";
+    if (/今天夜间将迎降雪|两轮强雨雪|史上最强厄尔尼诺|全国将进入冷冻期/i.test(t))
+      return "cluster:china-snow-freeze-dec18";
+    if (/^天氣$|^weather$|^冬至$|^冬季$/i.test(t))
+      return "cluster:hk-weather-solstice-dec18";
+    if (/元旦假期首日火车票/i.test(t))
+      return "cluster:nye-rail-tickets-dec18";
+    if (/高中生军训14天|大学生军训21天/i.test(t))
+      return "cluster:student-military-training-dec18";
+    if (/以色列间谍软件公司用ai攻破微信|打码聊天记录不安全|gpt6\.3astra|gpt6\.3打码/i.test(t))
+      return "cluster:wechat-gpt-mosaic-dec18";
+    if (/每次拆一根内存条|电脑能修就不换|超5000万部新手机或用二手芯片|新手机二手存储|数码产品价格飙升/i.test(t))
+      return "cluster:dram-shortage-dec18";
+    if (/声称捐百万实为一毛|自称捐款100万实际捐0\.1/i.test(t))
+      return "cluster:fake-donation-dec18";
+    if (/字节tiktok被欧盟罚|tiktok强烈反对欧委会罚款/i.test(t))
+      return "cluster:tiktok-eu-fine-dec18";
+    if (/智驾免费将成历史|智驾现阶段该不该收费|智驾开始收费/i.test(t))
+      return "cluster:adas-paid-dec18";
+    if (/美国四州起诉openai|openai硬件设备延期/i.test(t))
+      return "cluster:openai-us-states-dec18";
+    if (/deepseek投资一家新成立公司/i.test(t))
+      return "cluster:deepseek-newco-dec18";
+    if (/美国将向中国出售h200/i.test(t))
+      return "cluster:h200-china-sales-dec18";
+    if (/美光科技业绩|美光将回购|美光q1/i.test(t))
+      return "cluster:micron-earnings-dec18";
+    if (/宇树科技35亿买理财/i.test(t))
+      return "cluster:unitree-wm-dec18";
+    if (/巴西网友震惊满街比亚迪|比亚迪在英国起诉捷豹路虎/i.test(t))
+      return "cluster:byd-global-dec18";
+    if (/翱然|房協居屋/i.test(t))
+      return "cluster:hkhs-ngo-yin-dec18";
+    if (/^赛马$|^香港赛马会$|^梁家俊$/i.test(t))
+      return "cluster:hkjc-racing-dec18";
+    if (/六合彩/i.test(t))
+      return "cluster:mark-six-dec18";
+    if (/聖誕鐘買滙豐/i.test(t))
+      return "cluster:hsbc-xmas-bell-dec18";
+    if (/女子被领导叫乖宝/i.test(t))
+      return "cluster:guaibao-workplace-dec18";
+    if (/中国公民在智利遭|一名中国公民在智利/i.test(t))
+      return "cluster:chile-shooting-dec18";
+    if (/中国留学生死亡数月|死亡数月留学生/i.test(t))
+      return "cluster:uk-student-death-dec18";
+    if (/快手下架3740|人民日报评快手被查罚|幽灵外卖/i.test(t))
+      return "cluster:kuaishou-food-dec18";
+    if (/mrna癌症疫苗|moderna大涨|moderna盘前/i.test(t))
+      return "cluster:moderna-mrna-dec18";
+    if (/充电宝新国标|实探新国标充电宝|充电宝容量不是越大越好/i.test(t))
+      return "cluster:powerbank-3c-dec18";
     if (/习近平圆满结束出席g20|共享中国机遇|习近平出席美国总统特朗普举行的晚宴|王毅：中美元首晚宴|中美元首晚宴|中美元首迈阿密会晤|特朗普突然结束发言|毛宁发布中美元首|中美元首达成重要共识|特朗普：美国愿向中国出口更多芯片|特朗普：不支持台湾|特朗普点名赖清德|特朗普点名棒打|特朗普冒雨离开|特朗普g20晚宴语出惊人|特朗普g20散场前突然|美方不支持台湾地区领导人|中方回应巴西拒绝联署g20|g20经贸合作|中方回应中日领导人在g20|多国政要现场边吃|从深圳到迈阿密|习近平出席g20|g20会场|g20晚宴|唐納·川普|唐纳·川普|^g20$|中国农产品进口的g20|g20合影|特朗普要求g20|普京：俄罗斯已准备好实现和平|高市早苗|特朗普没时间与高市|特朗普没叫高市|高市热盼的35分钟|特朗普海湖庄园设g20|一图了解g20|习近平迈阿密/i.test(t))
       return "cluster:xi-trump-miami-dinner-dec16";
     if (/全国统一大市场/i.test(t)) return "cluster:unified-national-market-dec17";
