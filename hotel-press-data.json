@@ -1,17 +1,12 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
-  "updatedAt": "2026-12-17",
-  "refreshedAt": "2026-12-17T11:38:28+08:00",
+  "updatedAt": "2026-12-18",
+  "refreshedAt": "2026-12-18T10:19:16+08:00",
   "windowDays": 14,
-  "windowStart": "2026-12-03",
-  "windowEnd": "2026-12-17",
-  "count": 4,
+  "windowStart": "2026-12-04",
+  "windowEnd": "2026-12-18",
+  "count": 5,
   "sourceErrors": [
-    {
-      "domain": "ir.melco-resorts.com",
-      "listingUrl": "https://ir.melco-resorts.com/press-releases",
-      "error": "The operation was aborted due to timeout"
-    },
     {
       "domain": "en.mgmchinaholdings.com",
       "listingUrl": "https://en.mgmchinaholdings.com/media-releases",
@@ -25,6 +20,19 @@
   ],
   "articles": [
     {
+      "title": "Wynn Once Again Garners Two Honors in Macao Convention and Exhibition Commendation Awards",
+      "url": "https://www.newsroom.wynnresorts.com/en/wynnmacau/wm-pressreleases/wynn-once-again-garners-two-honors-in-macao-convention-and-exhibition-commendation-awards/s/e53368ea-050e-43fc-ab39-f2c7196ade51",
+      "posted": "2026-12-17",
+      "rawDate": "17 Dec 2026",
+      "hotelGroup": "Wynn",
+      "sourceName": "Wynn Macau Newsroom",
+      "sourceDomain": "newsroom.wynnresorts.com",
+      "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
+      "kind": "award",
+      "summary": "The 2026 ATD x Wynn Asia Leadership Summit, co-organized by Wynn and the Association for Talent Development, received the Brand Convention Award at the Macao Convention and Exhibition Commendation Awards. Lolita Gao, Executive Director of Convention Services & Catering Sales of Wynn Macau and Wynn Palace, won the Excellence in Leadership Award.",
+      "rank": 1
+    },
+    {
       "title": "SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign",
       "url": "https://www.sjmholdings.com/resources/images/uploads/2026-12-16-06-55-25.pdf",
       "posted": "2026-12-15",
@@ -34,8 +42,8 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM press: SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign.",
-      "rank": 1
+      "summary": "SJM Resorts donated MOP 700,000 to Tung Sin Tong’s annual fundraising campaign to support the organisation’s charitable and social welfare programmes in Macau. The cheque presentation was held at Grand Lisboa Macau.",
+      "rank": 2
     },
     {
       "title": "MGM Wins Eight Gold Pins and Tops MORS Competition for Second Consecutive Year",
@@ -48,7 +56,7 @@
       "sourceUrl": "https://en.mgmchinaholdings.com/media-releases",
       "kind": "award",
       "summary": "MGM secured eight Gold Pins at the 2026 Macao Occupational Skills Recognition System (MORS) Gold Pin Competition, topping all participating organisations for the second consecutive year. Sixty-nine MGM team members competed across all 12 categories, with wins in Pastry Chef, Tea Master, Western Chef, Front Desk Agent / Customer Relations Officer, Room Attendant and Chinese Chef (Cantonese Cuisine).",
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "Melco’s Nüwa Macau recognized among Forbes Travel Guide’s 2026 Hotel Icons",
@@ -60,8 +68,8 @@
       "sourceDomain": "ir.melco-resorts.com",
       "sourceUrl": "https://ir.melco-resorts.com/press-releases",
       "kind": "award",
-      "summary": "Melco Resorts & Entertainment announced that Nüwa at City of Dreams, Macau has been named among Forbes Travel Guide’s 2026 Hotel Icons. The recognition honors the property’s sustained Five-Star excellence across its accommodation, dining and spa offerings for more than a decade.",
-      "rank": 3
+      "summary": "Nüwa at City of Dreams, Macau has been named among Forbes Travel Guide’s 2026 Hotel Icons. The recognition honors the property’s sustained Five-Star excellence across its accommodation, dining and spa offerings for more than a decade.",
+      "rank": 4
     },
     {
       "title": "Wynn Supports Tung Sin Tong's Annual Fundraising Campaign for the 21st Consecutive Year",
@@ -73,8 +81,8 @@
       "sourceDomain": "newsroom.wynnresorts.com",
       "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
       "kind": "good-news",
-      "summary": "Macao, December 4, 2026 – Wynn is committed to supporting the community through close partnerships with local charitable organizations. This year, to support Tung Sin Tong's annual fundraising...",
-      "rank": 4
+      "summary": "Wynn donated MOP 600,000 plus MOP 180,000 in proceeds from the “Prosperity Marinated Chicken” charity dish to Tung Sin Tong’s annual fundraising campaign, marking 21 consecutive years of support. The donation will aid the charity’s work with underprivileged people across Macao.",
+      "rank": 5
     }
   ]
 }
