@@ -1,21 +1,21 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
-  "updatedAt": "2026-12-18",
-  "refreshedAt": "2026-12-18T10:23:58+08:00",
+  "updatedAt": "2026-12-19",
+  "refreshedAt": "2026-12-19T10:19:59+08:00",
   "windowDays": 14,
-  "windowStart": "2026-12-04",
-  "windowEnd": "2026-12-18",
-  "count": 5,
+  "windowStart": "2026-12-05",
+  "windowEnd": "2026-12-19",
+  "count": 4,
   "sourceErrors": [
-    {
-      "domain": "ir.melco-resorts.com",
-      "listingUrl": "https://ir.melco-resorts.com/press-releases",
-      "error": "The operation was aborted due to timeout"
-    },
     {
       "domain": "en.mgmchinaholdings.com",
       "listingUrl": "https://en.mgmchinaholdings.com/media-releases",
       "error": "HTTP 403 for https://en.mgmchinaholdings.com/media-releases"
+    },
+    {
+      "domain": "en.sandsresortsmacao.com",
+      "listingUrl": "https://en.sandsresortsmacao.com/sands-lifestyle/press-release.html",
+      "error": "HTTP 405 for https://en.sandsresortsmacao.com/sands-lifestyle/press-release.html"
     },
     {
       "domain": "shangri-la.com",
@@ -47,7 +47,7 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM press: SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign.",
+      "summary": "SJM donated MOP 700,000 to Tung Sin Tong’s annual fundraising campaign to support the organisation’s charitable and social welfare programmes. Managing Director Daisy Ho and Director Angela Leong presented the cheque at Grand Lisboa Macau.",
       "rank": 2
     },
     {
@@ -75,19 +75,6 @@
       "kind": "award",
       "summary": "Nüwa at City of Dreams, Macau has been named among Forbes Travel Guide’s 2026 Hotel Icons. The recognition honors the property’s sustained Five-Star excellence across its accommodation, dining and spa offerings for more than a decade.",
       "rank": 4
-    },
-    {
-      "title": "Wynn Supports Tung Sin Tong's Annual Fundraising Campaign for the 21st Consecutive Year",
-      "url": "https://www.newsroom.wynnresorts.com/en/wynnmacau/wm-pressreleases/wynn-supports-tung-sin-tong-s-annual-fundraising-campaign-for-the-21st-consecutive-year/s/2fbe9123-9663-40a1-b319-8e798c46febe",
-      "posted": "2026-12-04",
-      "rawDate": "04 Dec 2026",
-      "hotelGroup": "Wynn",
-      "sourceName": "Wynn Macau Newsroom",
-      "sourceDomain": "newsroom.wynnresorts.com",
-      "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
-      "kind": "good-news",
-      "summary": "Wynn donated MOP 600,000 plus MOP 180,000 in proceeds from the “Prosperity Marinated Chicken” charity dish to Tung Sin Tong’s annual fundraising campaign, marking 21 consecutive years of support. The donation will aid the charity’s work with underprivileged people across Macao.",
-      "rank": 5
     }
   ]
 }
