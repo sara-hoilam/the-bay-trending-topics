@@ -1,12 +1,12 @@
 {
   "generatedFrom": "source-links-data.json (New Hotels)",
   "scope": "Asia and Portugal only",
-  "updatedAt": "2026-12-18",
-  "refreshedAt": "2026-12-18T10:22:32+08:00",
+  "updatedAt": "2026-12-19",
+  "refreshedAt": "2026-12-19T10:23:08+08:00",
   "windowMonths": 6,
-  "windowStart": "2026-06-18",
-  "windowEnd": "2027-06-19",
-  "count": 146,
+  "windowStart": "2026-06-19",
+  "windowEnd": "2027-06-20",
+  "count": 148,
   "countries": [
     "Bangladesh",
     "China",
@@ -1665,6 +1665,23 @@
       "sourceName": "The Opening List"
     },
     {
+      "name": "Sofitel Cebu City",
+      "location": "Cebu City, Philippines",
+      "country": "Philippines",
+      "region": "asia",
+      "hotelGroup": "Sofitel",
+      "stars": 5,
+      "websiteUrl": null,
+      "openDate": null,
+      "openDateLabel": "Q1 2027",
+      "openDatePrecision": "month",
+      "openDateSort": "2027-01-15",
+      "status": "upcoming",
+      "sourceDomain": "theopeninglist.com",
+      "sourceUrl": "https://theopeninglist.com/hotels/sofitel-cebu-city",
+      "sourceName": "The Opening List"
+    },
+    {
       "name": "The Almer Porto Alegre",
       "location": "Porto Alegre, Portugal",
       "country": "Portugal",
@@ -1713,6 +1730,23 @@
       "status": "upcoming",
       "sourceDomain": "theopeninglist.com",
       "sourceUrl": "https://theopeninglist.com/hotels/the-leela-jaisalmer",
+      "sourceName": "The Opening List"
+    },
+    {
+      "name": "The Lind Coron",
+      "location": "Coron, Philippines",
+      "country": "Philippines",
+      "region": "asia",
+      "hotelGroup": "Independent",
+      "stars": null,
+      "websiteUrl": null,
+      "openDate": null,
+      "openDateLabel": "Q1 2027",
+      "openDatePrecision": "month",
+      "openDateSort": "2027-01-15",
+      "status": "upcoming",
+      "sourceDomain": "theopeninglist.com",
+      "sourceUrl": "https://theopeninglist.com/hotels/the-lind-coron",
       "sourceName": "The Opening List"
     },
     {
