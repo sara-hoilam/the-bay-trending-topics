@@ -117,6 +117,24 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (/尊界|江淮汽车|江淮：召回|江淮汽车道歉|江淮汽车回应|江淮汽车召回|材料不是尊界|懂车帝/i.test(t))
+      return "cluster:luxeed-v800-recall-dec19";
+    if (/三农|中央农村工作会议|习近平总书记心系乡村全面振兴|为各国人民谋福祉的历史担当/i.test(t))
+      return "cluster:rural-work-conference-dec19";
+    if (/外交部连发4个严重|安保三文件|韩国向日本|日本民众集会反对修订/i.test(t))
+      return "cluster:japan-security-docs-dec19";
+    if (/^考研$|考研时间|2027考研|本研倒挂|大多数985高校已本研倒挂/i.test(t))
+      return "cluster:kaoyan-2027-dec19";
+    if (/北海道地震|北海道7\.2|日本北海道7\.2|日本7\.2级地震|日本地震画面/i.test(t))
+      return "cluster:hokkaido-quake-dec19";
+    if (/gemini helium|谷歌发布新模型gemini|谷歌新模型卷性价比/i.test(t))
+      return "cluster:gemini-helium-dec19";
+    if (/明年5000万部新手机用二手内存|笔记本电脑最高涨价5成|三星有望赢回dram/i.test(t))
+      return "cluster:dram-shortage-dec19";
+    if (/多省将迎今冬最强暴雪|大风\+冰冻\+低温\+暴雪|四预警齐发|鹅毛大雪/i.test(t))
+      return "cluster:china-blizzard-dec19";
+    if (/^赛马$|^香港赛马会$|^梁家俊$|奧璇璧/i.test(t))
+      return "cluster:hkjc-racing-dec19";
     if (/习近平主席的g20峰会时间|为世界经济开辟更广阔的发展空间|日本最害怕的事还是来了|卢拉解释巴西拒签g20|习近平圆满结束出席g20/i.test(t))
       return "cluster:xi-g20-miami-dec18";
     if (/霍启刚|霍震霆.*港奥委会|霍震霆卸任港奥委会|接棒霍震霆/i.test(t))
