@@ -1,12 +1,12 @@
 {
   "generatedFrom": "source-links-data.json (New Hotels)",
   "scope": "Asia and Portugal only",
-  "updatedAt": "2026-12-19",
-  "refreshedAt": "2026-12-19T10:23:08+08:00",
+  "updatedAt": "2026-12-20",
+  "refreshedAt": "2026-12-20T10:25:20+08:00",
   "windowMonths": 6,
-  "windowStart": "2026-06-19",
-  "windowEnd": "2027-06-20",
-  "count": 148,
+  "windowStart": "2026-06-20",
+  "windowEnd": "2027-06-21",
+  "count": 151,
   "countries": [
     "Bangladesh",
     "China",
@@ -1529,6 +1529,23 @@
       "sourceName": "The Opening List"
     },
     {
+      "name": "Balak, a Banyan Tree Escape",
+      "location": "Indonesia",
+      "country": "Indonesia",
+      "region": "asia",
+      "hotelGroup": "Banyan Tree",
+      "stars": 5,
+      "websiteUrl": null,
+      "openDate": null,
+      "openDateLabel": "Q1 2027",
+      "openDatePrecision": "month",
+      "openDateSort": "2027-01-15",
+      "status": "upcoming",
+      "sourceDomain": "theopeninglist.com",
+      "sourceUrl": "https://theopeninglist.com/hotels/balak-banyan-tree-escape",
+      "sourceName": "The Opening List"
+    },
+    {
       "name": "Conrad Bangkok Sukhumvit Queen's Park",
       "location": "Bangkok, Thailand",
       "country": "Thailand",
@@ -2056,6 +2073,23 @@
       "sourceName": "The Opening List"
     },
     {
+      "name": "Six Senses Bali",
+      "location": "Bali, Indonesia",
+      "country": "Indonesia",
+      "region": "asia",
+      "hotelGroup": "Six Senses",
+      "stars": 5,
+      "websiteUrl": null,
+      "openDate": null,
+      "openDateLabel": "Q1 2027",
+      "openDatePrecision": "month",
+      "openDateSort": "2027-02-15",
+      "status": "upcoming",
+      "sourceDomain": "theopeninglist.com",
+      "sourceUrl": "https://theopeninglist.com/hotels/six-senses-bali",
+      "sourceName": "The Opening List"
+    },
+    {
       "name": "Songtei Kyoto",
       "location": "Kyoto, Japan",
       "country": "Japan",
@@ -2546,6 +2580,23 @@
       "status": "upcoming",
       "sourceDomain": "theopeninglist.com",
       "sourceUrl": "https://theopeninglist.com/hotels/regent-kuala-lumpur",
+      "sourceName": "The Opening List"
+    },
+    {
+      "name": "Rignas",
+      "location": "Ladakh, India",
+      "country": "India",
+      "region": "asia",
+      "hotelGroup": "Independent",
+      "stars": 4,
+      "websiteUrl": null,
+      "openDate": null,
+      "openDateLabel": "Q2 2027",
+      "openDatePrecision": "month",
+      "openDateSort": "2027-06-15",
+      "status": "upcoming",
+      "sourceDomain": "theopeninglist.com",
+      "sourceUrl": "https://theopeninglist.com/hotels/rignas-ladakh",
       "sourceName": "The Opening List"
     }
   ]
