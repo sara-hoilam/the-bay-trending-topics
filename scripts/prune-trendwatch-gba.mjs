@@ -117,6 +117,48 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (/习近平再次同这些领导人握手交流|从深圳到迈阿密|为世界经济开辟更广阔的发展空间|中国以自身发展为世界提供新机遇/i.test(t))
+      return "cluster:xi-g20-handshake-dec20";
+    if (/特朗普并非是口误|特朗普称中国台湾|特朗普直接表态台湾属于中国|台舆论称特朗普提中国台湾|特朗普一天两次盛赞中美关系|特朗普说不卖给中国芯片相当荒唐/i.test(t))
+      return "cluster:trump-taiwan-china-dec20";
+    if (/澳门回归27周年|澳门庆回归升旗仪式/i.test(t))
+      return "cluster:macao-handover-27-dec20";
+    if (/香港寒冷天氣警告|寒冷天氣警告/i.test(t))
+      return "cluster:hk-cold-weather-warning-dec20";
+    if (/0摄氏度线都到广东|大风、低温双预警|多地最低气温较历史同期偏低/i.test(t))
+      return "cluster:gd-zero-cold-snap-dec20";
+    if (/日本地震|日本发生8级|北海道|日本上空出现大量乌鸦/i.test(t))
+      return "cluster:japan-quake-dec20";
+    if (/微信马赛克无法被AI还原/i.test(t))
+      return "cluster:wechat-mosaic-ai-dec20";
+    if (/笔记本电脑价格涨疯了|深圳商家回应笔记本电脑涨价|笔记本涨价旧电脑|存储芯片价格拐点|芯片内存涨价/i.test(t))
+      return "cluster:laptop-dram-prices-dec20";
+    if (/金价震荡下跌|金饰克价年内已暴跌/i.test(t))
+      return "cluster:gold-price-drop-dec20";
+    if (/能打败沪币的只有港币/i.test(t))
+      return "cluster:hkd-vs-sh-dec20";
+    if (/美的已经不是原来的美的了/i.test(t))
+      return "cluster:midea-market-cap-dec20";
+    if (/C919新开沪澳航线|首架空地互联版C919/i.test(t))
+      return "cluster:c919-sh-mo-dec20";
+    if (/openai astra/i.test(t))
+      return "cluster:openai-astra-dec20";
+    if (/华为昇腾2027出货目标/i.test(t))
+      return "cluster:huawei-ascend-2027-dec20";
+    if (/梁文锋投的项目/i.test(t))
+      return "cluster:liang-wenfeng-bet-dec20";
+    if (/高 市 早苗|高市早苗|中日关系|日本再开历史倒车/i.test(t))
+      return "cluster:takaichi-japan-china-dec20";
+    if (/免费的HPV疫苗/i.test(t))
+      return "cluster:hpv-vaccine-nimm-dec20";
+    if (/烂智驾不配收费|好智驾不该免费/i.test(t))
+      return "cluster:adas-paid-debate-dec20";
+    if (/耐克大中华区营收/i.test(t))
+      return "cluster:nike-china-revenue-dec20";
+    if (/利物浦對熱刺|liverpool vs spurs|^liverpool$/i.test(t))
+      return "cluster:liv-tot-dec20";
+    if (/尊界制动踏板|尊界V800|江淮就尊界|让尊界事件|尊界代步|尊界汽车发布召回|中国汽车工业协会回应尊界/i.test(t))
+      return "cluster:luxeed-v800-recall-dec20";
     if (/尊界|江淮汽车|江淮：召回|江淮汽车道歉|江淮汽车回应|江淮汽车召回|材料不是尊界|懂车帝/i.test(t))
       return "cluster:luxeed-v800-recall-dec19";
     if (/三农|中央农村工作会议|习近平总书记心系乡村全面振兴|为各国人民谋福祉的历史担当/i.test(t))
