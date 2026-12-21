@@ -117,6 +117,50 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (/聚合力 稳预期 谋共赢|我国培育壮大高质量发展增长极/i.test(t))
+      return "cluster:xi-g20-cewc-dec21";
+    if (/如何理解.“两个更好统筹”|两个更好统筹/i.test(t))
+      return "cluster:cewc-two-better-dec21";
+    if (/大帽山|香港寒冷天氣警告|寒冷天氣警告|weather tomorrow|^溫度$|明天的天氣|全国多地气温创下半年新低|大范围雨雪收尾/i.test(t))
+      return "cluster:hk-cold-taimoshan-dec21";
+    if (/兵工廠對曼聯|arsenal vs man utd|曼聯11分垫底|阿仙奴對曼聯|曼聯對阿仙奴/i.test(t))
+      return "cluster:arsenal-manutd-dec21";
+    if (/佘詩曼|佘诗曼/i.test(t))
+      return "cluster:sheh-mother-obit-dec21";
+    if (/高 市 早苗|高市早苗|中国不打第一枪|日本外务省回应高市|特朗普夫人发G20合影高市|安保三文件/i.test(t))
+      return "cluster:takaichi-japan-china-dec21";
+    if (/曹星如|蔣立昌|蒋立昌/i.test(t))
+      return "cluster:mcjin-boxing-dec21";
+    if (/利物浦對熱刺|liverpool vs spurs|^liverpool$/i.test(t))
+      return "cluster:liv-tot-dec21";
+    if (/英伟达回应anthropic|anthropic限制|英伟达两大重磅|英伟达复职黄仁勋|anthropic引众怒|“大睡理论”火到国外|大睡理论/i.test(t))
+      return "cluster:nvidia-anthropic-dec21";
+    if (/李楠.*鸿蒙|鸿蒙重写|几万美金可以重写鸿蒙|几万美元token写出鸿蒙|写代码不等于做系统/i.test(t))
+      return "cluster:linan-harmonyos-dec21";
+    if (/江淮汽车开盘跌超7%|江淮召回尊界|尊界V800|江淮汽车宣布召回/i.test(t))
+      return "cluster:jac-luxeed-recall-dec21";
+    if (/广东交警：非必要尽量不要驾车北上/i.test(t))
+      return "cluster:gd-police-hunan-ice-dec21";
+    if (/智利总统给深圳水果店/i.test(t))
+      return "cluster:chile-sz-fruit-dec21";
+    if (/筹款10万元 患者只能拿到1.5万/i.test(t))
+      return "cluster:gf-fundraising-cut-dec21";
+    if (/上海清退|上海出租车|清退网约车不合规|上海交管部门回应出租车/i.test(t))
+      return "cluster:shanghai-taxi-rules-dec21";
+    if (/金价有望涨至5000美元/i.test(t))
+      return "cluster:gold-5000-dec21";
+    if (/美星舰第16次试飞|星舰第16次试飞/i.test(t))
+      return "cluster:starship-flight16-dec21";
+    if (/商场里的新能源车快只剩华为和小米了/i.test(t))
+      return "cluster:ev-mall-stores-dec21";
+    if (/公务员等三类人员不得弹性延迟退休|一周4.5天工作制/i.test(t))
+      return "cluster:retirement-workweek-dec21";
+    if (/为什么说美国必然.“弃台”|美国必然“弃台”/i.test(t))
+      return "cluster:us-abandon-taiwan-dec21";
+    if (/人民日报谈濒死猪肉|濒死猪肉合格证/i.test(t))
+      return "cluster:pork-safety-dec21";
+    if (/直接或推动返还群众财物3132.1亿元/i.test(t))
+      return "cluster:ccdi-restitution-dec21";
     if (/习近平再次同这些领导人握手交流|从深圳到迈阿密|为世界经济开辟更广阔的发展空间|中国以自身发展为世界提供新机遇/i.test(t))
       return "cluster:xi-g20-handshake-dec20";
     if (/特朗普并非是口误|特朗普称中国台湾|特朗普直接表态台湾属于中国|台舆论称特朗普提中国台湾|特朗普一天两次盛赞中美关系|特朗普说不卖给中国芯片相当荒唐/i.test(t))
