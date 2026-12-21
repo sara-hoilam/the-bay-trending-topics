@@ -1,12 +1,12 @@
 {
   "generatedFrom": "source-links-data.json (New Hotels)",
   "scope": "Asia and Portugal only",
-  "updatedAt": "2026-12-20",
-  "refreshedAt": "2026-12-20T10:25:20+08:00",
+  "updatedAt": "2026-12-21",
+  "refreshedAt": "2026-12-21T10:13:38+08:00",
   "windowMonths": 6,
-  "windowStart": "2026-06-20",
-  "windowEnd": "2027-06-21",
-  "count": 151,
+  "windowStart": "2026-06-21",
+  "windowEnd": "2027-06-22",
+  "count": 150,
   "countries": [
     "Bangladesh",
     "China",
@@ -135,7 +135,7 @@
       "sourceName": "The Opening List"
     },
     {
-      "name": "Ando Living Comporta House",
+      "name": "Ando Living Comporta Villas",
       "location": "Comporta, Portugal",
       "country": "Portugal",
       "region": "portugal",
@@ -2257,23 +2257,6 @@
       "status": "upcoming",
       "sourceDomain": "theopeninglist.com",
       "sourceUrl": "https://theopeninglist.com/hotels/regent-sanya-haitang-bay",
-      "sourceName": "The Opening List"
-    },
-    {
-      "name": "JW Marriott Bali Ubud",
-      "location": "Bali, Indonesia",
-      "country": "Indonesia",
-      "region": "asia",
-      "hotelGroup": "JW Marriott",
-      "stars": 5,
-      "websiteUrl": null,
-      "openDate": null,
-      "openDateLabel": "Q2 2027",
-      "openDatePrecision": "month",
-      "openDateSort": "2027-04-15",
-      "status": "upcoming",
-      "sourceDomain": "theopeninglist.com",
-      "sourceUrl": "https://theopeninglist.com/hotels/jw-marriott-bali-ubud",
       "sourceName": "The Opening List"
     },
     {

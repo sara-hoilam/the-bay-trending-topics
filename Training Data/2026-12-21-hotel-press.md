@@ -11,7 +11,7 @@ SJM (1):
 
 2. **SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign** — SJM Holdings
 https://www.sjmholdings.com/resources/images/uploads/2026-12-16-06-55-25.pdf
-SJM donated MOP700,000 to Tung Sin Tong’s annual fundraising campaign to support the organisation’s charitable and social welfare programmes in Macau. Managing Director Daisy Ho and Director Angela Leong presented the cheque at Grand Lisboa Macau.
+SJM press: SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign.
 
 MGM China (1):
 
@@ -24,3 +24,4 @@ Melco (1):
 4. **Melco’s Nüwa Macau recognized among Forbes Travel Guide’s 2026 Hotel Icons** — Melco Resorts
 https://ir.melco-resorts.com/news-releases/news-release-details/melcos-nuwa-macau-recognized-among-forbes-travel-guides-2026
 Nüwa at City of Dreams, Macau has been named among Forbes Travel Guide’s 2026 Hotel Icons. The recognition honors the property’s sustained Five-Star excellence across its accommodation, dining and spa offerings for more than a decade.
+
