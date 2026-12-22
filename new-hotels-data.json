@@ -1,12 +1,12 @@
 {
   "generatedFrom": "source-links-data.json (New Hotels)",
   "scope": "Asia and Portugal only",
-  "updatedAt": "2026-12-21",
-  "refreshedAt": "2026-12-21T10:13:38+08:00",
+  "updatedAt": "2026-12-22",
+  "refreshedAt": "2026-12-22T12:06:11+08:00",
   "windowMonths": 6,
-  "windowStart": "2026-06-21",
-  "windowEnd": "2027-06-22",
-  "count": 150,
+  "windowStart": "2026-06-22",
+  "windowEnd": "2027-06-23",
+  "count": 151,
   "countries": [
     "Bangladesh",
     "China",
@@ -2257,6 +2257,23 @@
       "status": "upcoming",
       "sourceDomain": "theopeninglist.com",
       "sourceUrl": "https://theopeninglist.com/hotels/regent-sanya-haitang-bay",
+      "sourceName": "The Opening List"
+    },
+    {
+      "name": "The Osório",
+      "location": "Lisbon, Portugal",
+      "country": "Portugal",
+      "region": "portugal",
+      "hotelGroup": "Independent",
+      "stars": 4,
+      "websiteUrl": null,
+      "openDate": null,
+      "openDateLabel": "Q1 2027",
+      "openDatePrecision": "month",
+      "openDateSort": "2027-03-15",
+      "status": "upcoming",
+      "sourceDomain": "theopeninglist.com",
+      "sourceUrl": "https://theopeninglist.com/hotels/the-osorio-lisbon",
       "sourceName": "The Opening List"
     },
     {
