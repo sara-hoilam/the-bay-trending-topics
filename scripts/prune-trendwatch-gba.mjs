@@ -117,6 +117,32 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (/踏雪送暖/i.test(t))
+      return "cluster:xi-snow-visit-dec22";
+    if (/deepseek将向普通用户收费|deepseek 按量计费|deepseek按量计费不包月|ai收费包月还是按量|deepseek早已开始为商业化铺路/i.test(t))
+      return "cluster:deepseek-metered-billing-dec22";
+    if (/朗豪坊|朗豪坊斬人|旺角朗豪坊/i.test(t))
+      return "cluster:langham-place-panic-dec22";
+    if (/羅便臣道|旧山顶道|舊山頂道/i.test(t))
+      return "cluster:robinson-road-crash-dec22";
+    if (/^冬至$|冬至大如年|冬至四不做|冬至吃饺子|冬至为何|winter solstice|^solstice$/i.test(t))
+      return "cluster:winter-solstice-dec22";
+    if (/openai发布gptada|gptada|openai发布全新项目voyager/i.test(t))
+      return "cluster:openai-gptada-dec22";
+    if (/黄仁勋年终信|黄仁勋内部发文致歉|黄仁勋发表致英伟达|黄仁勋展望英伟达/i.test(t))
+      return "cluster:huang-nvidia-letter-dec22";
+    if (/金正恩：朝鲜进入应对威胁|朝鲜进入应对威胁的战备态势/i.test(t))
+      return "cluster:kim-combat-ready-dec22";
+    if (/iphone18工艺开倒车|iphone18或因工艺倒退不涨价/i.test(t))
+      return "cluster:iphone18-process-price-dec22";
+    if (/史上最严对华禁令|美众议院通过芯片管制法案/i.test(t))
+      return "cluster:us-china-chip-ban-dec22";
+    if (/更多人将有.“第二份养老金”|第二份养老金/i.test(t))
+      return "cluster:enterprise-annuity-pilot-dec22";
+    if (/^口岸$/i.test(t))
+      return "cluster:gba-checkpoint-dec22";
+    if (/超强厄尔尼诺/i.test(t))
+      return "cluster:super-elnino-dec22";
     if (/聚合力 稳预期 谋共赢|我国培育壮大高质量发展增长极/i.test(t))
       return "cluster:xi-g20-cewc-dec21";
     if (/如何理解.“两个更好统筹”|两个更好统筹/i.test(t))
