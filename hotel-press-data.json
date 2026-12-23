@@ -1,17 +1,12 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
-  "updatedAt": "2026-12-22",
-  "refreshedAt": "2026-12-22T12:07:38+08:00",
+  "updatedAt": "2026-12-23",
+  "refreshedAt": "2026-12-23T11:31:03+08:00",
   "windowDays": 14,
-  "windowStart": "2026-12-08",
-  "windowEnd": "2026-12-22",
+  "windowStart": "2026-12-09",
+  "windowEnd": "2026-12-23",
   "count": 4,
   "sourceErrors": [
-    {
-      "domain": "ir.melco-resorts.com",
-      "listingUrl": "https://ir.melco-resorts.com/press-releases",
-      "error": "The operation was aborted due to timeout"
-    },
     {
       "domain": "en.mgmchinaholdings.com",
       "listingUrl": "https://en.mgmchinaholdings.com/media-releases",
@@ -39,7 +34,7 @@
       "sourceDomain": "newsroom.wynnresorts.com",
       "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
       "kind": "award",
-      "summary": "The 2026 ATD x Wynn Asia Leadership Summit, co-organized by Wynn and the Association for Talent Development, received the Brand Convention Award at the Macao Convention and Exhibition Commendation Awards. Lolita Gao, Executive Director of Convention Services & Catering Sales of Wynn Macau and Wynn Palace, won the Excellence in Leadership Award.",
+      "summary": "The 2026 ATD x Wynn Asia Leadership Summit, co-organized by Wynn and the Association for Talent Development (ATD), received the Brand Convention Award at the Macao Convention and Exhibition Commendation Awards. Lolita Gao, Executive Director of Convention Services & Catering Sales of Wynn Macau and Wynn Palace, won the Excellence in Leadership Award.",
       "rank": 1
     },
     {
@@ -52,7 +47,7 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM press: SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign.",
+      "summary": "SJM Resorts donated MOP 700,000 to Tung Sin Tong’s annual fundraising campaign to support the organisation’s charitable and social welfare programmes in Macau. The cheque presentation was held at Grand Lisboa Macau.",
       "rank": 2
     },
     {
