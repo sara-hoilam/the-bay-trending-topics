@@ -1,12 +1,17 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
   "updatedAt": "2026-12-23",
-  "refreshedAt": "2026-12-23T11:31:03+08:00",
+  "refreshedAt": "2026-12-23T11:35:51+08:00",
   "windowDays": 14,
   "windowStart": "2026-12-09",
   "windowEnd": "2026-12-23",
   "count": 4,
   "sourceErrors": [
+    {
+      "domain": "ir.melco-resorts.com",
+      "listingUrl": "https://ir.melco-resorts.com/press-releases",
+      "error": "The operation was aborted due to timeout"
+    },
     {
       "domain": "en.mgmchinaholdings.com",
       "listingUrl": "https://en.mgmchinaholdings.com/media-releases",
@@ -47,7 +52,7 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM Resorts donated MOP 700,000 to Tung Sin Tong’s annual fundraising campaign to support the organisation’s charitable and social welfare programmes in Macau. The cheque presentation was held at Grand Lisboa Macau.",
+      "summary": "SJM press: SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign.",
       "rank": 2
     },
     {
