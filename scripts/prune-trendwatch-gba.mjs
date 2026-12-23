@@ -117,6 +117,52 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (/clint eastwood|伊斯特伍德|克林特·伊斯特伍德/i.test(t))
+      return "cluster:eastwood-death-dec23";
+    if (/马拉多纳死亡案/i.test(t))
+      return "cluster:maradona-verdict-dec23";
+    if (/追觅|京东上线追觅|刘强东为何救俞浩|刘强东决定注资后|俞浩称追觅|俞浩敲开了刘强东|京东为什么救追觅|京东旗下公司间接持股追觅|京东称追觅付出|追觅否认200亿|追觅俞浩回应京东|京东给的钱追觅|京东被曝折扣价回收追觅/i.test(t))
+      return "cluster:jd-dreame-dec23";
+    if (/NBA第31支球队|NBA扩军：第31支/i.test(t))
+      return "cluster:nba-vegas-dec23";
+    if (/以色列今后不再需要美国援助|特朗普与以色列新总理|以色列新总理送特朗普/i.test(t))
+      return "cluster:trump-israel-dec23";
+    if (/寒潮预警发布|新一股寒潮来袭|广东正体验白切鸡式天气|为何史上最强厄尔尼诺年寒潮/i.test(t))
+      return "cluster:cold-wave-gba-dec23";
+    if (/人类首次完整回收轨道级火箭|SpaceX星舰一塔双捕|马斯克苦寻的“圣杯”/i.test(t))
+      return "cluster:starship-double-catch-dec23";
+    if (/中国半导体行业协会呼吁反制|半导体协会呼吁别再抱幻想|美国芯片管制遭盟友抵制|特朗普对芯片出口限制法案|光刻机巨头发布声明/i.test(t))
+      return "cluster:china-semi-counter-dec23";
+    if (/稀土磁鐵|稀土 芯片/i.test(t))
+      return "cluster:rare-earth-chips-dec23";
+    if (/恒生科技指数上涨/i.test(t))
+      return "cluster:hstech-rally-dec23";
+    if (/抗癌针/i.test(t))
+      return "cluster:cart-medicare-dec23";
+    if (/女孩患分离性障碍失明|女童突然失明家长称遭老师/i.test(t))
+      return "cluster:sz-school-blindness-dec23";
+    if (/朝鲜：已就日本|朝鲜：日本再次暴露|中日关系不存在什么政经分离/i.test(t))
+      return "cluster:dprk-japan-dec23";
+    if (/中国正式接任金砖/i.test(t))
+      return "cluster:brics-china-chair-dec23";
+    if (/看中国元首外交的格局与担当/i.test(t))
+      return "cluster:xi-g20-diplomacy-dec23";
+    if (/巴西就9名中国公民遭迫害/i.test(t))
+      return "cluster:brazil-apology-dec23";
+    if (/这组数据太提气/i.test(t))
+      return "cluster:china-econ-data-dec23";
+    if (/曝字节阿里腾讯等预采购英特尔/i.test(t))
+      return "cluster:intel-prebuy-dec23";
+    if (/多地医保缴费年限/i.test(t))
+      return "cluster:medicare-years-dec23";
+    if (/苹果2027年新品大爆发|苹果或调整iPhone设计/i.test(t))
+      return "cluster:apple-2027-dec23";
+    if (/^chatgpt$/i.test(t))
+      return "cluster:chatgpt-hk-dec23";
+    if (/黄仁勋不提前指定接班人|黄仁勋着手规划英伟达|英伟达将建临时首席运营|标普下调英伟达|^黄仁勋播客$/i.test(t))
+      return "cluster:huang-nvidia-succession-dec23";
+    if (/蔚来宁德时代押注大圆柱|蔚来宁德时代官宣合作|央视拆了台90万公里蔚来/i.test(t))
+      return "cluster:nio-catl-dec23";
     if (/踏雪送暖/i.test(t))
       return "cluster:xi-snow-visit-dec22";
     if (/deepseek将向普通用户收费|deepseek 按量计费|deepseek按量计费不包月|ai收费包月还是按量|deepseek早已开始为商业化铺路/i.test(t))
