@@ -1,17 +1,12 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
-  "updatedAt": "2026-12-23",
-  "refreshedAt": "2026-12-23T11:35:51+08:00",
+  "updatedAt": "2026-12-24",
+  "refreshedAt": "2026-12-24T11:18:40+08:00",
   "windowDays": 14,
-  "windowStart": "2026-12-09",
-  "windowEnd": "2026-12-23",
+  "windowStart": "2026-12-10",
+  "windowEnd": "2026-12-24",
   "count": 4,
   "sourceErrors": [
-    {
-      "domain": "ir.melco-resorts.com",
-      "listingUrl": "https://ir.melco-resorts.com/press-releases",
-      "error": "The operation was aborted due to timeout"
-    },
     {
       "domain": "en.mgmchinaholdings.com",
       "listingUrl": "https://en.mgmchinaholdings.com/media-releases",
@@ -52,7 +47,7 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM press: SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign.",
+      "summary": "SJM donated MOP 700,000 to support Tung Sin Tong’s annual fundraising campaign and ongoing charitable and social welfare programmes. Managing Director Daisy Ho and Director Angela Leong presented the cheque at Grand Lisboa Macau.",
       "rank": 2
     },
     {
