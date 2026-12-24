@@ -117,8 +117,90 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
-    if (/clint eastwood|伊斯特伍德|克林特·伊斯特伍德/i.test(t))
-      return "cluster:eastwood-death-dec23";
+    if (/christmas 2026|圣诞节|^平安夜$/i.test(t))
+      return "cluster:christmas-hk-dec24";
+    if (/clint eastwood|伊斯特伍德|克林特·伊斯特伍德|奇連伊士活|奇 連 伊 士 活/i.test(t))
+      return "cluster:eastwood-death-dec24";
+    if (/房屋署|百勝角/i.test(t))
+      return "cluster:hd-pakshingkok-dec24";
+    if (/^駭客$/i.test(t))
+      return "cluster:hk-hacker-dec24";
+    if (/王楚欽/i.test(t))
+      return "cluster:wang-chuqin-dec24";
+    if (/阿爾阿里對艾納斯|al-ahli vs al-nassr|^al nassr$/i.test(t))
+      return "cluster:alahli-alnassr-dec24";
+    if (/^屯門公路$/i.test(t))
+      return "cluster:tuen-mun-road-dec24";
+    if (/中国移动香港/i.test(t))
+      return "cluster:cmhk-dec24";
+    if (/Claude智能体失控|Anthropic宣布将对人类实施知识禁运|Anthropic被曝大范围拒答|OpenAI与Anthropic披露AI异常|Anthropic涨超10%|程序员被AI烤到0\.74|建筑师七八万的活 Claude/i.test(t))
+      return "cluster:anthropic-claude-embargo-dec24";
+    if (/京东注资后追觅|京东清仓追觅|追觅 迪士尼|追觅京东自营|追觅再获6000万/i.test(t))
+      return "cluster:jd-dreame-dec24";
+    if (/雷军称苹果三星华为|雷军说5家同行|雷军称中国手机市场/i.test(t))
+      return "cluster:leijun-phone-giants-dec24";
+    if (/山西化工厂|新绛爆炸|新绛化工厂|山西运城一厂区爆炸|山西运城一化工厂|山西运城爆炸|德鑫化工/i.test(t))
+      return "cluster:xinjiang-plant-blast-dec24";
+    if (/特斯拉Cybercab|特斯拉把自己开给顾客|特斯拉首辆私人版Cybercab/i.test(t))
+      return "cluster:tesla-cybercab-dec24";
+    if (/DeepSeek招人|DeepSeek开到1000万|DeepSeek 芯片人才|DeepSeek高薪招芯片/i.test(t))
+      return "cluster:deepseek-chip-hiring-dec24";
+    if (/理想i6|蔚来ET5T/i.test(t))
+      return "cluster:li-nio-suv-dec24";
+    if (/红果短剧严管AI短剧/i.test(t))
+      return "cluster:hongguo-ai-shorts-dec24";
+    if (/A股 芯片|芯片股反攻|英伟达芯片出口管制|英伟达 标普|^英伟达$/i.test(t))
+      return "cluster:ashares-chips-dec24";
+    if (/持刀侵闯中国驻日使馆/i.test(t))
+      return "cluster:tokyo-embassy-intruder-dec24";
+    if (/广东人家里瓷砖被冻裂/i.test(t))
+      return "cluster:gd-tiles-cold-dec24";
+    if (/女子卫生巾藏0\.75克K粉|深圳罗湖海关/i.test(t))
+      return "cluster:sz-lohu-ketamine-dec24";
+    if (/香港航天员黎家盈/i.test(t))
+      return "cluster:hk-astronaut-lai-dec24";
+    if (/老外专程去华强北/i.test(t))
+      return "cluster:huaqiangbei-queue-dec24";
+    if (/刘德华演唱会嘉宾谢霆锋|刘德华演唱会唱嗨了/i.test(t))
+      return "cluster:andy-lau-hk-concert-dec24";
+    if (/陶晶莹遭攻击国台办/i.test(t))
+      return "cluster:tao-taiwanaffairs-dec24";
+    if (/今年以旧换新惠及超3亿/i.test(t))
+      return "cluster:tradein-3bn-dec24";
+    if (/事关你的钱袋子/i.test(t))
+      return "cluster:yearend-wallets-dec24";
+    if (/努力让广大老干部|向广大老干部/i.test(t))
+      return "cluster:xi-veteran-cadres-dec24";
+    if (/高能同步辐射光源|高能光源纳米级/i.test(t))
+      return "cluster:heps-light-source-dec24";
+    if (/今年育儿补贴已发放超过2900万/i.test(t))
+      return "cluster:childcare-subsidy-29m-dec24";
+    if (/捷豹路虎起诉比亚迪|曝比亚迪将发布闪充/i.test(t))
+      return "cluster:byd-jlr-flashcharge-dec24";
+    if (/曝小米18Ultra项目暂停/i.test(t))
+      return "cluster:xiaomi-18ultra-pause-dec24";
+    if (/联合国81年迎来首位女掌门/i.test(t))
+      return "cluster:un-first-woman-sg-dec24";
+    if (/乌拉圭宣布明年起对中国公民免签/i.test(t))
+      return "cluster:uruguay-visa-free-dec24";
+    if (/中国空间站水资源将实现完全自给/i.test(t))
+      return "cluster:css-water-self-suff-dec24";
+    if (/以制度确定性提振民企信心/i.test(t))
+      return "cluster:sme-confidence-dec24";
+    if (/俄国防部宣布24日至26日临时停火/i.test(t))
+      return "cluster:russia-christmas-truce-dec24";
+    if (/C罗率|C罗连续3届沙超杯/i.test(t))
+      return "cluster:ronaldo-saudi-super-cup-dec24";
+    if (/长津湖/i.test(t))
+      return "cluster:chosin-reservoir-76-dec24";
+    if (/二手车商：燃油车客户都去买新能源/i.test(t))
+      return "cluster:used-ice-vs-nev-dec24";
+    if (/入冬后苹果手机也开始怕冷/i.test(t))
+      return "cluster:iphone-cold-screen-dec24";
+    if (/苹果2027年预计推出18款新品/i.test(t))
+      return "cluster:apple-18-skus-2027-dec24";
+    if (/黄仁勋自曝英伟达首聘情报界/i.test(t))
+      return "cluster:huang-intel-hire-dec24";
     if (/马拉多纳死亡案/i.test(t))
       return "cluster:maradona-verdict-dec23";
     if (/追觅|京东上线追觅|刘强东为何救俞浩|刘强东决定注资后|俞浩称追觅|俞浩敲开了刘强东|京东为什么救追觅|京东旗下公司间接持股追觅|京东称追觅付出|追觅否认200亿|追觅俞浩回应京东|京东给的钱追觅|京东被曝折扣价回收追觅/i.test(t))
