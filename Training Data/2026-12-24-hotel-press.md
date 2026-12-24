@@ -5,13 +5,13 @@ Wynn (1):
 
 1. **Wynn Once Again Garners Two Honors in Macao Convention and Exhibition Commendation Awards** — Wynn Macau Newsroom
 https://www.newsroom.wynnresorts.com/en/wynnmacau/wm-pressreleases/wynn-once-again-garners-two-honors-in-macao-convention-and-exhibition-commendation-awards/s/e53368ea-050e-43fc-ab39-f2c7196ade51
-The 2026 ATD x Wynn Asia Leadership Summit, co-organized by Wynn and the Association for Talent Development (ATD), received the Brand Convention Award at the Macao Convention and Exhibition Commendation Awards. Lolita Gao, Executive Director of Convention Services & Catering Sales of Wynn Macau and Wynn Palace, won the Excellence in Leadership Award.
+Macao, December 17, 2026 – The Macao Convention and Exhibition Commendation Awards, an annual event in the local MICE industry, have recently announced their winners. The 2026 ATD x Wynn Asia Leadership Summit, co-organized by Wynn and the Association for Talent Development (ATD) , has been recognized with the Brand Convention Award, and Ms. Lolita Gao, Executive Director of Convention Services & Catering Sales…
 
 SJM (1):
 
 2. **SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign** — SJM Holdings
 https://www.sjmholdings.com/resources/images/uploads/2026-12-16-06-55-25.pdf
-SJM donated MOP 700,000 to support Tung Sin Tong’s annual fundraising campaign and ongoing charitable and social welfare programmes. Managing Director Daisy Ho and Director Angela Leong presented the cheque at Grand Lisboa Macau.
+SJM press: SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign.
 
 MGM China (1):
 
@@ -23,5 +23,5 @@ Melco (1):
 
 4. **Melco’s Nüwa Macau recognized among Forbes Travel Guide’s 2026 Hotel Icons** — Melco Resorts
 https://ir.melco-resorts.com/news-releases/news-release-details/melcos-nuwa-macau-recognized-among-forbes-travel-guides-2026
-Nüwa at City of Dreams, Macau has been named among Forbes Travel Guide’s 2026 Hotel Icons. The recognition honors the property’s sustained Five-Star excellence across its accommodation, dining and spa offerings for more than a decade.
+MACAU, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Melco Resorts & Entertainment is pleased to announce that Nüwa at City of Dreams, Macau has been named among Forbes Travel Guide’s (FTG) 2026 Hotel Icons. The recognition honors the property’s sustained Five-Star excellence across its accommodation, dining and spa offerings for more than a decade, and reflects the culture of service excellence that defines Melco.
 

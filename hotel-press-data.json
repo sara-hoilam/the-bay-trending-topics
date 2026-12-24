@@ -1,7 +1,7 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
   "updatedAt": "2026-12-24",
-  "refreshedAt": "2026-12-24T11:18:40+08:00",
+  "refreshedAt": "2026-12-24T11:21:54+08:00",
   "windowDays": 14,
   "windowStart": "2026-12-10",
   "windowEnd": "2026-12-24",
@@ -34,7 +34,7 @@
       "sourceDomain": "newsroom.wynnresorts.com",
       "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
       "kind": "award",
-      "summary": "The 2026 ATD x Wynn Asia Leadership Summit, co-organized by Wynn and the Association for Talent Development (ATD), received the Brand Convention Award at the Macao Convention and Exhibition Commendation Awards. Lolita Gao, Executive Director of Convention Services & Catering Sales of Wynn Macau and Wynn Palace, won the Excellence in Leadership Award.",
+      "summary": "Macao, December 17, 2026 – The Macao Convention and Exhibition Commendation Awards, an annual event in the local MICE industry, have recently announced their winners. The 2026 ATD x Wynn Asia Leadership Summit, co-organized by Wynn and the Association for Talent Development (ATD) , has been recognized with the Brand Convention Award, and Ms. Lolita Gao, Executive Director of Convention Services & Catering Sales…",
       "rank": 1
     },
     {
@@ -47,7 +47,7 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM donated MOP 700,000 to support Tung Sin Tong’s annual fundraising campaign and ongoing charitable and social welfare programmes. Managing Director Daisy Ho and Director Angela Leong presented the cheque at Grand Lisboa Macau.",
+      "summary": "SJM press: SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign.",
       "rank": 2
     },
     {
@@ -73,7 +73,7 @@
       "sourceDomain": "ir.melco-resorts.com",
       "sourceUrl": "https://ir.melco-resorts.com/press-releases",
       "kind": "award",
-      "summary": "Nüwa at City of Dreams, Macau has been named among Forbes Travel Guide’s 2026 Hotel Icons. The recognition honors the property’s sustained Five-Star excellence across its accommodation, dining and spa offerings for more than a decade.",
+      "summary": "MACAU, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Melco Resorts & Entertainment is pleased to announce that Nüwa at City of Dreams, Macau has been named among Forbes Travel Guide’s (FTG) 2026 Hotel Icons. The recognition honors the property’s sustained Five-Star excellence across its accommodation, dining and spa offerings for more than a decade, and reflects the culture of service excellence that defines Melco.",
       "rank": 4
     }
   ]
