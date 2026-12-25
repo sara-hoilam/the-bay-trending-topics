@@ -1,17 +1,17 @@
 {
   "generatedFrom": "references/ig-leaderboard-accounts.json",
-  "updatedAt": "2026-12-24",
-  "refreshedAt": "2026-12-24T11:21:54+08:00",
+  "updatedAt": "2026-12-25",
+  "refreshedAt": "2026-12-25T11:23:26+08:00",
   "refreshedAtLabel": "Follower snapshot as of update date · 7d growth from Google Sheet history",
-  "captureMethod": "agent-snapshot",
+  "captureMethod": "public-refresh",
   "accounts": [
     {
       "handle": "scmpnews",
       "displayName": "South China Morning Post",
       "url": "https://www.instagram.com/scmpnews/",
       "highlight": false,
-      "followers": 753752,
-      "followersGrowthPct7d": 0.73,
+      "followers": 754025,
+      "followersGrowthPct7d": 0.43,
       "history": [
         {
           "date": "2026-06-15",
@@ -692,17 +692,21 @@
         {
           "date": "2026-12-24",
           "followers": 753752
+        },
+        {
+          "date": "2026-12-25",
+          "followers": 754025
         }
       ],
-      "followersSource": "snapshot"
+      "followersSource": "instagram-api"
     },
     {
       "handle": "tatlerhongkong",
       "displayName": "Tatler HK",
       "url": "https://www.instagram.com/tatlerhongkong/",
       "highlight": false,
-      "followers": 301873,
-      "followersGrowthPct7d": 0.41,
+      "followers": 302173,
+      "followersGrowthPct7d": 0.47,
       "history": [
         {
           "date": "2026-06-15",
@@ -1383,17 +1387,21 @@
         {
           "date": "2026-12-24",
           "followers": 301873
+        },
+        {
+          "date": "2026-12-25",
+          "followers": 302173
         }
       ],
-      "followersSource": "snapshot"
+      "followersSource": "instagram-api"
     },
     {
       "handle": "timeouthk",
       "displayName": "Time Out Hong Kong",
       "url": "https://www.instagram.com/timeouthk/",
       "highlight": false,
-      "followers": 208527,
-      "followersGrowthPct7d": 0.19,
+      "followers": 208550,
+      "followersGrowthPct7d": 0.18,
       "history": [
         {
           "date": "2026-07-13",
@@ -1974,16 +1982,20 @@
         {
           "date": "2026-12-24",
           "followers": 208527
+        },
+        {
+          "date": "2026-12-25",
+          "followers": 208550
         }
       ],
-      "followersSource": "snapshot"
+      "followersSource": "instagram-api"
     },
     {
       "handle": "lifestyleasiahk",
       "displayName": "Lifestyle Asia HK",
       "url": "https://www.instagram.com/lifestyleasiahk/",
       "highlight": false,
-      "followers": 135825,
+      "followers": 135847,
       "followersGrowthPct7d": 0.07,
       "history": [
         {
@@ -2657,17 +2669,21 @@
         {
           "date": "2026-12-24",
           "followers": 135825
+        },
+        {
+          "date": "2026-12-25",
+          "followers": 135847
         }
       ],
-      "followersSource": "snapshot"
+      "followersSource": "instagram-api"
     },
     {
       "handle": "the_trip_addict",
       "displayName": "The Trip Addict",
       "url": "https://www.instagram.com/the_trip_addict/",
       "highlight": false,
-      "followers": 99563,
-      "followersGrowthPct7d": 0.08,
+      "followers": 99572,
+      "followersGrowthPct7d": 0.09,
       "history": [
         {
           "date": "2026-06-15",
@@ -3348,17 +3364,21 @@
         {
           "date": "2026-12-24",
           "followers": 99563
+        },
+        {
+          "date": "2026-12-25",
+          "followers": 99572
         }
       ],
-      "followersSource": "snapshot"
+      "followersSource": "instagram-api"
     },
     {
       "handle": "sassyhongkong",
       "displayName": "Sassy HK",
       "url": "https://www.instagram.com/sassyhongkong/",
       "highlight": false,
-      "followers": 93866,
-      "followersGrowthPct7d": 0.02,
+      "followers": 93874,
+      "followersGrowthPct7d": 0.03,
       "history": [
         {
           "date": "2026-06-15",
@@ -4039,17 +4059,21 @@
         {
           "date": "2026-12-24",
           "followers": 93866
+        },
+        {
+          "date": "2026-12-25",
+          "followers": 93874
         }
       ],
-      "followersSource": "snapshot"
+      "followersSource": "instagram-api"
     },
     {
       "handle": "o.cultmag",
       "displayName": "O! Cult",
       "url": "https://www.instagram.com/o.cultmag/",
       "highlight": false,
-      "followers": 56042,
-      "followersGrowthPct7d": 0.32,
+      "followers": 56085,
+      "followersGrowthPct7d": 0.33,
       "history": [
         {
           "date": "2026-06-17",
@@ -4722,17 +4746,21 @@
         {
           "date": "2026-12-24",
           "followers": 56042
+        },
+        {
+          "date": "2026-12-25",
+          "followers": 56085
         }
       ],
-      "followersSource": "snapshot"
+      "followersSource": "instagram-api"
     },
     {
       "handle": "thebayasia",
       "displayName": "The Bay",
       "url": "https://www.instagram.com/thebayasia/",
       "highlight": true,
-      "followers": 55154,
-      "followersGrowthPct7d": 2.22,
+      "followers": 55328,
+      "followersGrowthPct7d": 2.54,
       "history": [
         {
           "date": "2026-06-15",
@@ -5413,17 +5441,21 @@
         {
           "date": "2026-12-24",
           "followers": 55154
+        },
+        {
+          "date": "2026-12-25",
+          "followers": 55328
         }
       ],
-      "followersSource": "snapshot"
+      "followersSource": "instagram-api"
     },
     {
       "handle": "greaterbayvibes",
       "displayName": "Greater Bay Vibes",
       "url": "https://www.instagram.com/greaterbayvibes/",
       "highlight": false,
-      "followers": 21386,
-      "followersGrowthPct7d": 1.37,
+      "followers": 21412,
+      "followersGrowthPct7d": 1.22,
       "history": [
         {
           "date": "2026-06-15",
@@ -6104,9 +6136,13 @@
         {
           "date": "2026-12-24",
           "followers": 21386
+        },
+        {
+          "date": "2026-12-25",
+          "followers": 21412
         }
       ],
-      "followersSource": "snapshot"
+      "followersSource": "instagram-api"
     },
     {
       "handle": "thebeatasia",
@@ -6787,9 +6823,13 @@
         {
           "date": "2026-12-24",
           "followers": 1992
+        },
+        {
+          "date": "2026-12-25",
+          "followers": 1992
         }
       ],
-      "followersSource": "snapshot"
+      "followersSource": "instagram-api"
     }
   ]
 }
