@@ -1,11 +1,11 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
-  "updatedAt": "2026-12-24",
-  "refreshedAt": "2026-12-24T11:21:54+08:00",
+  "updatedAt": "2026-12-25",
+  "refreshedAt": "2026-12-25T11:24:27+08:00",
   "windowDays": 14,
-  "windowStart": "2026-12-10",
-  "windowEnd": "2026-12-24",
-  "count": 4,
+  "windowStart": "2026-12-11",
+  "windowEnd": "2026-12-25",
+  "count": 3,
   "sourceErrors": [
     {
       "domain": "en.mgmchinaholdings.com",
@@ -34,7 +34,7 @@
       "sourceDomain": "newsroom.wynnresorts.com",
       "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
       "kind": "award",
-      "summary": "Macao, December 17, 2026 – The Macao Convention and Exhibition Commendation Awards, an annual event in the local MICE industry, have recently announced their winners. The 2026 ATD x Wynn Asia Leadership Summit, co-organized by Wynn and the Association for Talent Development (ATD) , has been recognized with the Brand Convention Award, and Ms. Lolita Gao, Executive Director of Convention Services & Catering Sales…",
+      "summary": "The 2026 ATD x Wynn Asia Leadership Summit, co-organized by Wynn and the Association for Talent Development (ATD), received the Brand Convention Award at the Macao Convention and Exhibition Commendation Awards. Lolita Gao, Executive Director of Convention Services & Catering Sales of Wynn Macau and Wynn Palace, won the Excellence in Leadership Award.",
       "rank": 1
     },
     {
@@ -47,7 +47,7 @@
       "sourceDomain": "sjmholdings.com",
       "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
       "kind": "good-news",
-      "summary": "SJM press: SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign.",
+      "summary": "SJM donated MOP 700,000 to Tung Sin Tong’s annual fundraising campaign to support the organisation’s charitable and social welfare programmes in Macau. The cheque presentation ceremony was held at Grand Lisboa Macau, with Managing Director Daisy Ho and Director Angela Leong presenting the donation.",
       "rank": 2
     },
     {
@@ -62,19 +62,6 @@
       "kind": "award",
       "summary": "MGM secured eight Gold Pins at the 2026 Macao Occupational Skills Recognition System (MORS) Gold Pin Competition, topping all participating organisations for the second consecutive year. Sixty-nine MGM team members competed across all 12 categories, with wins in Pastry Chef, Tea Master, Western Chef, Front Desk Agent / Customer Relations Officer, Room Attendant and Chinese Chef (Cantonese Cuisine).",
       "rank": 3
-    },
-    {
-      "title": "Melco’s Nüwa Macau recognized among Forbes Travel Guide’s 2026 Hotel Icons",
-      "url": "https://ir.melco-resorts.com/news-releases/news-release-details/melcos-nuwa-macau-recognized-among-forbes-travel-guides-2026",
-      "posted": "2026-12-10",
-      "rawDate": "Dec 10, 2026",
-      "hotelGroup": "Melco",
-      "sourceName": "Melco Resorts",
-      "sourceDomain": "ir.melco-resorts.com",
-      "sourceUrl": "https://ir.melco-resorts.com/press-releases",
-      "kind": "award",
-      "summary": "MACAU, Dec. 10, 2026 (GLOBE NEWSWIRE) -- Melco Resorts & Entertainment is pleased to announce that Nüwa at City of Dreams, Macau has been named among Forbes Travel Guide’s (FTG) 2026 Hotel Icons. The recognition honors the property’s sustained Five-Star excellence across its accommodation, dining and spa offerings for more than a decade, and reflects the culture of service excellence that defines Melco.",
-      "rank": 4
     }
   ]
 }
