@@ -117,7 +117,91 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
-    if (/merry christmas|^christmas$|christmas greetings|聖誕好去處|啟德聖誕市集|christmas 2026|圣诞节|^平安夜$|平安 夜|聖誕市集|尖沙咀聖誕燈飾/i.test(t))
+    if (/詹姆斯|布朗尼|父子对决|父子同台|湖人對76人|lakers vs 76ers|^nba$|詹姆斯vs詹姆斯|詹姆斯打詹姆斯|詹姆斯赛后/i.test(t))
+      return "cluster:nba-lebron-bronny-dec26";
+    if (/老百姓的事就是大事/i.test(t))
+      return "cluster:xi-livelihood-slogan-dec26";
+    if (/车船税即将调整/i.test(t))
+      return "cluster:vehicle-vessel-tax-dec26";
+    if (/2026这些突破振奋人心/i.test(t))
+      return "cluster:2026-breakthroughs-dec26";
+    if (/中国AI公司拒绝向Anthropic|Anthropic护栏遭全球抵制|Anthropic被指窃取中韩|Anthropic毁书/i.test(t))
+      return "cluster:anthropic-china-ai-dec26";
+    if (/人类简史作者预言AI|赫拉利说AI不是工具/i.test(t))
+      return "cluster:harari-ai-dec26";
+    if (/毛主席诞辰|韶山村|重温毛主席向人民挥手/i.test(t))
+      return "cluster:mao-birthday-133-dec26";
+    if (/央企原董事长、原总经理同日被查|华侨城/i.test(t))
+      return "cluster:oct-shenzhen-graft-dec26";
+    if (/2027是无春年不宜婚嫁|无春年/i.test(t))
+      return "cluster:no-spring-year-gba-dec26";
+    if (/说好.“暖冬”为啥寒潮|強烈季候風信號|^寒潮$/i.test(t))
+      return "cluster:cold-wave-monsoon-dec26";
+    if (/哈利波特|harry potter hbo/i.test(t))
+      return "cluster:harry-potter-hbo-dec26";
+    if (/加拿大.?永久.?居民/i.test(t))
+      return "cluster:canada-pr-hk-dec26";
+    if (/大快活/i.test(t))
+      return "cluster:cafe-de-coral-dec26";
+    if (/^六合彩$/i.test(t))
+      return "cluster:marksix-dec26";
+    if (/^boxing day$/i.test(t))
+      return "cluster:boxing-day-dec26";
+    if (/^新闻$|^新聞$/i.test(t))
+      return "cluster:hk-news-dec26";
+    if (/香港电台|深圳灣口岸/i.test(t))
+      return "cluster:rthk-checkpoint-dec26";
+    if (/^蝴蝶邨$/i.test(t))
+      return "cluster:wutip-estate-dec26";
+    if (/奥司他韦普通患者还能吃吗/i.test(t))
+      return "cluster:oseltamivir-lancet-dec26";
+    if (/有钱不敢花|消费卡壳真正原因/i.test(t))
+      return "cluster:consumption-gap-dec26";
+    if (/金价今年跌超16%/i.test(t))
+      return "cluster:gold-2026-drop-dec26";
+    if (/30项硬举措护航民营经济/i.test(t))
+      return "cluster:private-economy-30-dec26";
+    if (/黄仁勋称中国AI仅落后几纳秒/i.test(t))
+      return "cluster:huang-china-ai-ns-dec26";
+    if (/前HR称华为应届生躺平两年也养你/i.test(t))
+      return "cluster:huawei-hr-grads-dec26";
+    if (/马斯克预测5至10年迎全民高收入|月薪5000未来年收入100万/i.test(t))
+      return "cluster:musk-high-income-dec26";
+    if (/马斯克警告日本/i.test(t))
+      return "cluster:musk-japan-decline-dec26";
+    if (/广东游客在漠河露营过夜/i.test(t))
+      return "cluster:gd-mohe-camping-dec26";
+    if (/雷军直播忘关送礼特效|雷军回顾小米汽车这一年|雷军没否认造MPV/i.test(t))
+      return "cluster:leijun-xiaomi-dec26";
+    if (/中际旭创A股股价创年内新低/i.test(t))
+      return "cluster:innolight-ashares-dec26";
+    if (/把大病筹款做成灰黑产/i.test(t))
+      return "cluster:sick-fundraising-scam-dec26";
+    if (/央视调查网络伪史论乱象/i.test(t))
+      return "cluster:cctv-pseudo-history-dec26";
+    if (/央视曝光.“空气币”骗局/i.test(t))
+      return "cluster:air-coin-scam-dec26";
+    if (/小米N70满载极寒|蔚来ET5T小米YU7|小米汽车冬季|冬季南北续航/i.test(t))
+      return "cluster:xiaomi-ev-winter-dec26";
+    if (/尊界S800智驾保障/i.test(t))
+      return "cluster:luxeed-s800-adas-dec26";
+    if (/华为nova17|nova17View/i.test(t))
+      return "cluster:huawei-nova17-dec26";
+    if (/DeepSeek更新图片搜索功能/i.test(t))
+      return "cluster:deepseek-image-search-dec26";
+    if (/长鑫科技首次回购5亿元/i.test(t))
+      return "cluster:cxmt-buyback-dec26";
+    if (/追觅京东直播|刘强东能救活追觅吗/i.test(t))
+      return "cluster:jd-dreame-dec26";
+    if (/存储芯片价格或将反转|红米千元机涨到近2000|电脑手机还会涨/i.test(t))
+      return "cluster:dram-handset-prices-dec26";
+    if (/阿波羅8號/i.test(t))
+      return "cluster:apollo8-dec26";
+    if (/^生肖$/i.test(t))
+      return "cluster:zodiac-dec26";
+    if (/瑞幸咖啡/i.test(t))
+      return "cluster:luckin-coffee-dec26";
+    if (/Merry christmas|^christmas$|christmas greetings|聖誕好去處|啟德聖誕市集|christmas 2026|圣诞节|^平安夜$|平安 夜|聖誕市集|尖沙咀聖誕燈飾/i.test(t))
       return "cluster:christmas-hk-dec25";
     if (/特朗普将签署芯片|芯片法案暂缓签署|芯片出口管制法案|特朗普暗示否决芯片|特朗普警告对华芯片管制/i.test(t))
       return "cluster:trump-chip-bill-dec25";
