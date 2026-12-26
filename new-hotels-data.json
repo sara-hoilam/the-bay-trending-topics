@@ -1,11 +1,11 @@
 {
   "generatedFrom": "source-links-data.json (New Hotels)",
   "scope": "Asia and Portugal only",
-  "updatedAt": "2026-12-25",
-  "refreshedAt": "2026-12-25T11:27:25+08:00",
+  "updatedAt": "2026-12-26",
+  "refreshedAt": "2026-12-26T11:07:44+08:00",
   "windowMonths": 6,
-  "windowStart": "2026-06-25",
-  "windowEnd": "2027-06-26",
+  "windowStart": "2026-06-26",
+  "windowEnd": "2027-06-27",
   "count": 152,
   "countries": [
     "Bangladesh",
