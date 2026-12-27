@@ -117,15 +117,71 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (/习近平主席的2026外交足迹|习主席2026外交足迹/i.test(t))
+      return "cluster:xi-2026-diplomacy-dec27";
+    if (/一组数据看2026中国向上|我国日均token调用量|日均token调用量/i.test(t))
+      return "cluster:china-token-1200-dec27";
+    if (/黑客用AI攻击多家银企|50多家支付机构遭AI|多家银企直联账户遭AI/i.test(t))
+      return "cluster:ai-hack-payments-dec27";
+    if (/AI用代码拍片|聊天内容打码被AI/i.test(t))
+      return "cluster:gpt63-astra-dec27";
+    if (/仓颉输入法发明人朱邦复/i.test(t))
+      return "cluster:cangjie-chu-dec27";
+    if (/^天氣$|^天气$|weather tomorrow|weather hong kong|cuaca besok/i.test(t))
+      return "cluster:hk-weather-dec27";
+    if (/阿斯頓維拉對里茲聯|aston villa vs leeds/i.test(t))
+      return "cluster:villa-leeds-dec27";
+    if (/^口岸$/i.test(t))
+      return "cluster:gba-checkpoint-dec27";
+    if (/中国学生被骗百万/i.test(t))
+      return "cluster:hk-student-scam-thailand-dec27";
+    if (/39\.9元一斤的卤牛肉|鲜牛肉43元一斤/i.test(t))
+      return "cluster:fake-brisket-dec27";
+    if (/幽门螺杆菌/i.test(t))
+      return "cluster:h-pylori-dec27";
+    if (/迈腾雅阁凯美瑞跌破13万/i.test(t))
+      return "cluster:sedan-price-war-dec27";
+    if (/iphone20pro|iphone 20 pro/i.test(t))
+      return "cluster:iphone20-pro-dec27";
+    if (/大陆交换生称台湾邮局/i.test(t))
+      return "cluster:taiwan-exchange-student-dec27";
+    if (/用AI辅助生成的图片有著作权/i.test(t))
+      return "cluster:ai-image-copyright-dec27";
+    if (/一个波及全国18省份的跨区域大案/i.test(t))
+      return "cluster:fake-pesticide-18-dec27";
+    if (/多国受超强厄尔尼诺/i.test(t))
+      return "cluster:elnino-dec27";
+    if (/杨瀚森/i.test(t))
+      return "cluster:yang-hansen-nba-dec27";
+    if (/以智能制造激活工业新动能/i.test(t))
+      return "cluster:smart-manufacturing-dec27";
+    if (/余承东做纯血鸿蒙|何刚回顾余承东/i.test(t))
+      return "cluster:harmonyos-yu-dec27";
+    if (/纽卡索聯對曼城|newcastle united f.c. vs man city/i.test(t))
+      return "cluster:newcastle-mancity-dec27";
+    if (/^金融$/i.test(t))
+      return "cluster:hk-finance-dec27";
+    if (/定期 存款|^定期存款$/i.test(t))
+      return "cluster:time-deposit-dec27";
+    if (/中日關係|中日关系/i.test(t))
+      return "cluster:china-japan-dec27";
+    if (/^股災$|^股灾$/i.test(t))
+      return "cluster:stock-crash-dec27";
+    if (/^戰鬥機$|^战斗机$/i.test(t))
+      return "cluster:fighter-jets-dec27";
+    if (/白牌车|白牌車/i.test(t))
+      return "cluster:white-plate-taxi-dec27";
+    if (/850吨书切脊|Anthropic限制大模型|Anthropic购书焚书|马斯克回应xAI与Anthropic/i.test(t))
+      return "cluster:anthropic-china-ai-dec26";
     if (/詹姆斯|布朗尼|父子对决|父子同台|湖人對76人|lakers vs 76ers|^nba$|詹姆斯vs詹姆斯|詹姆斯打詹姆斯|詹姆斯赛后/i.test(t))
       return "cluster:nba-lebron-bronny-dec26";
     if (/老百姓的事就是大事/i.test(t))
       return "cluster:xi-livelihood-slogan-dec26";
-    if (/车船税即将调整/i.test(t))
+    if (/车船税即将调整|明年续保交强险|车船税/i.test(t))
       return "cluster:vehicle-vessel-tax-dec26";
     if (/2026这些突破振奋人心/i.test(t))
       return "cluster:2026-breakthroughs-dec26";
-    if (/中国AI公司拒绝向Anthropic|Anthropic护栏遭全球抵制|Anthropic被指窃取中韩|Anthropic毁书/i.test(t))
+    if (/中国AI公司拒绝向Anthropic|Anthropic护栏遭全球抵制|Anthropic被指窃取中韩|Anthropic毁书|多家中国公司出手抵制Anthropic/i.test(t))
       return "cluster:anthropic-china-ai-dec26";
     if (/人类简史作者预言AI|赫拉利说AI不是工具/i.test(t))
       return "cluster:harari-ai-dec26";
@@ -137,7 +193,7 @@ function pruneData(data) {
       return "cluster:no-spring-year-gba-dec26";
     if (/说好.“暖冬”为啥寒潮|強烈季候風信號|^寒潮$/i.test(t))
       return "cluster:cold-wave-monsoon-dec26";
-    if (/哈利波特|harry potter hbo/i.test(t))
+    if (/哈利波特|harry potter/i.test(t))
       return "cluster:harry-potter-hbo-dec26";
     if (/加拿大.?永久.?居民/i.test(t))
       return "cluster:canada-pr-hk-dec26";
@@ -175,7 +231,7 @@ function pruneData(data) {
       return "cluster:leijun-xiaomi-dec26";
     if (/中际旭创A股股价创年内新低/i.test(t))
       return "cluster:innolight-ashares-dec26";
-    if (/把大病筹款做成灰黑产/i.test(t))
+    if (/把大病筹款做成灰黑产|1元购.牵出大病筹款/i.test(t))
       return "cluster:sick-fundraising-scam-dec26";
     if (/央视调查网络伪史论乱象/i.test(t))
       return "cluster:cctv-pseudo-history-dec26";
@@ -187,7 +243,7 @@ function pruneData(data) {
       return "cluster:luxeed-s800-adas-dec26";
     if (/华为nova17|nova17View/i.test(t))
       return "cluster:huawei-nova17-dec26";
-    if (/DeepSeek更新图片搜索功能/i.test(t))
+    if (/DeepSeek更新图片搜索功能|DeepSeek开放图片搜索/i.test(t))
       return "cluster:deepseek-image-search-dec26";
     if (/长鑫科技首次回购5亿元/i.test(t))
       return "cluster:cxmt-buyback-dec26";
@@ -199,7 +255,7 @@ function pruneData(data) {
       return "cluster:apollo8-dec26";
     if (/^生肖$/i.test(t))
       return "cluster:zodiac-dec26";
-    if (/瑞幸咖啡/i.test(t))
+    if (/瑞幸咖啡|瑞幸香港门店/i.test(t))
       return "cluster:luckin-coffee-dec26";
     if (/Merry christmas|^christmas$|christmas greetings|聖誕好去處|啟德聖誕市集|christmas 2026|圣诞节|^平安夜$|平安 夜|聖誕市集|尖沙咀聖誕燈飾/i.test(t))
       return "cluster:christmas-hk-dec25";
@@ -213,7 +269,7 @@ function pruneData(data) {
       return "cluster:flexible-housing-fund-dec25";
     if (/1\.6万亿增量市场|数字家庭全产业链/i.test(t))
       return "cluster:digital-home-gba-dec25";
-    if (/吴永辉将离开字节|原字节Seed|字节Seed团队已有多次变动/i.test(t))
+    if (/吴永辉将离开字节|原字节Seed|字节Seed团队已有多次变动|字节花大力气请来的科学家/i.test(t))
       return "cluster:bytedance-wu-seed-dec25";
     if (/寒潮最冷时段|年末寒潮|为何这次寒潮华东/i.test(t))
       return "cluster:cold-wave-dec25";
