@@ -1,12 +1,12 @@
 {
   "generatedFrom": "source-links-data.json (New Hotels)",
   "scope": "Asia and Portugal only",
-  "updatedAt": "2026-12-27",
-  "refreshedAt": "2026-12-27T10:55:48+08:00",
+  "updatedAt": "2026-12-28",
+  "refreshedAt": "2026-12-28T11:11:39+08:00",
   "windowMonths": 6,
-  "windowStart": "2026-06-27",
-  "windowEnd": "2027-06-28",
-  "count": 153,
+  "windowStart": "2026-06-28",
+  "windowEnd": "2027-06-29",
+  "count": 154,
   "countries": [
     "Bangladesh",
     "China",
@@ -1869,23 +1869,6 @@
       "sourceName": "The Opening List"
     },
     {
-      "name": "Centara Reserve Krabi",
-      "location": "Krabi, Thailand",
-      "country": "Thailand",
-      "region": "asia",
-      "hotelGroup": "Independent",
-      "stars": 5,
-      "websiteUrl": null,
-      "openDate": null,
-      "openDateLabel": "Q1 2027",
-      "openDatePrecision": "month",
-      "openDateSort": "2027-02-15",
-      "status": "upcoming",
-      "sourceDomain": "theopeninglist.com",
-      "sourceUrl": "https://theopeninglist.com/hotels/centara-reserve-krabi",
-      "sourceName": "The Opening List"
-    },
-    {
       "name": "Courtyard By Marriott Chennai World Trade Center",
       "location": "Gorakhpur, India",
       "country": "India",
@@ -2192,6 +2175,23 @@
       "sourceName": "Marriott Bonvoy Openings"
     },
     {
+      "name": "Centara Reserve Krabi",
+      "location": "Krabi, Thailand",
+      "country": "Thailand",
+      "region": "asia",
+      "hotelGroup": "Independent",
+      "stars": 5,
+      "websiteUrl": null,
+      "openDate": null,
+      "openDateLabel": "Q1 2027",
+      "openDatePrecision": "month",
+      "openDateSort": "2027-03-15",
+      "status": "upcoming",
+      "sourceDomain": "theopeninglist.com",
+      "sourceUrl": "https://theopeninglist.com/hotels/centara-reserve-krabi",
+      "sourceName": "The Opening List"
+    },
+    {
       "name": "Conrad Meia Praia Algarve",
       "location": "Lagos, Portugal",
       "country": "Portugal",
@@ -2240,6 +2240,23 @@
       "status": "upcoming",
       "sourceDomain": "theopeninglist.com",
       "sourceUrl": "https://theopeninglist.com/hotels/mandarin-oriental-hangzhou",
+      "sourceName": "The Opening List"
+    },
+    {
+      "name": "Monte da Praia",
+      "location": "Melides, Portugal",
+      "country": "Portugal",
+      "region": "portugal",
+      "hotelGroup": "Independent",
+      "stars": 4,
+      "websiteUrl": null,
+      "openDate": null,
+      "openDateLabel": "Q1 2027",
+      "openDatePrecision": "month",
+      "openDateSort": "2027-03-15",
+      "status": "upcoming",
+      "sourceDomain": "theopeninglist.com",
+      "sourceUrl": "https://theopeninglist.com/hotels/monte-da-praia",
       "sourceName": "The Opening List"
     },
     {

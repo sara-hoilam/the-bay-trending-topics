@@ -11,5 +11,5 @@ SJM (1):
 
 2. **SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign** — SJM Holdings
 https://www.sjmholdings.com/resources/images/uploads/2026-12-16-06-55-25.pdf
-SJM donated MOP 700,000 to Tung Sin Tong’s annual fundraising campaign to support the charity’s social welfare programmes. Managing Director Daisy Ho and Director Angela Leong presented the cheque at Grand Lisboa Macau to Tung Sin Tong President José Chui Sai Peng and fellow directors.
+SJM press: SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign.
 
