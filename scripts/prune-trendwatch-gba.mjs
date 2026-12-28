@@ -117,6 +117,48 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (/特朗普拒绝签署AI芯片|特朗普拒签芯片|特朗普披露拒签芯片|特朗普称芯片法案毫无必要|特朗普强调芯片是中国台湾|特朗普强调芯片都是中国台湾|AI芯片出口法案|芯片管制法案/i.test(t))
+      return "cluster:trump-chip-veto-dec28";
+    if (/古巴会是下一个|古巴国家主席|大批军机抵达佛州|解放古巴|^古巴$/i.test(t))
+      return "cluster:us-cuba-dec28";
+    if (/海南省省长|南北通物流园|通风报信/i.test(t))
+      return "cluster:hainan-dust-leak-dec28";
+    if (/流浪地球|无人矿车|太空采矿|不能满足.?基建狂魔/i.test(t))
+      return "cluster:unmanned-mining-space-dec28";
+    if (/这些新规1月1日|一批重要新规1月1日/i.test(t))
+      return "cluster:jan1-2027-rules-dec28";
+    if (/我将无我.?不负人民/i.test(t))
+      return "cluster:xi-i-have-no-self-dec28";
+    if (/肯德基/i.test(t))
+      return "cluster:kfc-hk-deal-dec28";
+    if (/六合彩 金 多 寶|金多寶|^mark six$/i.test(t))
+      return "cluster:marksix-gold-treasure-dec28";
+    if (/梳士巴利道18號|黃斌/i.test(t))
+      return "cluster:salisbury-wong-dec28";
+    if (/羅湖懲教所/i.test(t))
+      return "cluster:lo-wu-csd-dec28";
+    if (/这道高三作文题/i.test(t))
+      return "cluster:gz-gaokao-essay-dec28";
+    if (/曼聯對諾丁漢森林|man utd vs nottm forest/i.test(t))
+      return "cluster:manutd-forest-dec28";
+    if (/水晶宮對兵工廠|palace vs arsenal/i.test(t))
+      return "cluster:palace-arsenal-dec28";
+    if (/科芬特里城對切爾西|coventry vs chelsea/i.test(t))
+      return "cluster:coventry-chelsea-dec28";
+    if (/新城勁爆頒獎禮/i.test(t))
+      return "cluster:metro-radio-awards-dec28";
+    if (/科技预测|科技 預測/i.test(t))
+      return "cluster:tech-forecast-hk-dec28";
+    if (/比亚迪智能化发布会/i.test(t))
+      return "cluster:byd-intelligent-dec28";
+    if (/大厂裁员说成释放去外部生态/i.test(t))
+      return "cluster:layoff-euphemism-dec28";
+    if (/现售L3架构车无法OTA/i.test(t))
+      return "cluster:l3-ota-dec28";
+    if (/特朗普再次强调台湾属于中国|所有人都视台湾为中国一部分/i.test(t))
+      return "cluster:trump-taiwan-one-china-dec28";
+    if (/王楚钦捧杯|王楚钦梁靖崑抢龙旗/i.test(t))
+      return "cluster:csl-table-tennis-gz-dec28";
     if (/习近平主席的2026外交足迹|习主席2026外交足迹/i.test(t))
       return "cluster:xi-2026-diplomacy-dec27";
     if (/一组数据看2026中国向上|我国日均token调用量|日均token调用量/i.test(t))
