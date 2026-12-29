@@ -64,6 +64,12 @@ test("classifyHeadline keeps awards and drops earnings", () => {
     ),
     "award",
   );
+  assert.equal(
+    classifyHeadline(
+      "Wynn Achieves Remarkable Results in Two CUHK Business Sustainability Indices",
+    ),
+    "award",
+  );
   assert.equal(classifyHeadline("Wynn Resorts Announces Second Quarter Earnings"), null);
   assert.equal(
     classifyHeadline("Wynn Donates MOP5 Million to Support Relief and Recovery Efforts in Gyirong, Xizang"),
