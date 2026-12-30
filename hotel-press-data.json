@@ -1,17 +1,12 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
-  "updatedAt": "2026-12-29",
-  "refreshedAt": "2026-12-29T12:57:55+08:00",
+  "updatedAt": "2026-12-30",
+  "refreshedAt": "2026-12-30T11:41:38+08:00",
   "windowDays": 14,
-  "windowStart": "2026-12-15",
-  "windowEnd": "2026-12-29",
-  "count": 3,
+  "windowStart": "2026-12-16",
+  "windowEnd": "2026-12-30",
+  "count": 4,
   "sourceErrors": [
-    {
-      "domain": "ir.melco-resorts.com",
-      "listingUrl": "https://ir.melco-resorts.com/press-releases",
-      "error": "The operation was aborted due to timeout"
-    },
     {
       "domain": "en.mgmchinaholdings.com",
       "listingUrl": "https://en.mgmchinaholdings.com/media-releases",
@@ -30,6 +25,32 @@
   ],
   "articles": [
     {
+      "title": "MGM COTAI’s Five Foot Road Executive Chef Yang Dengquan Honored in ‘2026 Forbes China 30 Chefs Selection’",
+      "url": "https://en.mgmchinaholdings.com/media-releases?item=891",
+      "posted": "2026-12-29",
+      "rawDate": "29 Dec 2026",
+      "hotelGroup": "MGM China",
+      "sourceName": "MGM China",
+      "sourceDomain": "en.mgmchinaholdings.com",
+      "sourceUrl": "https://en.mgmchinaholdings.com/media-releases",
+      "kind": "award",
+      "summary": "Yang Dengquan, executive chef of Five Foot Road at MGM COTAI, was named to Forbes China’s 2026 30 Chefs Selection, making the Sichuan restaurant the first in Hong Kong and Macau to receive the distinction. The list expanded beyond the mainland for the first time this year.",
+      "rank": 1
+    },
+    {
+      "title": "Wynn Celebrates Top Year-End Honors for Groundbreaking Signature Events and Culinary Excellence",
+      "url": "https://www.newsroom.wynnresorts.com/en/wynnmacau/wm-pressreleases/wynn-celebrates-top-year-end-honors-for----groundbreaking-signature-events-and-culinary-excellence/s/f49f52a7-dd4b-464a-b41a-d79662042346",
+      "posted": "2026-12-29",
+      "rawDate": "29 Dec 2026",
+      "hotelGroup": "Wynn",
+      "sourceName": "Wynn Macau Newsroom",
+      "sourceDomain": "newsroom.wynnresorts.com",
+      "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
+      "kind": "award",
+      "summary": "Wynn collected year-end accolades from the Golden Bottle Awards, Top Touch Global Business Innovation Awards 2026, the 2026 Golden Phoenix Tree China Restaurant Guide, T+L Tastemakers 2026/27, and the TimeOut Beijing Food & Bar Awards 2026. Chef Tam’s Seasons became the only restaurant in Macao to receive the Golden Phoenix Tree’s highest three-star rating this year.",
+      "rank": 2
+    },
+    {
       "title": "Wynn Achieves Remarkable Results in Two CUHK Business Sustainability Indices",
       "url": "https://www.newsroom.wynnresorts.com/en/wynnmacau/wm-pressreleases/wynn-achieves-remarkable-results-in-two-cuhk-business-sustainability-indices/s/e3ffd6ea-e12f-43a1-8084-079030dadde4",
       "posted": "2026-12-28",
@@ -40,7 +61,7 @@
       "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
       "kind": "award",
       "summary": "Wynn ranked among the top 10 enterprises in CUHK’s sixth Greater China Hotel Business Sustainability Index and the top 20 in the seventh Greater Bay Area Business Sustainability Index, its fifth consecutive year on both lists. Its total scores were more than 25% above the participating-enterprise averages, with particularly strong results in process (practice) and impact.",
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "Wynn Once Again Garners Two Honors in Macao Convention and Exhibition Commendation Awards",
@@ -53,20 +74,7 @@
       "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
       "kind": "award",
       "summary": "The 2026 ATD x Wynn Asia Leadership Summit, co-organized by Wynn and the Association for Talent Development (ATD), received the Brand Convention Award at the Macao Convention and Exhibition Commendation Awards. Lolita Gao, Executive Director of Convention Services & Catering Sales of Wynn Macau and Wynn Palace, won the Excellence in Leadership Award.",
-      "rank": 2
-    },
-    {
-      "title": "SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign",
-      "url": "https://www.sjmholdings.com/resources/images/uploads/2026-12-16-06-55-25.pdf",
-      "posted": "2026-12-15",
-      "rawDate": "15 Dec 2026",
-      "hotelGroup": "SJM",
-      "sourceName": "SJM Holdings",
-      "sourceDomain": "sjmholdings.com",
-      "sourceUrl": "https://www.sjmholdings.com/en/media-center/press-release",
-      "kind": "good-news",
-      "summary": "SJM press: SJM Donates MOP700,000 to Support Tung Sin Tong’s Annual Fundraising Campaign.",
-      "rank": 3
+      "rank": 4
     }
   ]
 }
