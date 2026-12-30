@@ -117,6 +117,50 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (/安理会紧急会议|安理会吵翻|安理会四常|美古代表|美国代表举照片|迷你版霍尔木兹|金正恩强烈谴责美国|英法罕见不支持|32分钟闪击|^古巴$|^cuba$|古巴会是下一个|古巴国家主席|大批军机抵达佛州|解放古巴|美国打古巴/i.test(t))
+      return "cluster:us-cuba-unsc-dec29";
+    if (/退出国补|要不要现在换手机|冰箱、电视、手机、燃油车|2027年汽车国补|明年买新能源车|以旧换新.新目录|2027国补汽车|2027年手机国补|^国补$|全新ET5T国补|手机补贴或靠厂商/i.test(t))
+      return "cluster:tradein-2027-dec29";
+    if (/香港 寒冷 天氣 警告|寒冷天氣警告|^長者$|寒潮蓝色预警/i.test(t))
+      return "cluster:cold-wave-hko-dec29";
+    if (/追梦结束14年|追梦格林|anthony davis|draymond green|浓眉勇士|NBA重磅交易|浓眉哥被交易/i.test(t))
+      return "cluster:warriors-ad-draymond-dec29";
+    if (/吳傑莊|芙蓉泌村|飛鵝山/i.test(t))
+      return "cluster:fei-ngo-shan-dec29";
+    if (/^八達通$|^渣打銀行$|^渣打$/i.test(t))
+      return "cluster:octopus-scb-dec29";
+    if (/林玉書|林玉书|33岁台湾女星/i.test(t))
+      return "cluster:lin-yushu-dec29";
+    if (/数据采集员|对着摄像头表演日结/i.test(t))
+      return "cluster:sz-data-collectors-dec29";
+    if (/中美日韩APP下载量/i.test(t))
+      return "cluster:app-downloads-cn-us-dec29";
+    if (/格力宣布家用冰箱/i.test(t))
+      return "cluster:gree-fridge-warranty-dec29";
+    if (/Meta首席AI官|Meta汪滔/i.test(t))
+      return "cluster:meta-wang-ai-dec29";
+    if (/AI太费电/i.test(t))
+      return "cluster:ai-power-china-dec29";
+    if (/从有房住到住好房/i.test(t))
+      return "cluster:good-housing-dec29";
+    if (/向东看/i.test(t))
+      return "cluster:look-east-2026-dec29";
+    if (/总书记强调防止新官不理旧账|新官不理旧账/i.test(t))
+      return "cluster:xi-new-officials-old-accounts-dec29";
+    if (/惠民红利激活年末消费/i.test(t))
+      return "cluster:yearend-consumption-dec29";
+    if (/吉利千里浩瀚/i.test(t))
+      return "cluster:geely-qianli-noa-dec29";
+    if (/比亚迪3000座高速闪充|腾势Z/i.test(t))
+      return "cluster:byd-denza-dec29";
+    if (/摩尔线程/i.test(t))
+      return "cluster:moore-threads-dec29";
+    if (/智界RX/i.test(t))
+      return "cluster:avatr-rx-dec29";
+    if (/美国芯片法案预计/i.test(t))
+      return "cluster:us-chip-bill-jan1-dec29";
+    if (/支付机构将排查AI攻击|Gemini代码被盗/i.test(t))
+      return "cluster:ai-bank-hack-dec29";
     if (/特朗普拒绝签署AI芯片|特朗普拒签芯片|特朗普披露拒签芯片|特朗普称芯片法案毫无必要|特朗普强调芯片是中国台湾|特朗普强调芯片都是中国台湾|AI芯片出口法案|芯片管制法案/i.test(t))
       return "cluster:trump-chip-veto-dec28";
     if (/古巴会是下一个|古巴国家主席|大批军机抵达佛州|解放古巴|^古巴$/i.test(t))
