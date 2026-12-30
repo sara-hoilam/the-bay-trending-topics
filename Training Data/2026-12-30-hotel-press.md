@@ -20,3 +20,4 @@ Wynn ranked among the top 10 enterprises in CUHK’s sixth Greater China Hotel B
 4. **Wynn Once Again Garners Two Honors in Macao Convention and Exhibition Commendation Awards** — Wynn Macau Newsroom
 https://www.newsroom.wynnresorts.com/en/wynnmacau/wm-pressreleases/wynn-once-again-garners-two-honors-in-macao-convention-and-exhibition-commendation-awards/s/e53368ea-050e-43fc-ab39-f2c7196ade51
 The 2026 ATD x Wynn Asia Leadership Summit, co-organized by Wynn and the Association for Talent Development (ATD), received the Brand Convention Award at the Macao Convention and Exhibition Commendation Awards. Lolita Gao, Executive Director of Convention Services & Catering Sales of Wynn Macau and Wynn Palace, won the Excellence in Leadership Award.
+
