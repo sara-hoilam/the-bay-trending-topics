@@ -1,17 +1,12 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
-  "updatedAt": "2026-12-30",
-  "refreshedAt": "2026-12-30T11:46:11+08:00",
+  "updatedAt": "2026-12-31",
+  "refreshedAt": "2026-12-31T12:00:12+08:00",
   "windowDays": 14,
-  "windowStart": "2026-12-16",
-  "windowEnd": "2026-12-30",
+  "windowStart": "2026-12-17",
+  "windowEnd": "2026-12-31",
   "count": 4,
   "sourceErrors": [
-    {
-      "domain": "ir.melco-resorts.com",
-      "listingUrl": "https://ir.melco-resorts.com/press-releases",
-      "error": "The operation was aborted due to timeout"
-    },
     {
       "domain": "en.mgmchinaholdings.com",
       "listingUrl": "https://en.mgmchinaholdings.com/media-releases",
@@ -26,6 +21,11 @@
       "domain": "shangri-la.com",
       "listingUrl": "https://www.shangri-la.com/group/media/",
       "error": "HTTP 403 for Shangri-La loadArticles"
+    },
+    {
+      "domain": "sjmholdings.com",
+      "listingUrl": "https://www.sjmholdings.com/en/media-center/press-release",
+      "error": "HTTP 404 for https://www.sjmholdings.com/en/media-center/press-release"
     }
   ],
   "articles": [
