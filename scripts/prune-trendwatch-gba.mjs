@@ -117,6 +117,50 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
+    if (/^除夕$|^跨年夜$|^new year's eve$|無人機表演|红磡无人|紅磡無人/i.test(t))
+      return "cluster:hk-nye-countdown-dec31";
+    if (/^行李$/i.test(t))
+      return "cluster:kowloon-tong-luggage-dec31";
+    if (/^八达通$|^八達通$|^渣打銀行$|^渣打$/i.test(t))
+      return "cluster:octopus-scb-dec29";
+    if (/策划小米SU7对撞测试博主获刑/i.test(t))
+      return "cluster:xiaomi-su7-blogger-sentence-dec31";
+    if (/华为Mate90系列降价/i.test(t))
+      return "cluster:huawei-mate90-cut-dec31";
+    if (/2027.“国补”|2027新国补|国补退出利好二手|多平台提前下架手机国补|2027“国补”政策/i.test(t))
+      return "cluster:tradein-2027-dec31";
+    if (/个税确认今日截止|事关个税专项附加扣除/i.test(t))
+      return "cluster:pit-deduction-deadline-dec31";
+    if (/金正恩：中国国际地位|金正恩：朝中关系|金正恩最新涉华表态|朝中关系发展目标/i.test(t))
+      return "cluster:kim-china-spa-dec31";
+    if (/31国发言|古巴民众庆祝美国行动实为AI|美方被曝要求古巴领导人流亡|曝美对古巴行动前索要核心资产|美国对古巴发动战争|安理会紧急会议|安理会吵翻|安理会四常|^古巴$|^cuba$/i.test(t))
+      return "cluster:us-cuba-unsc-dec31";
+    if (/越来越多攻击者尝试入侵银行系统/i.test(t))
+      return "cluster:hkma-bank-cyber-dec31";
+    if (/最严.?芯片禁令|出口管制现代化法案/i.test(t))
+      return "cluster:us-chip-ban-dec31";
+    if (/科技巨头承认破坏性扫描纸质书训练AI|Anthropic遭黑客攻击|马斯克称特斯拉与Anthropic|Anthropic的AI模型可测试股票/i.test(t))
+      return "cluster:anthropic-books-ai-dec31";
+    if (/马斯克称Grok5已超越/i.test(t))
+      return "cluster:grok5-musk-dec31";
+    if (/自动驾驶如何改变生活|智驾出事谁负责|2027年起组合驾驶辅助国标/i.test(t))
+      return "cluster:adas-liability-dec31";
+    if (/比亚迪高管称美国车企没竞争力|每卖出3辆新车2辆是新能源/i.test(t))
+      return "cluster:byd-nev-share-dec31";
+    if (/总书记的2026 一言一行的力量/i.test(t))
+      return "cluster:xi-2026-words-acts-dec31";
+    if (/新年贺词里的中国/i.test(t))
+      return "cluster:nye-message-china-dec31";
+    if (/大疆竞业名单/i.test(t))
+      return "cluster:dji-noncompete-dec31";
+    if (/教师法修订草案/i.test(t))
+      return "cluster:teachers-law-discipline-dec31";
+    if (/黄岩岛首次发现高密度文昌鱼/i.test(t))
+      return "cluster:huangyan-lancelet-dec31";
+    if (/特朗普：强烈感受到普京希望结束冲突/i.test(t))
+      return "cluster:trump-putin-call-dec31";
+    if (/美“中国军力报告”还是两张皮/i.test(t))
+      return "cluster:us-china-military-report-dec31";
     if (/安理会紧急会议|安理会吵翻|安理会四常|美古代表|美国代表举照片|迷你版霍尔木兹|金正恩强烈谴责美国|英法罕见不支持|32分钟闪击|^古巴$|^cuba$|古巴会是下一个|古巴国家主席|大批军机抵达佛州|解放古巴|美国打古巴/i.test(t))
       return "cluster:us-cuba-unsc-dec29";
     if (/退出国补|要不要现在换手机|冰箱、电视、手机、燃油车|2027年汽车国补|明年买新能源车|以旧换新.新目录|2027国补汽车|2027年手机国补|^国补$|全新ET5T国补|手机补贴或靠厂商/i.test(t))
