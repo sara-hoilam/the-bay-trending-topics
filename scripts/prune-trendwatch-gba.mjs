@@ -117,10 +117,78 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
-    if (/^除夕$|^跨年夜$|^new year's eve$|無人機表演|红磡无人|紅磡無人/i.test(t))
-      return "cluster:hk-nye-countdown-dec31";
+    if (/^除夕$|^跨年夜$|^new year's eve$|^new year's day$|^元旦$|happy new year 2027|2027 happy new year|^2027$|除夕煙花|香港烟花|香港最大规模跨年烟花|李家超和太太在尖沙咀|無人機表演|红磡无人|紅磡無人/i.test(t))
+      return "cluster:hk-nye-2027-jan1";
     if (/^行李$/i.test(t))
       return "cluster:kowloon-tong-luggage-dec31";
+    if (/法院裁定.?恒大|恒大地产集团破产/i.test(t))
+      return "cluster:evergrande-bankruptcy-jan1";
+    if (/特斯拉第三代人形机器人/i.test(t))
+      return "cluster:tesla-optimus-gen3-jan1";
+    if (/Grok 5|马斯克新年第一炸|Grok 5测试版/i.test(t))
+      return "cluster:grok5-jan1";
+    if (/微信官宣新功能/i.test(t))
+      return "cluster:wechat-voice-comment-jan1";
+    if (/2027新年贺词|新年贺词金句|新年贺词温暖人心|感受家国同心的最美画卷/i.test(t))
+      return "cluster:xi-nye-speech-2027";
+    if (/天安门广场新年升旗|天安门放飞10000羽|零下12℃挡不住|国旗护卫队迈着铿锵步伐/i.test(t))
+      return "cluster:tiananmen-flag-jan1";
+    if (/小米汽车2026年交付|雷军回应小米汽车2026年销量|小米12月销量/i.test(t))
+      return "cluster:xiaomi-2026-deliveries-jan1";
+    if (/比亚迪电子执行董事江向荣/i.test(t))
+      return "cluster:byd-electronics-jiang-jan1";
+    if (/坐飞机要便宜了/i.test(t))
+      return "cluster:air-fuel-surcharge-jan1";
+    if (/国防部批日本大学生集体参拜/i.test(t))
+      return "cluster:mod-yasukuni-jan1";
+    if (/129万抗癌针进医保/i.test(t))
+      return "cluster:cart-yibao-jan1";
+    if (/古巴遭袭后劳尔/i.test(t))
+      return "cluster:cuba-raul-jan1";
+    if (/布油重返90美元/i.test(t))
+      return "cluster:oil-trump-iran-jan1";
+    if (/腾讯混元合作论文/i.test(t))
+      return "cluster:hunyuan-retract-jan1";
+    if (/多家车企公布2026年全年交付量|零跑2026年交付|零跑年交付破百万|理想2026年交付|理想汽车累计交付|小鹏汽车12月交付|小鹏连续2个月交付/i.test(t))
+      return "cluster:nev-deliveries-2026-jan1";
+    if (/天文台|^hko$|香港天文台/i.test(t))
+      return "cluster:hko-nye-jan1";
+    if (/^司機$/i.test(t))
+      return "cluster:hk-drivers-fireworks-jan1";
+    if (/^补贴$|^補貼$/i.test(t))
+      return "cluster:hk-subsidy-jan1";
+    if (/^老人院$/i.test(t))
+      return "cluster:hk-elderly-home-jan1";
+    if (/百 佳 88 折|百佳88折/i.test(t))
+      return "cluster:parknshop-88-jan1";
+    if (/^大家 樂$|^大家樂$/i.test(t))
+      return "cluster:cafedecoral-jan1";
+    if (/新年迎新舰|九江舰官宣/i.test(t))
+      return "cluster:jiujiang-ddg-jan1";
+    if (/属羊或名字带/i.test(t))
+      return "cluster:year-of-goat-tickets-jan1";
+    if (/新年启新程 开篇先清朗/i.test(t))
+      return "cluster:qinglang-2027-jan1";
+    if (/微信鸿蒙版安装量破亿/i.test(t))
+      return "cluster:wechat-harmonyos-100m-jan1";
+    if (/华为昇腾推理提速/i.test(t))
+      return "cluster:huawei-ascend-jan1";
+    if (/国产AI芯片份额预计升至八成|地平线单月28\.2万颗超英伟达/i.test(t))
+      return "cluster:cn-ai-chips-jan1";
+    if (/问界辅助驾驶里程破127亿|问界智驾无忧最高保障/i.test(t))
+      return "cluster:wenjie-adas-jan1";
+    if (/Anthropic切脊毁书喂AI|科技巨头承认破坏性扫描纸质书/i.test(t))
+      return "cluster:anthropic-books-ai-dec31";
+    if (/境外AI攻击从企业蔓延至个人|越来越多攻击者尝试入侵银行系统/i.test(t))
+      return "cluster:ai-cyber-jan1";
+    if (/这是2027第一天的中国/i.test(t))
+      return "cluster:china-new-years-day-2027";
+    if (/中华儿女血脉相连/i.test(t))
+      return "cluster:chinese-diaspora-nye-jan1";
+    if (/带着热爱和期许奔赴2027/i.test(t))
+      return "cluster:go-2027-nye-jan1";
+    if (/普京发表2027年新年/i.test(t))
+      return "cluster:putin-nye-2027";
     if (/^八达通$|^八達通$|^渣打銀行$|^渣打$/i.test(t))
       return "cluster:octopus-scb-dec29";
     if (/策划小米SU7对撞测试博主获刑/i.test(t))
