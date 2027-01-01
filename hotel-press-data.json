@@ -1,17 +1,12 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
-  "updatedAt": "2026-12-31",
-  "refreshedAt": "2026-12-31T12:04:01+08:00",
+  "updatedAt": "2027-01-01",
+  "refreshedAt": "2027-01-01T12:11:05+08:00",
   "windowDays": 14,
-  "windowStart": "2026-12-17",
-  "windowEnd": "2026-12-31",
-  "count": 4,
+  "windowStart": "2026-12-18",
+  "windowEnd": "2027-01-01",
+  "count": 3,
   "sourceErrors": [
-    {
-      "domain": "ir.melco-resorts.com",
-      "listingUrl": "https://ir.melco-resorts.com/press-releases",
-      "error": "The operation was aborted due to timeout"
-    },
     {
       "domain": "en.mgmchinaholdings.com",
       "listingUrl": "https://en.mgmchinaholdings.com/media-releases",
@@ -72,19 +67,6 @@
       "kind": "award",
       "summary": "Wynn ranked among the top 10 enterprises in CUHK’s sixth Greater China Hotel Business Sustainability Index and the top 20 in the seventh Greater Bay Area Business Sustainability Index, its fifth consecutive year on both lists. Its total scores were more than 25% above the participating-enterprise averages, with particularly strong results in process (practice) and impact.",
       "rank": 3
-    },
-    {
-      "title": "Wynn Once Again Garners Two Honors in Macao Convention and Exhibition Commendation Awards",
-      "url": "https://www.newsroom.wynnresorts.com/en/wynnmacau/wm-pressreleases/wynn-once-again-garners-two-honors-in-macao-convention-and-exhibition-commendation-awards/s/e53368ea-050e-43fc-ab39-f2c7196ade51",
-      "posted": "2026-12-17",
-      "rawDate": "17 Dec 2026",
-      "hotelGroup": "Wynn",
-      "sourceName": "Wynn Macau Newsroom",
-      "sourceDomain": "newsroom.wynnresorts.com",
-      "sourceUrl": "https://www.newsroom.wynnresorts.com/en/wynnmacau/newslisting?wynnmacau=wm-pressreleases",
-      "kind": "award",
-      "summary": "The 2026 ATD x Wynn Asia Leadership Summit, co-organized by Wynn and the Association for Talent Development (ATD), received the Brand Convention Award at the Macao Convention and Exhibition Commendation Awards. Lolita Gao, Executive Director of Convention Services & Catering Sales of Wynn Macau and Wynn Palace, won the Excellence in Leadership Award.",
-      "rank": 4
     }
   ]
 }
