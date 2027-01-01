@@ -1,12 +1,17 @@
 {
   "generatedFrom": "source-links-data.json (Hotels)",
   "updatedAt": "2027-01-01",
-  "refreshedAt": "2027-01-01T12:11:05+08:00",
+  "refreshedAt": "2027-01-01T12:14:35+08:00",
   "windowDays": 14,
   "windowStart": "2026-12-18",
   "windowEnd": "2027-01-01",
   "count": 3,
   "sourceErrors": [
+    {
+      "domain": "ir.melco-resorts.com",
+      "listingUrl": "https://ir.melco-resorts.com/press-releases",
+      "error": "The operation was aborted due to timeout"
+    },
     {
       "domain": "en.mgmchinaholdings.com",
       "listingUrl": "https://en.mgmchinaholdings.com/media-releases",

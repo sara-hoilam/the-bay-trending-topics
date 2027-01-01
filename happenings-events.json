@@ -1117,42 +1117,6 @@
       "highlighted": true
     },
     {
-      "title": "HKPM Family Day — Architecture Unfolded",
-      "start": "2026-12-18",
-      "end": "2026-12-20",
-      "region": "hk",
-      "location": "Hong Kong Palace Museum, West Kowloon",
-      "url": "https://www.hkpm.org.hk/en/event/hkpm-jockey-club-education-programme-architecture-unfolded-family-day-2026",
-      "sourceDomain": "westk.hk",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 20,
-      "highlighted": false
-    },
-    {
-      "title": "IP Shenzhen's Russia-themed photography exhibition to open Sunday",
-      "start": "2026-12-18",
-      "end": "2027-02-16",
-      "region": "shenzhen",
-      "location": "Shenzhen",
-      "url": "https://www.amazingshenzhen.com.cn/content/2026-12/18/content_32238185.htm",
-      "sourceDomain": "eyeshenzhen.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
-      "highlighted": false
-    },
-    {
-      "title": "Marisfrolg HQ opens with limited-time art exhibition",
-      "start": "2026-12-18",
-      "end": "2027-02-16",
-      "region": "shenzhen",
-      "location": "Shenzhen",
-      "url": "https://www.amazingshenzhen.com.cn/content/2026-12/18/content_32238143.htm",
-      "sourceDomain": "eyeshenzhen.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
-      "highlighted": false
-    },
-    {
       "title": "Starry Winter at Rua da Felicidade",
       "start": "2026-12-18",
       "end": "2026-12-20",
@@ -1176,6 +1140,42 @@
       "featured": false,
       "sourceCategory": "Lifestyle",
       "highlightScore": 20,
+      "highlighted": false
+    },
+    {
+      "title": "HKPM Family Day — Architecture Unfolded",
+      "start": "2026-12-18",
+      "end": "2026-12-20",
+      "region": "hk",
+      "location": "Hong Kong Palace Museum, West Kowloon",
+      "url": "https://www.hkpm.org.hk/en/event/hkpm-jockey-club-education-programme-architecture-unfolded-family-day-2026",
+      "sourceDomain": "westk.hk",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 20,
+      "highlighted": false
+    },
+    {
+      "title": "Marisfrolg HQ opens with limited-time art exhibition",
+      "start": "2026-12-18",
+      "end": "2027-02-16",
+      "region": "shenzhen",
+      "location": "Shenzhen",
+      "url": "https://www.amazingshenzhen.com.cn/content/2026-12/18/content_32238143.htm",
+      "sourceDomain": "eyeshenzhen.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
+      "highlighted": false
+    },
+    {
+      "title": "IP Shenzhen's Russia-themed photography exhibition to open Sunday",
+      "start": "2026-12-18",
+      "end": "2027-02-16",
+      "region": "shenzhen",
+      "location": "Shenzhen",
+      "url": "https://www.amazingshenzhen.com.cn/content/2026-12/18/content_32238185.htm",
+      "sourceDomain": "eyeshenzhen.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
       "highlighted": false
     },
     {
@@ -1358,18 +1358,6 @@
       "highlighted": false
     },
     {
-      "title": "AI meets art and life: Large-scale AI exhibition to kick off at Shenzhen O'PLAZA",
-      "start": "2026-12-24",
-      "end": "2027-02-22",
-      "region": "shenzhen",
-      "location": "Shenzhen",
-      "url": "https://www.amazingshenzhen.com.cn/content/2026-12/24/content_32240575.htm",
-      "sourceDomain": "eyeshenzhen.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 18,
-      "highlighted": false
-    },
-    {
       "title": "The Londoner Macao Proudly Presents: Hins Cheung x Macao Chinese Orchestra",
       "start": "2026-12-24",
       "end": "2026-12-27",
@@ -1380,6 +1368,18 @@
       "featured": false,
       "sourceCategory": "Lifestyle",
       "highlightScore": 4,
+      "highlighted": false
+    },
+    {
+      "title": "AI meets art and life: Large-scale AI exhibition to kick off at Shenzhen O'PLAZA",
+      "start": "2026-12-24",
+      "end": "2027-02-22",
+      "region": "shenzhen",
+      "location": "Shenzhen",
+      "url": "https://www.amazingshenzhen.com.cn/content/2026-12/24/content_32240575.htm",
+      "sourceDomain": "eyeshenzhen.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 18,
       "highlighted": false
     },
     {
@@ -1485,6 +1485,18 @@
       "highlighted": false
     },
     {
+      "title": "CIBE 2026 — China International Beauty Expo Shenzhen",
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "region": "shenzhen",
+      "location": "Shenzhen World Exhibition & Convention Center",
+      "url": "https://10times.com/cibe-shenzhen",
+      "sourceDomain": "10times.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 40,
+      "highlighted": true
+    },
+    {
       "title": "2026 BESTie FANMEETING [LOVE OPTIONS] IN MACAU",
       "start": "2026-12-27",
       "end": "2026-12-27",
@@ -1496,18 +1508,6 @@
       "sourceCategory": "Lifestyle",
       "highlightScore": 0,
       "highlighted": false
-    },
-    {
-      "title": "CIBE 2026 — China International Beauty Expo Shenzhen",
-      "start": "2026-12-27",
-      "end": "2026-12-28",
-      "region": "shenzhen",
-      "location": "Shenzhen World Exhibition & Convention Center",
-      "url": "https://10times.com/cibe-shenzhen",
-      "sourceDomain": "10times.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 40,
-      "highlighted": true
     },
     {
       "title": "8th Shenzhen International Photography Exhibition to open Dec. 30",
@@ -1646,24 +1646,24 @@
       "highlighted": false
     },
     {
-      "title": "HKTDC Hong Kong Baby Products Fair 2027 (HKCEC)",
-      "start": "2027-01-11",
-      "end": "2027-01-14",
-      "region": "hk",
-      "location": "Hong Kong",
-      "url": "https://www.hktdc.com/event/hkbabyfair",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 26,
-      "highlighted": true
-    },
-    {
       "title": "HKTDC Hong Kong Toys & Games Fair 2027 (HKCEC)",
       "start": "2027-01-11",
       "end": "2027-01-14",
       "region": "hk",
       "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Other Mainland cities,Hengqin New Area",
       "url": "https://www.hktdc.com/event/hktoyfair",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 26,
+      "highlighted": true
+    },
+    {
+      "title": "HKTDC Hong Kong Baby Products Fair 2027 (HKCEC)",
+      "start": "2027-01-11",
+      "end": "2027-01-14",
+      "region": "hk",
+      "location": "Hong Kong",
+      "url": "https://www.hktdc.com/event/hkbabyfair",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
       "highlightScore": 26,
@@ -1924,18 +1924,6 @@
       "highlighted": false
     },
     {
-      "title": "Cantonese Opera Excerpts Gala at Xiqu Centre",
-      "start": "2027-02-21",
-      "end": "2027-02-21",
-      "region": "hk",
-      "location": "Grand Theatre, Xiqu Centre, West Kowloon",
-      "url": "https://www.westk.hk/en/event/cantonese-opera-excerpts-gala",
-      "sourceDomain": "westk.hk",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 8,
-      "highlighted": false
-    },
-    {
       "title": "Digital Printing China 2027",
       "start": "2027-02-21",
       "end": "2027-02-23",
@@ -2006,6 +1994,18 @@
       "sourceCategory": "Lifestyle",
       "highlightScore": 24,
       "highlighted": true
+    },
+    {
+      "title": "Cantonese Opera Excerpts Gala at Xiqu Centre",
+      "start": "2027-02-21",
+      "end": "2027-02-21",
+      "region": "hk",
+      "location": "Grand Theatre, Xiqu Centre, West Kowloon",
+      "url": "https://www.westk.hk/en/event/cantonese-opera-excerpts-gala",
+      "sourceDomain": "westk.hk",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 8,
+      "highlighted": false
     },
     {
       "title": "All Food Expo 2027 — Shenzhen",
@@ -2165,18 +2165,6 @@
       "highlighted": false
     },
     {
-      "title": "HKTDC Hong Kong International Film & TV Market (FILMART) 2027",
-      "start": "2027-03-15",
-      "end": "2027-03-18",
-      "region": "hk",
-      "location": "Hong Kong",
-      "url": "https://hkfilmart.hktdc.com/conference/hkfilmart/en",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 14,
-      "highlighted": false
-    },
-    {
       "title": "Shenzhen Creative Week 2027",
       "start": "2027-03-15",
       "end": "2027-03-17",
@@ -2199,6 +2187,18 @@
       "sourceCategory": "Lifestyle",
       "highlightScore": 24,
       "highlighted": true
+    },
+    {
+      "title": "HKTDC Hong Kong International Film & TV Market (FILMART) 2027",
+      "start": "2027-03-15",
+      "end": "2027-03-18",
+      "region": "hk",
+      "location": "Hong Kong",
+      "url": "https://hkfilmart.hktdc.com/conference/hkfilmart/en",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 14,
+      "highlighted": false
     },
     {
       "title": "SIUF 2027 — China (Shenzhen) International Brand Underwear Fair",
@@ -2321,12 +2321,24 @@
       "highlighted": true
     },
     {
-      "title": "DeLuxe PrintPack Hong Kong 2027 (HKCEC)",
+      "title": "HKTDC Hong Kong International Licensing Show & Asian Licensing Conference 2027",
+      "start": "2027-04-27",
+      "end": "2027-04-29",
+      "region": "hk",
+      "location": "Hong Kong",
+      "url": "https://www.hktdc.com/event/hklicensingshow/en",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 14,
+      "highlighted": false
+    },
+    {
+      "title": "Home InStyle 2027 (HKCEC)",
       "start": "2027-04-27",
       "end": "2027-04-30",
       "region": "hk",
-      "location": "Guangdong 9 cities,Nansha New Area,Other Mainland cities,Qianhai Shekou,Hengqin New Area",
-      "url": "https://www.hktdc.com/event/deluxeprintpackhk",
+      "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area,Other Mainland cities",
+      "url": "https://www.hktdc.com/event/homeinstyle/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
       "highlightScore": 12,
@@ -2357,24 +2369,12 @@
       "highlighted": true
     },
     {
-      "title": "HKTDC Hong Kong International Licensing Show & Asian Licensing Conference 2027",
-      "start": "2027-04-27",
-      "end": "2027-04-29",
-      "region": "hk",
-      "location": "Hong Kong",
-      "url": "https://www.hktdc.com/event/hklicensingshow/en",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 14,
-      "highlighted": false
-    },
-    {
-      "title": "Home InStyle 2027 (HKCEC)",
+      "title": "DeLuxe PrintPack Hong Kong 2027 (HKCEC)",
       "start": "2027-04-27",
       "end": "2027-04-30",
       "region": "hk",
-      "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area,Other Mainland cities",
-      "url": "https://www.hktdc.com/event/homeinstyle/en",
+      "location": "Guangdong 9 cities,Nansha New Area,Other Mainland cities,Qianhai Shekou,Hengqin New Area",
+      "url": "https://www.hktdc.com/event/deluxeprintpackhk",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
       "highlightScore": 12,
@@ -2491,6 +2491,18 @@
       "highlighted": false
     },
     {
+      "title": "HKTDC World of Snacks 2027 (HKCEC)",
+      "start": "2027-07-14",
+      "end": "2027-07-20",
+      "region": "hk",
+      "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area,Other Mainland cities",
+      "url": "https://www.hktdc.com/event/worldofsnacks/en",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 16,
+      "highlighted": false
+    },
+    {
       "title": "HKTDC Hong Kong Book Fair 2027 (HKCEC)",
       "start": "2027-07-14",
       "end": "2027-07-20",
@@ -2513,18 +2525,6 @@
       "sourceCategory": "Lifestyle",
       "highlightScore": 32,
       "highlighted": true
-    },
-    {
-      "title": "HKTDC World of Snacks 2027 (HKCEC)",
-      "start": "2027-07-14",
-      "end": "2027-07-20",
-      "region": "hk",
-      "location": "Guangdong 9 cities,Nansha New Area,Qianhai Shekou,Hengqin New Area,Other Mainland cities",
-      "url": "https://www.hktdc.com/event/worldofsnacks/en",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 16,
-      "highlighted": false
     },
     {
       "title": "Tarek Atoui: The Ground, The Rain, and The Harvesters at M+",
@@ -2552,18 +2552,6 @@
       "highlighted": true
     },
     {
-      "title": "HKTDC Food Expo 2027 (HKCEC)",
-      "start": "2027-08-12",
-      "end": "2027-08-16",
-      "region": "hk",
-      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
-      "url": "https://www.hktdc.com/event/hkfoodexpo/en",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 28,
-      "highlighted": true
-    },
-    {
       "title": "HKTDC Food Expo PRO 2027 (HKCEC)",
       "start": "2027-08-12",
       "end": "2027-08-14",
@@ -2576,15 +2564,15 @@
       "highlighted": true
     },
     {
-      "title": "HKTDC Home Delights Expo 2027 (HKCEC)",
+      "title": "HKTDC Hong Kong International Wine & Spirits Fair 2027 (HKCEC)",
       "start": "2027-08-12",
-      "end": "2027-08-16",
+      "end": "2027-08-14",
       "region": "hk",
-      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
-      "url": "https://www.hktdc.com/event/homedelights/en",
+      "location": "Hong Kong",
+      "url": "https://www.hktdc.com/event/hkwinefair",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 28,
+      "highlightScore": 36,
       "highlighted": true
     },
     {
@@ -2600,15 +2588,27 @@
       "highlighted": true
     },
     {
-      "title": "HKTDC Hong Kong International Wine & Spirits Fair 2027 (HKCEC)",
+      "title": "HKTDC Food Expo 2027 (HKCEC)",
       "start": "2027-08-12",
-      "end": "2027-08-14",
+      "end": "2027-08-16",
       "region": "hk",
-      "location": "Hong Kong",
-      "url": "https://www.hktdc.com/event/hkwinefair",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
+      "url": "https://www.hktdc.com/event/hkfoodexpo/en",
       "sourceDomain": "event.hktdc.com",
       "sourceCategory": "Lifestyle",
-      "highlightScore": 36,
+      "highlightScore": 28,
+      "highlighted": true
+    },
+    {
+      "title": "HKTDC Home Delights Expo 2027 (HKCEC)",
+      "start": "2027-08-12",
+      "end": "2027-08-16",
+      "region": "hk",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
+      "url": "https://www.hktdc.com/event/homedelights/en",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 28,
       "highlighted": true
     },
     {
@@ -2637,18 +2637,6 @@
       "highlighted": false
     },
     {
-      "title": "HKTDC Hong Kong Watch & Clock Fair 2027 (HKCEC)",
-      "start": "2027-09-07",
-      "end": "2027-09-11",
-      "region": "hk",
-      "location": "Other Mainland cities,Guangdong 9 cities,Nansha New Area,Hengqin New Area,Qianhai Shekou",
-      "url": "https://www.hktdc.com/event/hkwatchfair",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 26,
-      "highlighted": true
-    },
-    {
       "title": "Salon de TIME 2027 (HKCEC)",
       "start": "2027-09-07",
       "end": "2027-09-11",
@@ -2661,7 +2649,19 @@
       "highlighted": false
     },
     {
-      "title": "CENTRESTAGE 2027 (HKCEC)",
+      "title": "HKTDC Hong Kong Watch & Clock Fair 2027 (HKCEC)",
+      "start": "2027-09-07",
+      "end": "2027-09-11",
+      "region": "hk",
+      "location": "Other Mainland cities,Guangdong 9 cities,Nansha New Area,Hengqin New Area,Qianhai Shekou",
+      "url": "https://www.hktdc.com/event/hkwatchfair",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 26,
+      "highlighted": true
+    },
+    {
+      "title": "CENTRESTAGE 2027 (HKCEC) ",
       "start": "2027-09-08",
       "end": "2027-09-11",
       "region": "hk",
@@ -2683,18 +2683,6 @@
       "sourceCategory": "Lifestyle",
       "dateNote": "Opening 25 Sept 2027",
       "highlightScore": 20,
-      "highlighted": false
-    },
-    {
-      "title": "electronicAsia 2027 (HKCEC)",
-      "start": "2027-10-13",
-      "end": "2027-10-16",
-      "region": "hk",
-      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
-      "url": "https://www.hktdc.com/event/electronicasia",
-      "sourceDomain": "event.hktdc.com",
-      "sourceCategory": "Lifestyle",
-      "highlightScore": 12,
       "highlighted": false
     },
     {
@@ -2720,6 +2708,18 @@
       "sourceCategory": "Lifestyle",
       "highlightScore": 26,
       "highlighted": true
+    },
+    {
+      "title": "electronicAsia 2027 (HKCEC)",
+      "start": "2027-10-13",
+      "end": "2027-10-16",
+      "region": "hk",
+      "location": "Guangdong 9 cities,Other Mainland cities,Nansha New Area,Qianhai Shekou,Hengqin New Area",
+      "url": "https://www.hktdc.com/event/electronicasia",
+      "sourceDomain": "event.hktdc.com",
+      "sourceCategory": "Lifestyle",
+      "highlightScore": 12,
+      "highlighted": false
     },
     {
       "title": "HKTDC Hong Kong International Lighting Fair (Autumn Edition) 2027 (HKCEC)",
