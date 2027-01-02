@@ -1,12 +1,12 @@
 {
   "generatedFrom": "source-links-data.json (New Hotels)",
   "scope": "Asia and Portugal only",
-  "updatedAt": "2027-01-01",
-  "refreshedAt": "2027-01-01T12:13:37+08:00",
+  "updatedAt": "2027-01-02",
+  "refreshedAt": "2027-01-02T11:34:16+08:00",
   "windowMonths": 6,
-  "windowStart": "2026-07-02",
-  "windowEnd": "2027-07-03",
-  "count": 181,
+  "windowStart": "2026-07-03",
+  "windowEnd": "2027-07-04",
+  "count": 182,
   "countries": [
     "Bangladesh",
     "Cambodia",
@@ -715,6 +715,23 @@
       "sourceName": "Marriott Bonvoy Openings"
     },
     {
+      "name": "Casa Craft",
+      "location": "Lisbon, Portugal",
+      "country": "Portugal",
+      "region": "portugal",
+      "hotelGroup": "Independent",
+      "stars": 4,
+      "websiteUrl": null,
+      "openDate": null,
+      "openDateLabel": "Q4 2026",
+      "openDatePrecision": "month",
+      "openDateSort": "2026-11-15",
+      "status": "opened",
+      "sourceDomain": "theopeninglist.com",
+      "sourceUrl": "https://theopeninglist.com/hotels/casa-craft-lisbon",
+      "sourceName": "The Opening List"
+    },
+    {
       "name": "Clinique La Prairie Phuket",
       "location": "Phuket, Thailand",
       "country": "Thailand",
@@ -1331,7 +1348,7 @@
       "location": "Koh Samui, Thailand",
       "country": "Thailand",
       "region": "asia",
-      "hotelGroup": "Marriott",
+      "hotelGroup": "Fivelements",
       "stars": null,
       "websiteUrl": null,
       "openDate": null,
@@ -1871,23 +1888,6 @@
       "sourceName": "The Opening List"
     },
     {
-      "name": "Six Senses Bali",
-      "location": "Bali, Indonesia",
-      "country": "Indonesia",
-      "region": "asia",
-      "hotelGroup": "Six Senses",
-      "stars": 5,
-      "websiteUrl": null,
-      "openDate": null,
-      "openDateLabel": "Q1 2027",
-      "openDatePrecision": "month",
-      "openDateSort": "2027-02-15",
-      "status": "upcoming",
-      "sourceDomain": "theopeninglist.com",
-      "sourceUrl": "https://theopeninglist.com/hotels/six-senses-bali",
-      "sourceName": "The Opening List"
-    },
-    {
       "name": "Songtei Kyoto",
       "location": "Kyoto, Japan",
       "country": "Japan",
@@ -2140,6 +2140,23 @@
       "status": "upcoming",
       "sourceDomain": "theopeninglist.com",
       "sourceUrl": "https://theopeninglist.com/hotels/seven-x-seven-yufuin",
+      "sourceName": "The Opening List"
+    },
+    {
+      "name": "Six Senses Bali",
+      "location": "Bali, Indonesia",
+      "country": "Indonesia",
+      "region": "asia",
+      "hotelGroup": "Six Senses",
+      "stars": 5,
+      "websiteUrl": null,
+      "openDate": null,
+      "openDateLabel": "Q2 2027",
+      "openDatePrecision": "month",
+      "openDateSort": "2027-04-15",
+      "status": "upcoming",
+      "sourceDomain": "theopeninglist.com",
+      "sourceUrl": "https://theopeninglist.com/hotels/six-senses-bali",
       "sourceName": "The Opening List"
     },
     {
