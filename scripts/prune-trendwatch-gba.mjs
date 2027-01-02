@@ -117,7 +117,57 @@ function pruneData(data) {
 
   function clusterKey(title) {
     const t = String(title).trim().toLowerCase();
-    if (/^除夕$|^跨年夜$|^new year's eve$|^new year's day$|^元旦$|happy new year 2027|2027 happy new year|^2027$|除夕煙花|香港烟花|香港最大规模跨年烟花|李家超和太太在尖沙咀|無人機表演|红磡无人|紅磡無人/i.test(t))
+    if (/伊朗|穆杰塔巴|哈梅内伊|美以对伊|美以袭击|美军对伊朗|炸弹之母|镐山|B2轰炸机|B1轰炸机|迪拜传出巨大爆炸|直击美以|特朗普称尚无法确认伊朗|特朗普证实袭击伊朗|特朗普宣称打击伊朗|特朗普称伊朗企图|中国驻伊朗使馆|伊朗前最高安全|伊朗最高领袖|伊朗向以色列|伊朗军方|伊朗对美军|伊朗多处重要桥梁|伊朗有居民区遭空袭|以色列特拉维夫|以色列试图刺杀|美国对伊朗|美国以色列再袭/i.test(t))
+      return "cluster:us-israel-iran-strikes-jan2";
+    if (/国补退出后部分手机|国补没了 手机|国补没了油车|燃油车退出国补|16万新能源车用国补/i.test(t))
+      return "cluster:tradein-guobu-exit-jan2";
+    if (/iPhone遭恶意|3\.5亿台iPhone|苹果手机尽快升级/i.test(t))
+      return "cluster:iphone-malware-jan2";
+    if (/国产大飞机C929/i.test(t))
+      return "cluster:c929-jan2";
+    if (/比亚迪登顶全球新能源|奇瑞集团2026年销量|吉利汽车集团2026年销量|上汽集团2026全年销售|哪些车企没完成2026|岚图2026全年交付|阿维塔12月交付|方程豹12月销量|12月腾势N8|长安启源2026年销量/i.test(t))
+      return "cluster:nev-2026-year-sales-jan2";
+    if (/联接中外、沟通世界|讲好中国故事/i.test(t))
+      return "cluster:cgtn-10th-xi-jan2";
+    if (/中国将继续加大对古巴帮扶/i.test(t))
+      return "cluster:china-cuba-aid-jan2";
+    if (/第17届金莲花奖/i.test(t))
+      return "cluster:macao-golden-lotus-jan2";
+    if (/跨年夜1\.5万一晚的酒店/i.test(t))
+      return "cluster:hk-nye-hotel-prices-jan2";
+    if (/iPhoneAir2机身加厚/i.test(t))
+      return "cluster:iphone-air2-jan2";
+    if (/^宝马 奔驰$|宝马召回因冷却液泵/i.test(t))
+      return "cluster:bmw-benz-jan2";
+    if (/迎新文旅热力全开|元旦假期多个热门景点/i.test(t))
+      return "cluster:nye-tourism-jan2";
+    if (/2027年 中国股市机会/i.test(t))
+      return "cluster:a-shares-2027-outlook-jan2";
+    if (/内存现货价一个月跌/i.test(t))
+      return "cluster:memory-price-drop-jan2";
+    if (/AI正在动摇高等教育|导师称论文AI感/i.test(t))
+      return "cluster:ai-higher-ed-jan2";
+    if (/广州车企逆势十连增/i.test(t))
+      return "cluster:guangzhou-auto-jan2";
+    if (/小鹏X9全球交付/i.test(t))
+      return "cluster:xpeng-x9-jan2";
+    if (/昇腾650E适配DeepSeek/i.test(t))
+      return "cluster:ascend-deepseek-jan2";
+    if (/OpenAI被曝偷传|OpenAI回应打包上传/i.test(t))
+      return "cluster:openai-privacy-jan2";
+    if (/Anthropic首席技术官致歉|Anthropic因设备检测被诉/i.test(t))
+      return "cluster:anthropic-jan2";
+    if (/乐道L60全系改配|李斌称中国汽车|李斌宣布漠河|蔚来今年至少建1000座换电站/i.test(t))
+      return "cluster:nio-ledo-jan2";
+    if (/天神之眼城市领航/i.test(t))
+      return "cluster:tian-shen-zhi-yan-jan2";
+    if (/全新一代问界M9/i.test(t))
+      return "cluster:wenjie-m9-jan2";
+    if (/C919累计载客/i.test(t))
+      return "cluster:c919-10m-pax-jan2";
+    if (/129万抗癌针纳入医保后患者自付/i.test(t))
+      return "cluster:cart-yibao-jan1";
+    if (/^除夕$|^跨年夜$|^new year's eve$|^new year's day$|^元旦$|happy new year 2027|2027 happy new year|^2027$|除夕煙花|香港烟花|香港最大规模跨年烟花|李家超和太太在尖沙咀|無人機表演|红磡无人|紅磡無人|煙花匯演|^灣仔$|^happy new year$/i.test(t))
       return "cluster:hk-nye-2027-jan1";
     if (/^行李$/i.test(t))
       return "cluster:kowloon-tong-luggage-dec31";
@@ -141,7 +191,7 @@ function pruneData(data) {
       return "cluster:air-fuel-surcharge-jan1";
     if (/国防部批日本大学生集体参拜/i.test(t))
       return "cluster:mod-yasukuni-jan1";
-    if (/129万抗癌针进医保/i.test(t))
+    if (/129万抗癌针进医保|129万抗癌针纳入医保/i.test(t))
       return "cluster:cart-yibao-jan1";
     if (/古巴遭袭后劳尔/i.test(t))
       return "cluster:cuba-raul-jan1";
@@ -159,7 +209,7 @@ function pruneData(data) {
       return "cluster:hk-subsidy-jan1";
     if (/^老人院$/i.test(t))
       return "cluster:hk-elderly-home-jan1";
-    if (/百 佳 88 折|百佳88折/i.test(t))
+    if (/百 佳 88 折|百佳88折|惠 康 優惠/i.test(t))
       return "cluster:parknshop-88-jan1";
     if (/^大家 樂$|^大家樂$/i.test(t))
       return "cluster:cafedecoral-jan1";
@@ -3428,7 +3478,7 @@ function pruneData(data) {
     if (/医院能办结婚证/.test(t)) return "cluster:hospital-marriage";
     if (/瑜伽垫/.test(t)) return "cluster:yoga-mat-hpv";
     if (/中国铁路/.test(t)) return "cluster:china-railway-ai";
-    if (/智界rx|享界g9|余承东|鸿蒙智行/i.test(t)) return "cluster:huawei-auto";
+    if (/智界rx|享界g9|余承东|鸿蒙智行|尚界合作模式/i.test(t)) return "cluster:huawei-auto";
     return t;
   }
 
